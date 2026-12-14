@@ -1,0 +1,11 @@
+{
+  "name": "unincognito-ui-checks",
+  "private": true,
+  "scripts": {
+    "test:saas-ui": "node scripts/test_saas_browser.cjs",
+    "test:saas-graph": "node --test scripts/test_tenant_graph.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.65.2"
+  }
+}

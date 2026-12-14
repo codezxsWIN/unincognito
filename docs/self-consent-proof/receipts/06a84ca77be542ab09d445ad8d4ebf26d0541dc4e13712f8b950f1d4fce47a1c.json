@@ -1,0 +1,14 @@
+{
+  "url": "https://api.github.com/users/codezxswin/social_accounts",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "x-ratelimit-remaining": "52",
+    "x-ratelimit-reset": "1794646366"
+  },
+  "fetched_at": "2026-11-14T07:59:10.938155+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "a5d5a597450c271b8fbb610404d209cf4030527cb72fd480b9ebe160b2f0c5a9",
+  "request_body": ""
+}

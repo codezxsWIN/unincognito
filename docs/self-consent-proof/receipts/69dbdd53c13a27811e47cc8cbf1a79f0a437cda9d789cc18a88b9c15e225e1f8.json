@@ -1,0 +1,12 @@
+{
+  "url": "https://medium.com/@akshaydamle.code/burp-suite-intruder-89d4deb4db05",
+  "status": 403,
+  "headers": {
+    "content-type": "text/html; charset=UTF-8"
+  },
+  "fetched_at": "2026-11-14T08:04:31.816364+00:00",
+  "state": "blocked",
+  "note": "",
+  "body_hash": "db1a9709503914c18fde1fc9a1b3e0b022ac8f13ba01668764ebc539ee81d51d",
+  "request_body": ""
+}

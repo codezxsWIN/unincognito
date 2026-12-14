@@ -1,0 +1,12 @@
+{
+  "url": "https://me.sh/pricing",
+  "status": 200,
+  "headers": {
+    "content-type": "text/html; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T07:54:22.074447+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "bc13c0d5d0c8f1c00e4d6b66236856be14d04374474227156617599421377522",
+  "request_body": ""
+}

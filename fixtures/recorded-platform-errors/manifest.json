@@ -1,0 +1,146 @@
+{
+  "scope": "20 recorded, IP-redacted negative/access platform cases. Not synthetic; not positive acceptance.",
+  "cases": [
+    {
+      "platform": "aboutme",
+      "file": "aboutme.json",
+      "expected_state": "absent",
+      "receipts": 1,
+      "ip_redactions": 2
+    },
+    {
+      "platform": "behance",
+      "file": "behance.json",
+      "expected_state": "blocked",
+      "receipts": 3,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "bitbucket",
+      "file": "bitbucket.json",
+      "expected_state": "unknown",
+      "receipts": 2,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "bluesky",
+      "file": "bluesky.json",
+      "expected_state": "unknown",
+      "receipts": 1,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "crates",
+      "file": "crates.json",
+      "expected_state": "absent",
+      "receipts": 1,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "devto",
+      "file": "devto.json",
+      "expected_state": "absent",
+      "receipts": 1,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "dribbble",
+      "file": "dribbble.json",
+      "expected_state": "absent",
+      "receipts": 1,
+      "ip_redactions": 2
+    },
+    {
+      "platform": "gitlab",
+      "file": "gitlab.json",
+      "expected_state": "absent",
+      "receipts": 1,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "gravatar",
+      "file": "gravatar.json",
+      "expected_state": "absent",
+      "receipts": 1,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "hackernews",
+      "file": "hackernews.json",
+      "expected_state": "absent",
+      "receipts": 1,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "keybase",
+      "file": "keybase.json",
+      "expected_state": "absent",
+      "receipts": 1,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "letterboxd",
+      "file": "letterboxd.json",
+      "expected_state": "blocked",
+      "receipts": 1,
+      "ip_redactions": 6
+    },
+    {
+      "platform": "mastodon",
+      "file": "mastodon.json",
+      "expected_state": "absent",
+      "receipts": 4,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "medium",
+      "file": "medium.json",
+      "expected_state": "blocked",
+      "receipts": 1,
+      "ip_redactions": 6
+    },
+    {
+      "platform": "pypi",
+      "file": "pypi.json",
+      "expected_state": "blocked",
+      "receipts": 1,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "rubygems",
+      "file": "rubygems.json",
+      "expected_state": "absent",
+      "receipts": 1,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "soundcloud",
+      "file": "soundcloud.json",
+      "expected_state": "absent",
+      "receipts": 1,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "steam",
+      "file": "steam.json",
+      "expected_state": "absent",
+      "receipts": 1,
+      "ip_redactions": 0
+    },
+    {
+      "platform": "vimeo",
+      "file": "vimeo.json",
+      "expected_state": "absent",
+      "receipts": 1,
+      "ip_redactions": 2,
+      "replay_kind": "legacy_resource"
+    },
+    {
+      "platform": "youtube",
+      "file": "youtube.json",
+      "expected_state": "absent",
+      "receipts": 2,
+      "ip_redactions": 0
+    }
+  ]
+}

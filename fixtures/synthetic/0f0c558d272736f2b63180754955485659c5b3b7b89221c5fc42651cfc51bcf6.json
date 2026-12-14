@@ -1,0 +1,16 @@
+{
+  "url": "https://api.github.com/users/devshah-other",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "e1a5daccc16758f944ffb7c4d6d3977b21901d0c7e6dbca02a00fc19a8683033",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

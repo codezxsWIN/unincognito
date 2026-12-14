@@ -1,0 +1,13 @@
+{
+  "url": "https://api.github.com/users/invalid_account_syntax!",
+  "status": 404,
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "x-ratelimit-remaining": "57",
+    "x-ratelimit-reset": "1794640865"
+  },
+  "fetched_at": "2026-11-14T07:01:43.487576+00:00",
+  "state": "absent",
+  "note": "",
+  "body_hash": "3a32eab6ffbfd1cf2684b1a409bf40db46e46c5eaff44de656e499df05d92730"
+}

@@ -1,0 +1,81 @@
+{
+  "engine_version": "0.7.0",
+  "engine_source_sha256": "99aa6b444f86bf01ac19ec08cb6c0c4df66e2977c23164fc67c62673dee2d1c7",
+  "mode": "live",
+  "synthetic": false,
+  "scope": "Current connected-account engine execution on previously authorized public self-seed; no completed cohort or confirmed-identity claim",
+  "actual_http_attempts": 22,
+  "actual_groq_responses": 3,
+  "candidate_nodes": 12,
+  "evidence_edges": 17,
+  "sourced_profile_facts": 15,
+  "published_connection": {
+    "parent": "https://github.com/akshaydamle",
+    "target": "https://linkedin.com/in/akshay-damle-858263252",
+    "mechanism": "crosslink",
+    "source_url": "https://api.github.com/users/akshaydamle/social_accounts",
+    "quote": "{\"provider\": \"linkedin\", \"url\": \"https://www.linkedin.com/in/akshay-damle-858263252/\"}",
+    "source_hash": "a5d5a597450c271b8fbb610404d209cf4030527cb72fd480b9ebe160b2f0c5a9",
+    "hop": 1,
+    "detail": "Provider-reported connection; verification flag is not a human-identity probability",
+    "hard": true,
+    "group": "https://github.com/akshaydamle",
+    "fetched_at": "2026-11-14T13:52:15.784942+00:00",
+    "content_hash": "a5d5a597450c271b8fbb610404d209cf4030527cb72fd480b9ebe160b2f0c5a9",
+    "connection": {
+      "provider": "github",
+      "source_account": "https://github.com/akshaydamle",
+      "source_url": "https://api.github.com/users/akshaydamle/social_accounts",
+      "source_hash": "a5d5a597450c271b8fbb610404d209cf4030527cb72fd480b9ebe160b2f0c5a9",
+      "fetched_at": "2026-11-14T13:52:15.784942+00:00",
+      "service": "linkedin",
+      "account_id": "https://linkedin.com/in/akshay-damle-858263252",
+      "identifier_kind": "profile_url",
+      "display_name": "akshay-damle-858263252",
+      "target_url": "https://linkedin.com/in/akshay-damle-858263252",
+      "provider_verified": null,
+      "relation": "published_ownership_claim",
+      "quote": "{\"provider\": \"linkedin\", \"url\": \"https://www.linkedin.com/in/akshay-damle-858263252/\"}",
+      "resolution": "Published profile URL; not an immutable account ID",
+      "identity_probability": null
+    }
+  },
+  "target_state": "unknown",
+  "target_support": 0.64,
+  "calculation": {
+    "model": "log-odds-v1",
+    "prior_log_odds": -2.0,
+    "families": [
+      {
+        "family": "https://github.com/akshaydamle",
+        "source_url": "https://api.github.com/users/akshaydamle/social_accounts",
+        "mechanism": "crosslink",
+        "weight": 3.0,
+        "hop": 1,
+        "hop_decay": 1.0,
+        "parent_support": 1.0,
+        "contribution": 3.0
+      },
+      {
+        "family": "https://linkedin.com/in/akshay-damle-858263252",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=6623e0b72e6ecdbcc53075538c74ad8e5bdff6e4bbcabe55efb8755dce1e657e",
+        "mechanism": "seed",
+        "weight": 1.1,
+        "hop": 1,
+        "hop_decay": 1.0,
+        "parent_support": 1.0,
+        "contribution": 1.1
+      }
+    ],
+    "independent_sources": 2,
+    "hard_sources": 1,
+    "log_odds": 2.0999999999999996,
+    "sigmoid_support": 0.8909031788043871,
+    "caps": [
+      "inaccessible <= 0.64",
+      "one hard source <= 0.84"
+    ],
+    "final_support": 0.64
+  },
+  "full_artifacts": "Operator-local connected-discovery-final-live.json/.md and fresh receipt cache outside source ZIP"
+}

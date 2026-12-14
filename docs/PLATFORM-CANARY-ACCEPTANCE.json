@@ -1,0 +1,1773 @@
+{
+  "created_at": "2026-11-16T15:59:02.744954+00:00",
+  "engine_source_sha256": "9935bd888f92e19f9cee8b3aaa766c69332912643694861ee008be8dca8c5159",
+  "platform_registry_sha256": "81b9662655ab76a5fc47400e7af8d31c1314990b24b668cc38437245567916ac",
+  "source_changed_during_check": false,
+  "registry_changed_during_check": false,
+  "counts": {
+    "PASS": 22,
+    "BLOCKED-ACCESS": 1,
+    "BLOCKED-IDENTIFIER": 15,
+    "BLOCKED-AUTH": 2,
+    "BLOCKED-ROBOTS": 11,
+    "BLOCKED-BOT-CHECK": 1,
+    "BLOCKED-CLOUDFLARE": 2,
+    "FAIL": 1
+  },
+  "total": 55,
+  "rows": [
+    {
+      "platform": "github",
+      "adapter": "github_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://github.com/torvalds",
+          "endpoint": "https://api.github.com/users/torvalds",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:00.966874+00:00",
+          "raw_response_sha256": "655e95f2e27e2d072477e1aa530b6555daa1d8c4aff2a1b650a46f0ce26f21e2",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "69ac305b97c863f192766b9e577fa4e9b9355d5c0fc99464bdd711e76a508697",
+          "extracted_name_present": true,
+          "extracted_text_characters": 151,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://api.github.com/users/torvalds",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:00.966874+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "gitlab",
+      "adapter": "gitlab_profile",
+      "classification": "BLOCKED-ACCESS",
+      "reason": "Access denied; no alternate identity, CAPTCHA handling or bypass attempted",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://gitlab.com/torvalds",
+          "endpoint": "https://gitlab.com/api/v4/users?username=torvalds",
+          "status": 200,
+          "state": "absent",
+          "fetched_at": "2026-11-16T15:58:00.974973+00:00",
+          "raw_response_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://gitlab.com/api/v4/users?username=torvalds",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:00.974973+00:00"
+            }
+          ]
+        },
+        {
+          "canary_handle": "gvanrossum",
+          "profile_url": "https://gitlab.com/gvanrossum",
+          "endpoint": "https://gitlab.com/api/v4/users/283235",
+          "status": 403,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:07.605083+00:00",
+          "raw_response_sha256": "c0f015c0a59967b3591080bef394cce7b9c6d483c1fe92974136111aec566b24",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "c0f015c0a59967b3591080bef394cce7b9c6d483c1fe92974136111aec566b24",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://gitlab.com/api/v4/users?username=gvanrossum",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:02.970472+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://gitlab.com/api/v4/users/283235",
+              "status": 403,
+              "fetched_at": "2026-11-16T15:58:07.605083+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "keybase",
+      "adapter": "keybase_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://keybase.io/torvalds",
+          "endpoint": "https://keybase.io/_/api/1.0/user/lookup.json?usernames=torvalds&fields=basics%2Cprofile%2Cpublic_keys%2Cproofs_summary",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:02.090227+00:00",
+          "raw_response_sha256": "ae4e2e3d1c85e605e0412194e836593ac7ccebb66789e7cf4eeed0619ed47832",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "ae4e2e3d1c85e605e0412194e836593ac7ccebb66789e7cf4eeed0619ed47832",
+          "extracted_name_present": true,
+          "extracted_text_characters": 2,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://keybase.io/_/api/1.0/user/lookup.json?usernames=torvalds&fields=basics%2Cprofile%2Cpublic_keys%2Cproofs_summary",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:02.090227+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "steam",
+      "adapter": "steam_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://steamcommunity.com/id/torvalds",
+          "endpoint": "https://steamcommunity.com/id/torvalds?xml=1",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:02.965268+00:00",
+          "raw_response_sha256": "99de1af2e9bed1eff1425e127ef040b52d9e0c63a6566ad297c046dd69f6e72b",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "d0f0cec8c7e4cdfec3f2b9d60122bfce50d441bfe54c0ca8b38fdd28f9ee685e",
+          "extracted_name_present": true,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://steamcommunity.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:00.217801+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://steamcommunity.com/id/torvalds?xml=1",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:02.965268+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "devto",
+      "adapter": "devto_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "sindresorhus",
+          "profile_url": "https://dev.to/sindresorhus",
+          "endpoint": "https://dev.to/api/users/by_username?url=sindresorhus",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:00.418162+00:00",
+          "raw_response_sha256": "8ecc12324bf29e2e6278755e78d2f5761687cff506eff6aaee8ea2e35b7e9596",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "8020e1edb2aa3e05f9dc2b4d7ed64a376febe48d83008a244242f759d26670a1",
+          "extracted_name_present": true,
+          "extracted_text_characters": 60,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://dev.to/api/users/by_username?url=sindresorhus",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:00.418162+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "rubygems",
+      "adapter": "rubygems_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://rubygems.org/profiles/torvalds",
+          "endpoint": "https://rubygems.org/api/v1/profiles/torvalds.json",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:03.874579+00:00",
+          "raw_response_sha256": "9c43fca1e3a70f4bd68d85e62b160f4bcbd8ca4c37011b4d7f9779ae9bfd7c06",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "8a5cb78c34a6758649ad6dda84948e6ad5b3e805216813fe6e1fbb70db44989c",
+          "extracted_name_present": true,
+          "extracted_text_characters": 22,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://rubygems.org/api/v1/profiles/torvalds.json",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:03.874579+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "hackernews",
+      "adapter": "hackernews_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "gvanrossum",
+          "profile_url": "https://news.ycombinator.com/user?id=gvanrossum",
+          "endpoint": "https://hacker-news.firebaseio.com/v0/user/gvanrossum.json",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:03.876863+00:00",
+          "raw_response_sha256": "d15a4ba08f89917b20bcfb17fa1aa3f115fda719cf6dac9fab6732dd570339ff",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "c9dc4842d1a22c85e4587a273522e600ecdabc2958b1b22add2db61acd0058e5",
+          "extracted_name_present": true,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://hacker-news.firebaseio.com/v0/user/gvanrossum.json",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:03.876863+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "chess",
+      "adapter": "chess_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://chess.com/member/torvalds",
+          "endpoint": "https://api.chess.com/pub/player/torvalds",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:10.155406+00:00",
+          "raw_response_sha256": "e048043712d87d2b77ade41a2c3a8757ada8a87f28f5694a46b9c2eb2bbd9b65",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "b22086784279f1435fe4d4bf988e3a8b0913f74eb129f1d44de899f96cc3856b",
+          "extracted_name_present": true,
+          "extracted_text_characters": 19,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://api.chess.com/pub/player/torvalds",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:10.155406+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "bluesky",
+      "adapter": "bluesky_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://bsky.app/profile/torvalds.bsky.social",
+          "endpoint": "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=torvalds.bsky.social",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:10.160038+00:00",
+          "raw_response_sha256": "a382b5fdffac25a281b11794107163a9826189fa75377f7e98e265cf0728aa93",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "a217d38d33014f6d142793efe657ce5a729d1b03de147d56fa380bd80946e069",
+          "extracted_name_present": true,
+          "extracted_text_characters": 21,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=torvalds.bsky.social",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:10.160038+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "gravatar",
+      "adapter": "gravatar_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "gvanrossum",
+          "profile_url": "https://gravatar.com/gvanrossum",
+          "endpoint": "https://api.gravatar.com/v3/profiles/gvanrossum",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:12.742866+00:00",
+          "raw_response_sha256": "83bb8bad8b75a3c1e310afc27ee5acb931f29310ad55bd39e1b91b63efe47c47",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "1869f5c33e527bfe47608eb9a337567052b00a377c76947388db6561199f7401",
+          "extracted_name_present": true,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://api.gravatar.com/v3/profiles/gvanrossum",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:12.742866+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "bitbucket",
+      "adapter": "bitbucket_profile",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "x",
+      "adapter": "x_profile",
+      "classification": "BLOCKED-AUTH",
+      "reason": "BLOCKED-AUTH: X_BEARER_TOKEN missing or invalid; no request sent",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://x.com/torvalds",
+          "endpoint": "https://api.x.com/2/users/by/username/torvalds?user.fields=created_at,description,entities,protected,url,verified",
+          "status": 0,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:06.714975+00:00",
+          "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "916b37cb3dc88d7f7ccda469622ef8f0e112d3b164c4b370196b2f0e0e3c58e7",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": []
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "reddit",
+      "adapter": "public_html",
+      "classification": "BLOCKED-ROBOTS",
+      "reason": "robots.txt disallows this URL",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://reddit.com/user/torvalds",
+          "endpoint": "https://reddit.com/user/torvalds",
+          "status": 0,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:09.387414+00:00",
+          "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://reddit.com/robots.txt",
+              "status": 301,
+              "fetched_at": "2026-11-16T15:58:09.280685+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.reddit.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:09.386726+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "linkedin",
+      "adapter": "public_html",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "npm",
+      "adapter": "public_html",
+      "classification": "BLOCKED-ROBOTS",
+      "reason": "robots.txt inaccessible; page not fetched",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://npmjs.com/~torvalds",
+          "endpoint": "https://npmjs.com/~torvalds",
+          "status": 0,
+          "state": "unknown",
+          "fetched_at": "2026-11-16T15:58:11.947673+00:00",
+          "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://npmjs.com/robots.txt",
+              "status": 301,
+              "fetched_at": "2026-11-16T15:58:09.309350+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.npmjs.com/robots.txt",
+              "status": 403,
+              "fetched_at": "2026-11-16T15:58:11.946100+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "pypi",
+      "adapter": "public_html",
+      "classification": "BLOCKED-BOT-CHECK",
+      "reason": "Bot-check response; no bypass attempted",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://pypi.org/user/torvalds",
+          "endpoint": "https://pypi.org/user/torvalds",
+          "status": 200,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:14.791943+00:00",
+          "raw_response_sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "628207fa85986ef0d971726d53b3de871a5d03da26bf0e70dc6e1646b7e4071a",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://pypi.org/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:13.643758+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://pypi.org/user/torvalds",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:14.791943+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "crates",
+      "adapter": "crates_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "sindresorhus",
+          "profile_url": "https://crates.io/users/sindresorhus",
+          "endpoint": "https://crates.io/api/v1/users/sindresorhus",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:14.785531+00:00",
+          "raw_response_sha256": "54db6b73e9b95c4ddf01dd414f5470d97d33823c650de879c0760c81667f713d",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "dc80313193948ea637cca833abb181a9251c42a0d929af79ab69cec163a9a8c2",
+          "extracted_name_present": true,
+          "extracted_text_characters": 177,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://crates.io/api/v1/users/sindresorhus",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:14.785531+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "dockerhub",
+      "adapter": "dockerhub_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://hub.docker.com/u/torvalds",
+          "endpoint": "https://hub.docker.com/v2/users/torvalds/",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:13.855095+00:00",
+          "raw_response_sha256": "448f04f657ef5a156f14b3af64dd6321b128f36f3c2ebd966172f0ef44f3183b",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "45314cd85e3b3cb15f0f8d279e3499d284f2dfdef9bff0ab13822d09bbb28a7c",
+          "extracted_name_present": true,
+          "extracted_text_characters": 259,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://hub.docker.com/v2/users/torvalds/",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:13.855095+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "medium",
+      "adapter": "public_html",
+      "classification": "BLOCKED-CLOUDFLARE",
+      "reason": "Access denied; no alternate identity, CAPTCHA handling or bypass attempted",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://medium.com/@torvalds",
+          "endpoint": "https://medium.com/@torvalds",
+          "status": 403,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:17.725374+00:00",
+          "raw_response_sha256": "fff5b3f83db5a5205fffa54da5a27ee7c5f4fc22211346a4fc37e7627144baa6",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "0f6798ee31d8bfad9961f5f766e624dcf0ecd6d9011b5b8f48e8c04c3598e7cd",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://medium.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:13.688934+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://medium.com/@torvalds",
+              "status": 403,
+              "fetched_at": "2026-11-16T15:58:17.725374+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "hashnode",
+      "adapter": "hashnode_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "sindresorhus",
+          "profile_url": "https://hashnode.com/@sindresorhus",
+          "endpoint": "https://gql-beta.hashnode.com/",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:14.785531+00:00",
+          "raw_response_sha256": "f4bf3f81d49c9974d4dd36367499386ae7e508c8c74353bd2cb4818eb314a868",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "b49c4e1d5cf9cb3541c6d885e1611efd8a6a6b2cfbc151071a8fc0532ecdcb9a",
+          "extracted_name_present": true,
+          "extracted_text_characters": 41,
+          "http_attempts": [
+            {
+              "method": "POST",
+              "url": "https://gql-beta.hashnode.com/",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:14.785531+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "substack",
+      "adapter": "substack_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://substack.com/@torvalds",
+          "endpoint": "https://substack.com/@torvalds",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:20.670223+00:00",
+          "raw_response_sha256": "5b5362ed7febc7b1a1e4033280b9f5b23fc389e8eecde014f5a3f850da974bb2",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "334da5dcbcaaa993ed200f8923c222d0eb1840cf28717a319594960ff8a56890",
+          "extracted_name_present": true,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://substack.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:18.780889+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://substack.com/@torvalds",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:20.670223+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "threads",
+      "adapter": "public_html",
+      "classification": "BLOCKED-ROBOTS",
+      "reason": "robots.txt disallows this URL",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://threads.com/@torvalds",
+          "endpoint": "https://threads.com/@torvalds",
+          "status": 0,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:19.863515+00:00",
+          "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://threads.com/robots.txt",
+              "status": 301,
+              "fetched_at": "2026-11-16T15:58:18.745312+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.threads.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:19.858241+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "lobsters",
+      "adapter": "public_html",
+      "classification": "BLOCKED-ROBOTS",
+      "reason": "robots.txt disallows this URL",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://lobste.rs/u/torvalds",
+          "endpoint": "https://lobste.rs/u/torvalds",
+          "status": 0,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:19.056180+00:00",
+          "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://lobste.rs/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:19.056180+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "kaggle",
+      "adapter": "kaggle_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://kaggle.com/torvalds",
+          "endpoint": "https://www.kaggle.com/torvalds",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:26.382704+00:00",
+          "raw_response_sha256": "5c84d59f4e0b72295a896e44893c708673105c87f29921e8b565d65814bde886",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "e294a7cbe8d0456f0b6d4962d63935abb188e6ce4e580612268ae08c0eabca0b",
+          "extracted_name_present": true,
+          "extracted_text_characters": 29,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://kaggle.com/robots.txt",
+              "status": 302,
+              "fetched_at": "2026-11-16T15:58:18.860272+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.kaggle.com/robots.txt",
+              "status": 404,
+              "fetched_at": "2026-11-16T15:58:19.865049+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://kaggle.com/torvalds",
+              "status": 302,
+              "fetched_at": "2026-11-16T15:58:21.513142+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.kaggle.com/robots.txt",
+              "status": 404,
+              "fetched_at": "2026-11-16T15:58:24.497331+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.kaggle.com/torvalds",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:26.382704+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "aboutme",
+      "adapter": "aboutme_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "kentcdodds",
+          "profile_url": "https://about.me/kentcdodds",
+          "endpoint": "https://about.me/kentcdodds",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:21.525258+00:00",
+          "raw_response_sha256": "eccca0f22686f1f8faea1d4be512001aff0b07e8b4a2ee2e3fd12c9e1a2f95a7",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "ca59c59ae8fd548b9aee117131edc8fc99fbb543d670dcc4d45a015fa45dc67d",
+          "extracted_name_present": true,
+          "extracted_text_characters": 25,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://about.me/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:19.845459+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://about.me/kentcdodds",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:21.525258+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "linktr",
+      "adapter": "public_html",
+      "classification": "BLOCKED-ROBOTS",
+      "reason": "robots.txt disallows this URL",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://linktr.ee/torvalds",
+          "endpoint": "https://linktr.ee/torvalds",
+          "status": 0,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:22.690364+00:00",
+          "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://linktr.ee/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:22.675351+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "behance",
+      "adapter": "behance_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "defunkt",
+          "profile_url": "https://behance.net/defunkt",
+          "endpoint": "https://www.behance.net/defunkt",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:30.551243+00:00",
+          "raw_response_sha256": "7315c21904d27b04d22457bca8ba61b9144e7aae67ecccfbb232afba399d09b7",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "21462bf43fac6de9afa54d8478ec5b7bece5ffc78a2a869d03841db1b0315ce6",
+          "extracted_name_present": true,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://behance.net/robots.txt",
+              "status": 301,
+              "fetched_at": "2026-11-16T15:58:22.595245+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.behance.net/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:24.490135+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://behance.net/defunkt",
+              "status": 301,
+              "fetched_at": "2026-11-16T15:58:26.107559+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.behance.net/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:26.138730+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.behance.net/defunkt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:30.551243+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "dribbble",
+      "adapter": "dribbble_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "sindresorhus",
+          "profile_url": "https://dribbble.com/sindresorhus",
+          "endpoint": "https://dribbble.com/sindresorhus/collections",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:31.520417+00:00",
+          "raw_response_sha256": "a2b240b68560d207f817684d6f136f06bf347ba88ef04d9fb6039b8707b73ad7",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "70dd6e45094a5ba3d291f99caad66f25c362f70533719892fe6bf096ba19f5dd",
+          "extracted_name_present": true,
+          "extracted_text_characters": 197,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://dribbble.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:27.996678+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://dribbble.com/sindresorhus",
+              "status": 302,
+              "fetched_at": "2026-11-16T15:58:30.525737+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://dribbble.com/sindresorhus/collections",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:31.520417+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "flickr",
+      "adapter": "public_html",
+      "classification": "BLOCKED-ROBOTS",
+      "reason": "robots.txt disallows this URL",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://flickr.com/people/torvalds",
+          "endpoint": "https://flickr.com/people/torvalds",
+          "status": 0,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:24.487520+00:00",
+          "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://flickr.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:24.487520+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "vimeo",
+      "adapter": "vimeo_profile",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "youtube",
+      "adapter": "youtube_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "gvanrossum",
+          "profile_url": "https://youtube.com/@gvanrossum",
+          "endpoint": "https://www.youtube.com/@gvanrossum",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:32.800742+00:00",
+          "raw_response_sha256": "4c3600ae47107eabb5a97915d28fabebf4ff103fce29acef954a7356628418c4",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "f4d51dd53c442e9547f918b5791fefb9c3488c456490cacdbfaa7a4023a04243",
+          "extracted_name_present": true,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://youtube.com/robots.txt",
+              "status": 301,
+              "fetched_at": "2026-11-16T15:58:26.177319+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.youtube.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:26.326628+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://youtube.com/@gvanrossum",
+              "status": 301,
+              "fetched_at": "2026-11-16T15:58:30.525737+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.youtube.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:32.498074+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.youtube.com/@gvanrossum",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:32.797374+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "twitch",
+      "adapter": "twitch_profile",
+      "classification": "BLOCKED-AUTH",
+      "reason": "BLOCKED-AUTH: TWITCH_ACCESS_TOKEN and matching TWITCH_CLIENT_ID required; no request sent",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://twitch.tv/torvalds",
+          "endpoint": "https://api.twitch.tv/helix/users?login=torvalds",
+          "status": 0,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:25.270449+00:00",
+          "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": []
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "letterboxd",
+      "adapter": "public_html",
+      "classification": "BLOCKED-CLOUDFLARE",
+      "reason": "Access denied; no alternate identity, CAPTCHA handling or bypass attempted",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://letterboxd.com/torvalds",
+          "endpoint": "https://letterboxd.com/torvalds",
+          "status": 403,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:28.026038+00:00",
+          "raw_response_sha256": "234a4fe8e32dd548db017183a25e8255da7a5bb8797d2b0048af5affcb2609f2",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "a7a8474e855b9f7ce803e55938b1e2c8d696fabae033044d4f674916649a7d0b",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://letterboxd.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:26.155015+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://letterboxd.com/torvalds",
+              "status": 403,
+              "fetched_at": "2026-11-16T15:58:28.026038+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "goodreads",
+      "adapter": "public_html",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "duolingo",
+      "adapter": "public_html",
+      "classification": "BLOCKED-ROBOTS",
+      "reason": "robots.txt disallows this URL",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://duolingo.com/profile/torvalds",
+          "endpoint": "https://duolingo.com/profile/torvalds",
+          "status": 0,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:35.045098+00:00",
+          "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://duolingo.com/robots.txt",
+              "status": 302,
+              "fetched_at": "2026-11-16T15:58:32.719998+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.duolingo.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:35.045098+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "strava",
+      "adapter": "public_html",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "spotify",
+      "adapter": "public_html",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "soundcloud",
+      "adapter": "soundcloud_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://soundcloud.com/torvalds",
+          "endpoint": "https://soundcloud.com/torvalds",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:35.846579+00:00",
+          "raw_response_sha256": "d611adb87d87c3582e6ed69341e677a47e77d3263c54ab904ed6df8e72627783",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "c76c2cd1225e549f01e5c6e310e4bd6fdeb36b2aef913d3a3fcde67b6e3327c3",
+          "extracted_name_present": true,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://soundcloud.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:33.964347+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://soundcloud.com/torvalds",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:35.846579+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "pinterest",
+      "adapter": "public_html",
+      "classification": "BLOCKED-ROBOTS",
+      "reason": "robots.txt disallows this URL",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://pinterest.com/torvalds",
+          "endpoint": "https://pinterest.com/torvalds",
+          "status": 0,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:33.982825+00:00",
+          "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://pinterest.com/robots.txt",
+              "status": 308,
+              "fetched_at": "2026-11-16T15:58:32.555161+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.pinterest.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:33.965853+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "tumblr",
+      "adapter": "public_html",
+      "classification": "BLOCKED-ROBOTS",
+      "reason": "robots.txt inaccessible; page not fetched",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://tumblr.com/torvalds",
+          "endpoint": "https://tumblr.com/torvalds",
+          "status": 0,
+          "state": "unknown",
+          "fetched_at": "2026-11-16T15:58:36.906652+00:00",
+          "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://tumblr.com/robots.txt",
+              "status": 0,
+              "fetched_at": "2026-11-16T15:58:32.575101+00:00",
+              "error": "RemoteProtocolError"
+            },
+            {
+              "method": "GET",
+              "url": "https://tumblr.com/robots.txt",
+              "status": 0,
+              "fetched_at": "2026-11-16T15:58:34.862948+00:00",
+              "error": "RemoteProtocolError"
+            },
+            {
+              "method": "GET",
+              "url": "https://tumblr.com/robots.txt",
+              "status": 0,
+              "fetched_at": "2026-11-16T15:58:36.906652+00:00",
+              "error": "RemoteProtocolError"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "quora",
+      "adapter": "public_html",
+      "classification": "BLOCKED-ROBOTS",
+      "reason": "robots.txt disallows this URL",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://quora.com/profile/torvalds",
+          "endpoint": "https://quora.com/profile/torvalds",
+          "status": 0,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:40.494849+00:00",
+          "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://quora.com/robots.txt",
+              "status": 308,
+              "fetched_at": "2026-11-16T15:58:35.902668+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.quora.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:40.466130+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "telegram",
+      "adapter": "telegram_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://t.me/torvalds",
+          "endpoint": "https://t.me/torvalds",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:41.421384+00:00",
+          "raw_response_sha256": "886f463618dd3335b61465b6c5ab5915ef5d19086457b62d8e9979d852ffb77d",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "33fb1a3af287437a361c772027fd62d7c1627935fc03727e61c6fe4b9dc19892",
+          "extracted_name_present": true,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://t.me/robots.txt",
+              "status": 404,
+              "fetched_at": "2026-11-16T15:58:36.875248+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://t.me/torvalds",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:41.421384+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "wattpad",
+      "adapter": "wattpad_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "gvanrossum",
+          "profile_url": "https://wattpad.com/user/gvanrossum",
+          "endpoint": "https://www.wattpad.com/user/gvanrossum",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:48.205700+00:00",
+          "raw_response_sha256": "f223ca718d3f9885d738aac2913ee75e5a906676489abcfb7213104030cc467c",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "3c18b63297557fba01b27a8e11fd0226b78037e8924516a137ea7d91dcf78500",
+          "extracted_name_present": true,
+          "extracted_text_characters": 1148,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://wattpad.com/robots.txt",
+              "status": 301,
+              "fetched_at": "2026-11-16T15:58:36.780471+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.wattpad.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:41.415013+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://wattpad.com/user/gvanrossum",
+              "status": 301,
+              "fetched_at": "2026-11-16T15:58:46.395541+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.wattpad.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:46.712289+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.wattpad.com/user/gvanrossum",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:48.205700+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "instagram",
+      "adapter": "public_html",
+      "classification": "BLOCKED-ROBOTS",
+      "reason": "robots.txt disallows this URL",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://instagram.com/torvalds",
+          "endpoint": "https://instagram.com/torvalds",
+          "status": 0,
+          "state": "blocked",
+          "fetched_at": "2026-11-16T15:58:46.698585+00:00",
+          "raw_response_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://instagram.com/robots.txt",
+              "status": 301,
+              "fetched_at": "2026-11-16T15:58:40.461364+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://www.instagram.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:46.686704+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "stackoverflow",
+      "adapter": "public_html",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "stackexchange",
+      "adapter": "public_html",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "orcid",
+      "adapter": "public_html",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "googlescholar",
+      "adapter": "public_html",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "semanticscholar",
+      "adapter": "public_html",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "researchgate",
+      "adapter": "public_html",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "arxiv",
+      "adapter": "public_html",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "discord",
+      "adapter": "discord_profile",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "bandcamp",
+      "adapter": "bandcamp_profile",
+      "classification": "FAIL",
+      "reason": "Bandcamp artist URL redirects to a signup page; no artist profile observed and no conclusion about fan-account absence",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://torvalds.bandcamp.com/",
+          "endpoint": "https://bandcamp.com/signup?new_domain=torvalds",
+          "status": 200,
+          "state": "unknown",
+          "fetched_at": "2026-11-16T15:58:50.305117+00:00",
+          "raw_response_sha256": "7984547be611d742daf4f9e9a53caf05e25bf28746991b0b0f642c80269ce370",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "72f06e1233aea1c0e9909bc506235feda1d2d1b27fb9e47dec31d7efd9a51a12",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://torvalds.bandcamp.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:46.553294+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://torvalds.bandcamp.com/",
+              "status": 303,
+              "fetched_at": "2026-11-16T15:58:48.422695+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://bandcamp.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:48.579299+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://bandcamp.com/signup?new_domain=torvalds",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:50.305117+00:00"
+            }
+          ]
+        },
+        {
+          "canary_handle": "gvanrossum",
+          "profile_url": "https://gvanrossum.bandcamp.com/",
+          "endpoint": "https://bandcamp.com/signup?new_domain=gvanrossum",
+          "status": 200,
+          "state": "unknown",
+          "fetched_at": "2026-11-16T15:58:52.962177+00:00",
+          "raw_response_sha256": "0b91b4d18ebff783297a6a3aa9c554ee71eb1042030781aff01bf07fe1f80c21",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "72f06e1233aea1c0e9909bc506235feda1d2d1b27fb9e47dec31d7efd9a51a12",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://gvanrossum.bandcamp.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:50.463283+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://gvanrossum.bandcamp.com/",
+              "status": 303,
+              "fetched_at": "2026-11-16T15:58:52.268751+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://bandcamp.com/signup?new_domain=gvanrossum",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:52.962177+00:00"
+            }
+          ]
+        },
+        {
+          "canary_handle": "defunkt",
+          "profile_url": "https://defunkt.bandcamp.com/",
+          "endpoint": "https://defunkt.bandcamp.com/album/live-at-channel-zero",
+          "status": 200,
+          "state": "unknown",
+          "fetched_at": "2026-11-16T15:58:57.042678+00:00",
+          "raw_response_sha256": "151edfd7d49e5bc2f1f8179a64deb06723f0c3bd7ced7e8bed636668a18fddc5",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "7e9258326432ab54ea49f904c9013688d7f6196a125251141c017b7de270b1ca",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://defunkt.bandcamp.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:53.130538+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://defunkt.bandcamp.com/",
+              "status": 303,
+              "fetched_at": "2026-11-16T15:58:54.958017+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://defunkt.bandcamp.com/album/live-at-channel-zero",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:57.042678+00:00"
+            }
+          ]
+        },
+        {
+          "canary_handle": "sindresorhus",
+          "profile_url": "https://sindresorhus.bandcamp.com/",
+          "endpoint": "https://bandcamp.com/signup?new_domain=sindresorhus",
+          "status": 200,
+          "state": "unknown",
+          "fetched_at": "2026-11-16T15:58:59.965205+00:00",
+          "raw_response_sha256": "0498c7b03c49b2c4f97526d824d1d169cc3c0ac1efa6bd25e6a5658639850652",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "72f06e1233aea1c0e9909bc506235feda1d2d1b27fb9e47dec31d7efd9a51a12",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://sindresorhus.bandcamp.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:57.466076+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://sindresorhus.bandcamp.com/",
+              "status": 303,
+              "fetched_at": "2026-11-16T15:58:59.208942+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://bandcamp.com/signup?new_domain=sindresorhus",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:59.965205+00:00"
+            }
+          ]
+        },
+        {
+          "canary_handle": "kentcdodds",
+          "profile_url": "https://kentcdodds.bandcamp.com/",
+          "endpoint": "https://bandcamp.com/signup?new_domain=kentcdodds",
+          "status": 200,
+          "state": "unknown",
+          "fetched_at": "2026-11-16T15:59:02.707044+00:00",
+          "raw_response_sha256": "0d8693d2832034b2ad66cb670385f9e3ead17f3baf6119dbb952870e751a4ecb",
+          "substantive_evidence": false,
+          "evidence_quote_sha256": "72f06e1233aea1c0e9909bc506235feda1d2d1b27fb9e47dec31d7efd9a51a12",
+          "extracted_name_present": false,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://kentcdodds.bandcamp.com/robots.txt",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:59:00.125108+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://kentcdodds.bandcamp.com/",
+              "status": 303,
+              "fetched_at": "2026-11-16T15:59:02.012977+00:00"
+            },
+            {
+              "method": "GET",
+              "url": "https://bandcamp.com/signup?new_domain=kentcdodds",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:59:02.707044+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "mastodon",
+      "adapter": "mastodon_profile",
+      "classification": "PASS",
+      "reason": "Real HTTP response, account-bound parser, nonempty extracted fields",
+      "trials": [
+        {
+          "canary_handle": "torvalds",
+          "profile_url": "https://mastodon.social/@torvalds",
+          "endpoint": "https://mastodon.social/api/v1/accounts/lookup?acct=torvalds",
+          "status": 200,
+          "state": "ok",
+          "fetched_at": "2026-11-16T15:58:46.770281+00:00",
+          "raw_response_sha256": "30dd938b78d2a8e437dd1c890e7d7abac7e866b5e16777ee598de6562fdd68d4",
+          "substantive_evidence": true,
+          "evidence_quote_sha256": "fc9f2fff95acb488af55254b3e7ade6abbdfc09abdf415f57e344b2380aea5a3",
+          "extracted_name_present": true,
+          "extracted_text_characters": 0,
+          "http_attempts": [
+            {
+              "method": "GET",
+              "url": "https://mastodon.social/api/v1/accounts/lookup?acct=torvalds",
+              "status": 200,
+              "fetched_at": "2026-11-16T15:58:46.770281+00:00"
+            }
+          ]
+        }
+      ],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    },
+    {
+      "platform": "whois",
+      "adapter": "json_profile",
+      "classification": "BLOCKED-IDENTIFIER",
+      "reason": "Requires a service ID or domain; an unrelated username cannot be substituted",
+      "trials": [],
+      "retained_profile_data": false,
+      "scope": "Adapter protocol check only; no graph, chaining or identity inference"
+    }
+  ],
+  "canary_policy": "Only operator-authorized public developer handles. Raw responses and extracted personal values not persisted. Hashes, endpoints, parser outcomes and timestamps retained.",
+  "fixture_claim": "No recorded fixtures are created from canary profiles"
+}

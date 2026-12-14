@@ -1,0 +1,12 @@
+{
+  "url": "https://theorg.com/people-directory/a-273",
+  "status": 200,
+  "headers": {
+    "content-type": "text/html; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T08:04:34.337003+00:00",
+  "state": "blocked",
+  "note": "",
+  "body_hash": "b859a78707a1369e90134674d6846da8db9b821234f692c1a35a7743d8249389",
+  "request_body": ""
+}

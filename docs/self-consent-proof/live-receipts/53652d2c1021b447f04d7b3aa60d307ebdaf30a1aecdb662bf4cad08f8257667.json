@@ -1,0 +1,12 @@
+{
+  "url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=c8ed811b2699a3cf65616e16d7ccebc4e7183cbfa1ff003d5df98587fa1bc86c",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-11-14T08:09:14.577835+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "787162c0d187a591aa08a71f960d0f44531b7b6da4fb0f5fd64c5e3d7a2030e6",
+  "request_body": "{\"max_completion_tokens\":2048,\"messages\":[{\"content\":\"Use browser_search to execute the user's exact public-web query, preserving quoted strings. Search the general web, not just news. Return at most ten relevant source URLs. Search once; do not open individual pages. Do not infer identity or invent account links.\",\"role\":\"system\"},{\"content\":\"\\\"akshaydamle95@gmail.com\\\"\",\"role\":\"user\"}],\"model\":\"openai/gpt-oss-20b\",\"reasoning_effort\":\"low\",\"tool_choice\":\"required\",\"tools\":[{\"type\":\"browser_search\"}]}"
+}

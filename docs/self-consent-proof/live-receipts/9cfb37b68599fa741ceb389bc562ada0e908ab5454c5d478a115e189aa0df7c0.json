@@ -1,0 +1,12 @@
+{
+  "url": "https://medium.com/@akshaydamle.code/followers",
+  "status": 403,
+  "headers": {
+    "content-type": "text/html; charset=UTF-8"
+  },
+  "fetched_at": "2026-11-14T08:08:53.686854+00:00",
+  "state": "blocked",
+  "note": "",
+  "body_hash": "f4f4a48e2ca0d42bd0f1153a9f9f5ac1c096bb38fc54bf3301f5a053b906869a",
+  "request_body": ""
+}

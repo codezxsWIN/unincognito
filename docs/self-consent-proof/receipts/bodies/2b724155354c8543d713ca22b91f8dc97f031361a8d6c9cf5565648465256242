@@ -1,0 +1,21 @@
+# www.robotstxt.org/
+
+# Allow crawling of all content
+User-agent: *
+Disallow: /unsubscribe
+Disallow: /reset-password
+Disallow: /embed
+Disallow: /full-screen
+Disallow: /api/*
+
+# Position/job/team/office overlays on company pages (?p=/?person=/?j=/?job=/?team=/?office=).
+# These share the company page HTML + canonical; block crawling of soft variants
+# (including redirects from /org/.../org-chart/..., /positions/..., /jobs/..., /teams/..., and /offices/...).
+Disallow: /*?*p=
+Disallow: /*?*person=
+Disallow: /*?*j=
+Disallow: /*?*job=
+Disallow: /*?*team=
+Disallow: /*?*office=
+
+Sitemap: https://cdn.theorg.com/sitemap.xml

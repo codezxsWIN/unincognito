@@ -1,0 +1,2207 @@
+
+<!DOCTYPE html>
+<html class="no-js" lang="en_AU" />
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, maximum-scale=1, user-scalable=no" />
+    <title>Jaslok</title>
+    <META NAME="description" CONTENT="Jaslok"/>
+    <META NAME="keywords" CONTENT="Jaslok"/>
+    <META NAME="news_keywords" CONTENT="Jaslok"/>
+    <META NAME="abstract" CONTENT="Jaslok"/>
+    <META NAME="dc.source" CONTENT="Jaslok"/>
+    <META NAME="dc.title" CONTENT="Jaslok"/>
+    <META NAME="dc.keywords" CONTENT="Jaslok"/>
+    <META NAME="dc.description" CONTENT="Jaslok"/>
+    <link rel="canonical" href="Jaslok"/>
+    <link rel="alternate" hreflang="en-us" href="Jaslok" />
+
+    <META NAME="robot" CONTENT="Jaslok"/>
+    <META NAME="copyright" CONTENT="Jaslok"/>
+    <META NAME="author" CONTENT="Jaslok"/>
+    <meta property="og:locale" content="Jaslok"/>
+    <meta property="og:type" content="Jaslok"/>
+
+    <meta property="og:title" content="Jaslok"/>
+    <meta property="og:description" content="Jaslok"/>
+    <meta property="og:url" content="Jaslok"/>
+    <meta property="og:site_name" content="Jaslok"/>
+    <meta property="og:image" content="Jaslok"/>
+    <meta property="fb:admins" content="Jaslok"/>
+
+       <!-- for Twitter -->
+    <meta name="twitter:card" content="Jaslok"/>
+    <meta name="twitter:site" content="Jaslok"/>
+    <meta name="twitter:creator" content="Jaslok"/>
+    <meta name="twitter:title" content="Jaslok"/>
+    <meta name="twitter:description" content="Jaslok"/>
+    <meta name="twitter:image:src" content="Jaslok"/>
+    <meta name="canonical" href="Jaslok"/>
+
+    <!--<article itemscope itemtype="Jaslok">-->
+    <meta itemprop="name" content="Jaslok"/>
+    <meta itemprop="description" content="Jaslok"/>
+    <meta itemprop="url" content="Jaslok"/>
+    <meta itemprop="image" content="Jaslok"/>
+    <meta itemprop="author" name="Jaslok"/>
+    <meta itemprop="organization" name="Jaslok"/>
+    <meta http-equiv="Cache-control" content="public">
+    <link href="https://jaslokhospital.net/uploads/frontend/images/fav_icon.png" rel="shortcut icon" type="image/png" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/18.2.1/css/intlTelInput.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+
+    <link rel="stylesheet" type="text/css" href="https://jaslokhospital.net/assets/front-update/css/slick.css?v=1794643140" />
+    <link rel="stylesheet" type="text/css" href="https://jaslokhospital.net/assets/front-update/css/slick-theme.css?v=1794643140" />
+    <!-- <link rel="stylesheet" type="text/css" href="css/carouselTicker.css" /> -->
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- select2 css removed: not used anymore, replaced with custom search dropdown -->
+
+   <link rel="stylesheet" type="text/css" href="https://jaslokhospital.net/assets/front-update/css/style.min.css?v=1794643140" />
+    <link rel="stylesheet" type="text/css" href="https://jaslokhospital.net/assets/front-update/css/new-custom.css?v=1794643140" />
+    <link rel="shortcut icon" type="image/x-icon" href="#" />
+    <style>
+        #kenytChatBubble.style1 .kbubble-container{
+            bottom: 60px;
+        }
+        #kenytChatBubble.style1 #kenytBubbleContainer{
+            top: -120px;
+        }
+
+        #phoneModal  .contact-card {
+          transition: all 0.3s ease;
+          background: #fff;
+        }
+        #phoneModal  .contact-card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+        }
+        #phoneModal  .icon-circle {
+          width: 40px;
+          height: 40px;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          font-size: 1.2rem;
+          background: linear-gradient(135deg, #2fa36b, #47c987);
+        }
+        #phoneModal  .fs-7 {
+          font-size: 0.75rem;
+        }
+        #phoneModal  .btn-gradient-close {
+          background: linear-gradient(135deg, #2fa36b, #47c987);
+        }
+
+.section-162 .partner-slider .partner-item img {
+    height: 140px!imporatnt;
+    object-fit: contain;
+    transition: all 0.35s ease;
+}
+
+.donation-cards .readMoreBtn{
+    min-width:130px;
+}
+.donation-cards .collapse{
+    transition: all .35s ease;
+    margin-bottom:15px;
+}
+.equal-height-cards .equal-card{
+    display:flex;
+    margin-bottom:25px;
+}
+.equal-height-cards .equal-card .cause-card{
+    display:flex;
+    flex-direction:column;
+    width:100%;
+    height:100%;
+}
+.equal-height-cards .equal-card .card-body{
+    display:flex;
+    flex-direction:column;
+    flex:1;
+}
+.equal-height-cards .equal-card .button-group{
+    margin-top:auto;
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+/* 2-line clamp for description */
+.donation-cards .cause-desc{
+    display:-webkit-box;
+    -webkit-line-clamp:2;
+    -webkit-box-orient:vertical;
+    overflow:hidden;
+    text-overflow:ellipsis;
+    transition:all .3s ease;
+}
+.donation-cards .cause-desc.expanded{
+    -webkit-line-clamp:unset;
+    display:block;
+    overflow:visible;
+}
+
+.state-path {
+    cursor: pointer;
+    transition: transform 0.25s ease, filter 0.25s ease, opacity 0.25s ease;
+    transform-origin: center;
+}
+.state-path:hover {
+    transform: scale(1.03);
+    filter: drop-shadow(0 0 10px rgba(255,255,255,0.6));
+    opacity: 0.92;
+}
+
+/* TAG STYLE */
+.custom-tag {
+    background: #f8f9fa;
+    color: #333;
+    padding: 8px 14px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.custom-tag:hover {
+    background: #fe914d;
+    color: #fff;
+}
+.section-68 small p{
+    color: red;
+}
+.section-68 .donation-form small p{
+    color: red;
+    font-size: 14px;
+}
+
+.partner-slider {
+    position: relative;
+    padding: 0 40px;
+}
+
+.partner-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    background: transparent;
+    border: none;
+    font-size: 28px;
+    color: #333;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.partner-arrow:hover {
+    color: #f0562b;
+}
+
+.partner-arrow-prev {
+    left: -10px;
+}
+
+.partner-arrow-next {
+    right: -10px;
+}
+
+@media (max-width: 576px) {
+    .partner-arrow {
+        font-size: 22px;
+    }
+}
+
+.partner-slider .slick-prev:before,
+.partner-slider .slick-next:before {
+    content: '' !important;
+    display: none;
+}
+
+.partner-slider .slick-arrow {
+    display: block !important;
+    width: auto;
+    height: auto;
+    background: transparent !important;
+}
+.partner-slider{
+    border: 0px!important;
+}
+
+.partner-slider .slick-arrow i {
+    font-size: 28px;
+    color: #fe914d;
+}
+
+.partner-slider .slick-prev {
+    left: -10px;
+    z-index: 10;
+}
+
+.partner-slider .slick-next {
+    right: -10px;
+    z-index: 10;
+}
+
+/* ============ NEW CUSTOM SEARCH (select2 replacement) ============ */
+.search-box{
+    position: relative;
+}
+.custom-search-input{
+    height: 55px !important;
+    border: 1px solid #ddd;
+    padding-left: 45px !important;
+    padding-right: 40px !important;
+    display: flex;
+    align-items: center;
+    border-radius: 8px;
+}
+.custom-search-input:focus{
+    box-shadow: none;
+    border-color: #fe914d;
+}
+.search-icon {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #888;
+    z-index: 10;
+}
+.clear-btn {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    display: none;
+    color: #999;
+    z-index: 10;
+}
+.clear-btn:hover {
+    color: red;
+}
+.search-suggestions-box{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 14px;
+    margin-top: 10px;
+    max-height: 380px;
+    overflow-y: auto;
+    box-shadow: 0 16px 40px rgba(0,0,0,0.12);
+    display: none;
+    z-index: 1080;
+    padding: 6px;
+}
+.search-suggestions-box.active{
+    display: block;
+    animation: searchDropFade .18s ease;
+}
+@keyframes searchDropFade{
+    from{ opacity:0; transform: translateY(-6px); }
+    to{ opacity:1; transform: translateY(0); }
+}
+.search-suggestions-box .suggestion-group-title{
+    padding: 12px 12px 6px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: .8px;
+    color: #b0b0b0;
+    font-weight: 700;
+}
+.search-suggestions-box .suggestion-group-title:first-child{
+    padding-top: 6px;
+}
+.search-suggestions-box .suggestion-item{
+    padding: 9px 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    font-size: 14.5px;
+    color: #2b2b2b;
+    border-radius: 10px;
+    transition: background .15s ease;
+}
+.search-suggestions-box .suggestion-item span{
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.search-suggestions-box .suggestion-item i{
+    margin-right: 12px;
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    border-radius: 50%;
+    background: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+}
+.search-suggestions-box .suggestion-item i.bi-person-badge{ color:#fe914d; background:#fff2ea; }
+.search-suggestions-box .suggestion-item i.bi-heart-pulse{ color:#dc3545; background:#fdecee; }
+.search-suggestions-box .suggestion-item i.bi-file-text{ color:#198754; background:#e9f7ef; }
+.search-suggestions-box .suggestion-doc-img{
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 12px;
+    border: 1px solid #eee;
+    background: #f5f5f5;
+}
+.search-suggestions-box .suggestion-item:hover,
+.search-suggestions-box .suggestion-item.active-item{
+    background: #fff6f0;
+}
+.search-suggestions-box .no-result,
+.search-suggestions-box .search-loading{
+    padding: 24px 15px;
+    color: #999;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* ---- Modern modal look ---- */
+#searchModal .modal-content{
+    border-radius: 20px;
+}
+#searchModal .modal-header{
+    padding: 24px 28px 8px;
+}
+#searchModal .modal-header .modal-title{
+    font-size: 19px;
+}
+#searchModal .modal-header .modal-title i{
+    color: #fe914d;
+}
+#searchModal .modal-body{
+    padding: 20px 28px 28px;
+}
+#searchModal .custom-search-input{
+    height: 58px !important;
+    border: 1.5px solid #eee;
+    background: #fafafa;
+    font-size: 15px;
+}
+#searchModal .custom-search-input:focus{
+    background: #fff;
+    border-color: #fe914d;
+}
+#searchModal .search-icon{
+    font-size: 19px;
+    color: #fe914d;
+}
+
+/* Bootstrap modal-content/modal-body clip overflow by default (for rounded corners),
+   which hides our absolutely-positioned dropdown. Force visible just for this modal. */
+#searchModal .modal-content,
+#searchModal .modal-body,
+#searchModal form {
+    overflow: visible !important;
+}
+#searchModal .modal-dialog {
+    overflow: visible;
+}
+/* ============ END NEW CUSTOM SEARCH ============ */
+
+    </style>
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8MVP4GR1PG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-8MVP4GR1PG');
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K67K3C66VY"></script>
+
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-K67K3C66VY');
+</script>
+
+<meta name="google-site-verification" content="NTVmcrt4QVeX_Wn_QMzcpp_tm1Iof1lj1MuiMDvRt2E" />
+<!-- Old tag -->
+<!-- Google Tag Manager -->
+
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+
+})(window,document,'script','dataLayer','GTM-T37KSFB');</script>
+
+<!-- End Google Tag Manager -->
+
+<!-- Google Tag Manager -->
+
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+
+})(window,document,'script','dataLayer','GTM-T37KSFB');</script>
+
+<!-- End Google Tag Manager -->
+
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-PJGJ2F3');</script>
+<!-- End Google Tag Manager -->
+
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PJGJ2F3"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-139535458-1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'UA-139535458-1');
+  </script>
+
+  <script type="text/javascript">    (function(c,l,a,r,i,t,y){        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);    })(window, document, "clarity", "script", "tf8ftja2w3"); </script>
+
+</head>
+<body data-instant-intensity="mousedown">
+
+<section class="topbar bg-oraneg">
+    <!-- first section -->
+    <div class="container">
+        <div class="row">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-5 d-none d-sm-none d-md-none d-lg-none d-xl-block ">
+                <div class="d-flex justify-content-between">
+                    <div class="d-flex align-items-center">
+                        <div>
+                            <a href="https://jaslokconnect1.jaslokhospital.net:4434/Onlinepayment/PatientPayment/Pages/Online_Payment.aspx" class="btn btn-primary green" title="Pay Online">Pay Online</a>
+                        </div>
+                        <div class="mx-2">
+                            <a href="https://jaslokhospital.net/international-patients" class="btn btn-primary green" title="International Patients">International Patients</a>
+                        </div>
+                        <div>
+                            <a href="https://jaslokhospital.net/patient-education-programme" class="jas-health" title="JAS Health"><img data-src="https://jaslokhospital.net/assets/front-update/images/jas-health.png" class="lazy" width="" height="" title="" alt="" /></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-4 d-flex align-items-center justify-content-center m-device">
+                <div class="d-flex justify-content-between ">
+                    <div class="d-flex justify-content-between download-section">
+                        <div class="d-flex align-items-center">
+                            <div class="image">
+                                <img data-src="https://jaslokhospital.net/assets/front-update/images/jem.jpeg" class="lazy" width="" height="" alt="">
+                            </div>
+                            <div class="ps-2">
+                                <b class="text-white">Get Jaslok Genie App</b>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-between barcode-section ms-3">
+                        <div class="d-flex align-items-center">
+                            <div class="image">
+                                <img data-src="https://jaslokhospital.net/assets/front-update/images/barcode.jpeg" class="lazy" width="" height="" alt="">
+                            </div>
+                            <div class="ps-2">
+                                <b class="text-white">Scan for App</b>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-sm-12 col-md-12 col-lg-12 col-xl-3 d-flex align-items-center justify-content-end emergencey-contact">
+                <div class="d-flex align-items-center emergencey-content ">
+                    <div class="icon">
+                        <i class="fa-solid fa-truck-medical text-danger"></i>
+                    </div>
+                    <div class="text-white text-end ms-3">
+                        <b><span class="text-danger">Emergency No.</span> <a href="tel:" class="text-danger" title="080 623 44444">080 623 44444</a></b>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<nav class="navbar navbar-expand-xl  bg-white">
+    <div class="container">
+        <a class="navbar-brand" href="https://jaslokhospital.net/" title="Site Name">
+            <img class="lazy" data-src="https://jaslokhospital.net/assets/front-update/images/jas-logo.png" width="250" alt="">
+        </a>
+
+        <div class="m-search">
+
+            <div class="d-flex align-items-center">
+                <a href="https://jaslokhospital.net/international-patients"  class="text-center me-2" title="International Patients">
+                    <div>
+                        <span class="bi bi-airplane fs-4"></span>
+                    </div>
+                </a>
+
+                <a href="javascript:void(0);"  class="text-center ms-2" data-bs-toggle="modal" data-bs-target="#searchModal" title="Search">
+                    <div>
+                        <span class="icon-search fs-4"></span>
+                    </div>
+                </a>
+            </div>
+            <div class="border-r mx-3"></div>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="bi bi-list text-orange"></span>
+            </button>
+        </div>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item dropdown single-dropdown">
+                    <a class="dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        About
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/about-jaslok">Overview</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/vison-mission">Vision & Mission</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/medical-service">Medical & Operational Excellence</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/milestones-achievements">Milestones & Achievements</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/accreditation">Accreditation</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/awards-certification">Awards</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/hospital-facilities">Hospital Facilities</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/csr">CSR</a></li>
+                        <li><a class="dropdown-item" href="charity">Charity</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class=" dropdown-toggle" href="javascript:;" title="Specialties"  id="dropdownMenuPlumbing" data-bs-toggle="dropdown" aria-expanded="false">Specialties</a>
+                    <div class="dropdown-menu py-xl-4 py-2" aria-labelledby="dropdownMenuPlumbing">
+                        <div class="container">
+                            
+                                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-5">
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-accident-emergency-hospital-in-mumbai" title="Accident and Emergency">
+                                                <div class="card speciality-card">
+                                                    <span>Accident and Emergency</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-anaesthesiologist-in-mumbai" title="Anaesthesiology">
+                                                <div class="card speciality-card">
+                                                    <span>Anaesthesiology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-ivf-hospital-in-mumbai" title="Assisted Reproduction (IVF)">
+                                                <div class="card speciality-card">
+                                                    <span>Assisted Reproduction (IVF)</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-audiology-speech-therapy-hospital-in-mumbai" title="Audiology & Speech Therapy">
+                                                <div class="card speciality-card">
+                                                    <span>Audiology & Speech Therapy</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-bariatric-surgery-hospital-in-mumbai" title="Bariatric Surgery">
+                                                <div class="card speciality-card">
+                                                    <span>Bariatric Surgery</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-cardiology-hospital-in-mumbai" title="Cardiology">
+                                                <div class="card speciality-card">
+                                                    <span>Cardiology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-cardiovascular-thoracic-surgery-hospital-in-mumbai" title="Cardiovascular & Thoracic Surgery">
+                                                <div class="card speciality-card">
+                                                    <span>Cardiovascular & Thoracic Surgery</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-colorectal-surgery-hospital-in-mumbai" title="Colorectal">
+                                                <div class="card speciality-card">
+                                                    <span>Colorectal</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-critical-care-hospital-in-mumbai" title="Critical Care">
+                                                <div class="card speciality-card">
+                                                    <span>Critical Care</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/dbs-surgery-mumbai  " title="DBS Surgery">
+                                                <div class="card speciality-card">
+                                                    <span>DBS Surgery</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-dental-clinic-in-mumbai" title="Dental Clinic">
+                                                <div class="card speciality-card">
+                                                    <span>Dental Clinic</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-dermatologist-in-mumbai" title="Dermatology">
+                                                <div class="card speciality-card">
+                                                    <span>Dermatology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-endocrinology-hospital-in-mumbai" title="Endocrinology">
+                                                <div class="card speciality-card">
+                                                    <span>Endocrinology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-ent-hospital-in-mumbai" title="ENT">
+                                                <div class="card speciality-card">
+                                                    <span>ENT</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-gastroenterology-hospital-in-mumbai" title="Gastroenterology">
+                                                <div class="card speciality-card">
+                                                    <span>Gastroenterology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-gastrointestinal-surgery-hospital-in-mumbai" title="Gastrointestinal Surgery">
+                                                <div class="card speciality-card">
+                                                    <span>Gastrointestinal Surgery</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-general-laparoscopic-surgery-hospital-in-mumbai" title="General & Laparoscopic Surgery">
+                                                <div class="card speciality-card">
+                                                    <span>General & Laparoscopic Surgery</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-general-medicine-hospital-in-mumbai" title="General Medicine">
+                                                <div class="card speciality-card">
+                                                    <span>General Medicine</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-genetics-hospital-in-mumbai" title="Genetics">
+                                                <div class="card speciality-card">
+                                                    <span>Genetics</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-geriatric-medicine-hospital-in-mumbai" title="Geriatric Medicine">
+                                                <div class="card speciality-card">
+                                                    <span>Geriatric Medicine</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-gynaecology-obstetrics-hospital-in-mumbai" title="Gynaecology & Obstetrics">
+                                                <div class="card speciality-card">
+                                                    <span>Gynaecology & Obstetrics</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-haematology-hospital-in-mumbai" title="Haematology">
+                                                <div class="card speciality-card">
+                                                    <span>Haematology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-heart-lung-transplant-hospital-in-mumbai" title="Heart and Lung Transplant Programme">
+                                                <div class="card speciality-card">
+                                                    <span>Heart and Lung Transplant Programme</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-hepatology-hospital-in-mumbai" title="Hepatology">
+                                                <div class="card speciality-card">
+                                                    <span>Hepatology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-infectious-disease-treatment-hospital-in-mumbai" title="Infectious Disease">
+                                                <div class="card speciality-card">
+                                                    <span>Infectious Disease</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-icsi-treatment-hospital-in-mumbai" title="Intracytoplasmic Sperm Injection (ICSI)">
+                                                <div class="card speciality-card">
+                                                    <span>Intracytoplasmic Sperm Injection (ICSI)</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-iui-treatment-hospital-in-mumbai" title="Intrauterine Insemination (IUI)">
+                                                <div class="card speciality-card">
+                                                    <span>Intrauterine Insemination (IUI)</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-laboratory-medicine-hospital-in-mumbai" title="Laboratory Medicine">
+                                                <div class="card speciality-card">
+                                                    <span>Laboratory Medicine</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-liver-transplant-hospital-in-mumbai" title="Liver Transplant Programme">
+                                                <div class="card speciality-card">
+                                                    <span>Liver Transplant Programme</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-medical-oncology-hospital-in-mumbai" title="Medical Oncology">
+                                                <div class="card speciality-card">
+                                                    <span>Medical Oncology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-microbiology-hospital-in-mumbai" title="Microbiology">
+                                                <div class="card speciality-card">
+                                                    <span>Microbiology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-molecular-medicine-hospital-in-mumbai" title="Molecular Medicine">
+                                                <div class="card speciality-card">
+                                                    <span>Molecular Medicine</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-nephrology-hospital-in-mumbai" title="Nephrology">
+                                                <div class="card speciality-card">
+                                                    <span>Nephrology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-neurology-hospital-in-mumbai" title="Neurology">
+                                                <div class="card speciality-card">
+                                                    <span>Neurology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-neurosurgery-hospital-in-mumbai" title="Neurosurgery">
+                                                <div class="card speciality-card">
+                                                    <span>Neurosurgery</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-nuclear-medicine-hospital-in-mumbai" title="Nuclear Medicine">
+                                                <div class="card speciality-card">
+                                                    <span>Nuclear Medicine</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-ophthalmology-hospital-in-mumbai" title="Ophthalmology">
+                                                <div class="card speciality-card">
+                                                    <span>Ophthalmology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-oral-maxillofacial-surgery-hospital-in-mumbai" title="Oral & Maxillofacial Surgery">
+                                                <div class="card speciality-card">
+                                                    <span>Oral & Maxillofacial Surgery</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-orthopaedics-hospital-in-mumbai" title="Orthopaedics">
+                                                <div class="card speciality-card">
+                                                    <span>Orthopaedics</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-paediatrics-hospital-in-mumbai" title="Paediatrics">
+                                                <div class="card speciality-card">
+                                                    <span>Paediatrics</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-pain-management-hospital-in-mumbai" title="Pain Management">
+                                                <div class="card speciality-card">
+                                                    <span>Pain Management</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-physiotherapy-hospital-in-mumbai" title="Physiotherapy">
+                                                <div class="card speciality-card">
+                                                    <span>Physiotherapy</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-plastic-reconstructive-surgery-hospital-in-mumbai" title="Plastic & Reconstructive Surgery">
+                                                <div class="card speciality-card">
+                                                    <span>Plastic & Reconstructive Surgery</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-psychiatry-hospital-in-mumbai" title="Psychiatry">
+                                                <div class="card speciality-card">
+                                                    <span>Psychiatry</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-psychology-hospital-in-mumbai" title="Psychology">
+                                                <div class="card speciality-card">
+                                                    <span>Psychology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-radiation-oncology-hospital-in-mumbai" title="Radiation Oncology">
+                                                <div class="card speciality-card">
+                                                    <span>Radiation Oncology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-respiratory-medicine-hospital-in-mumbai" title="Respiratory Medicine">
+                                                <div class="card speciality-card">
+                                                    <span>Respiratory Medicine</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-rheumatology-hospital-in-mumbai" title="Rheumatology">
+                                                <div class="card speciality-card">
+                                                    <span>Rheumatology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-robotic-surgery-hospital-in-mumbai" title="Robotic Surgery">
+                                                <div class="card speciality-card">
+                                                    <span>Robotic Surgery</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-spine-surgery-hospital-in-mumbai" title="Spine Surgery">
+                                                <div class="card speciality-card">
+                                                    <span>Spine Surgery</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-surgical-oncology-hospital-in-mumbai" title="Surgical Oncology">
+                                                <div class="card speciality-card">
+                                                    <span>Surgical Oncology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-tavr-treatment-hospital-in-mumbai" title="TAVR">
+                                                <div class="card speciality-card">
+                                                    <span>TAVR</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-ultrasonography-hospital-in-mumbai" title="Ultrasonography">
+                                                <div class="card speciality-card">
+                                                    <span>Ultrasonography</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-urology-hospital-in-mumbai" title="Urology">
+                                                <div class="card speciality-card">
+                                                    <span>Urology</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                        <div class="col mb-3">
+                                            <a href="https://jaslokhospital.net/speciality/best-varicose-veins-treatment-hospital-in-mumbai" title="Varicose Veins">
+                                                <div class="card speciality-card">
+                                                    <span>Varicose Veins</span>
+                                                </div>
+                                            </a>
+                                        </div>
+
+                                    
+                                </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="nav-item"><a href="https://jaslokhospital.net/speciality-clinics" title="Specialty Clinics">Specialty Clinics </a></li>
+                <li class="nav-item dropdown single-dropdown">
+                    <a class="dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Healthcare Professionals
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/doctors?type=alpha">Doctors</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/nursing-program">Nursing</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/careers">Careers</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/alumni">Alumni</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown single-dropdown">
+                    <a class="dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Patient Portal
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/feedback-form">Feedback Form</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/health-checkup">Health Checkup</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/enquiry">Estimate Request</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/enquiry">Quick Enquiry</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/clinicaloutcome">Clinical Outcomes</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/patients-rights-responsibilities">Patient Rights & Responsibilties</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/tpa">TPA & Insurance</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/visitors-policy">Visitors Policy</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/patient-education-manual">Patient Education Manual</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown single-dropdown">
+                    <a class="dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Healthcare Information
+
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/prstoriess">PR Stories</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/newsletter">Newsletter</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/media">Events & Gallery</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/testimonials">Testimonials</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item dropdown single-dropdown">
+                    <a class="dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        Education & Research
+                    </a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/dnb-program">DNB Program</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/fellowship">Fellowship</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/research-paper">Research Papers</a></li>
+                        <li><a class="dropdown-item" href="https://jaslokhospital.net/publication">Research Publication</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item"><a href="https://jaslokhospital.net/contact" title="Contact">Contact</a></li>
+
+            </ul>
+
+            <div class="d-none d-xl-flex align-items-center search-part">
+                <div class="ms-2">
+                    <div class="position-relative search-item"
+                        data-bs-toggle="modal"
+                        data-bs-target="#searchModal"
+                        style="cursor: pointer;">
+
+                        <input
+                            type="text"
+                            class="form-control pe-5"
+                            placeholder="Search doctors, specialties..."
+                            readonly
+                            style="pointer-events: none;"
+                        >
+
+                        <span class="icon-search position-absolute top-50 end-0 translate-middle-y me-3"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</nav>
+
+<!-- ============ NEW CUSTOM SEARCH MODAL (select2 removed) ============ -->
+<div class="modal fade search-modal" id="searchModal" tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content border-0 rounded-4 shadow-lg">
+
+            <!-- HEADER -->
+            <div class="modal-header border-0 pb-0">
+                <h5 class="modal-title fw-semibold">
+                    <i class="bi bi-search me-2"></i> Search Anything
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <!-- BODY -->
+            <div class="modal-body pt-2">
+
+                <form action="https://jaslokhospital.net/search" method="get" id="headerSearchForm" autocomplete="off">
+
+                    <!-- SEARCH BOX -->
+                    <div class="search-box position-relative mb-3">
+
+                        <!-- ICON LEFT -->
+                        <i class="bi bi-search search-icon"></i>
+
+                        <!-- CUSTOM SEARCH INPUT (replaces select2) -->
+                        <input type="text"
+                               name="query"
+                               id="search-input"
+                               class="form-control custom-search-input"
+                               placeholder="Search doctor, category, specialty..."
+                               autocomplete="off">
+
+                        <!-- CLEAR BUTTON -->
+                        <span id="clearSearch" class="clear-btn">
+                            <i class="bi bi-x-lg"></i>
+                        </span>
+
+                        <!-- SUGGESTIONS DROPDOWN -->
+                        <div id="searchSuggestions" class="search-suggestions-box"></div>
+
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script src="https://www.kenyt.ai/botapp/ChatbotUI/dist/js/bot-loader.js" type="text/javascript" data-bot="54705736"></script>
+<script src="https://jaslokhospital.net/assets/front-update/js/jquery-3.6.0.min.js?v=1794643140"></script>
+<script src="https://jaslokhospital.net/assets/front-update/js/bootstrap.bundle.5.1.3.min.js?v=1794643140"></script>
+<script src="https://jaslokhospital.net/assets/front-update/js/instantpages.5.1.0.min.js?v=1794643140"></script>
+<script src="https://jaslokhospital.net/assets/front-update/js/lazyload.17.6.0.min.js?v=1794643140"></script>
+<script src="https://jaslokhospital.net/assets/front-update/js/masonry.min.js?v=1794643140"></script>
+<script src="https://jaslokhospital.net/assets/front-update/js/slick.min.js?v=1794643140"></script>
+<script src="https://jaslokhospital.net/assets/front-update/js/jquery.easy-ticker.js?v=1794643140"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/js/intlTelInput.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+<script src="https://jaslokhospital.net/assets/front-update/js/custom.js?v=1794643140"></script>
+
+<!-- This js use for enquiry -->
+<script type="text/javascript">
+$(document).ready(function(){
+
+  $('#contactus').submit(function(e){
+    e.preventDefault();
+
+    if (!this.checkValidity()) {
+      this.reportValidity();
+      return;
+    }
+
+    // Spinner + Disable button
+    $('#formLoader').removeClass('d-none');
+    $('#submitBtn').prop('disabled', true);
+
+    // SweetAlert - Please wait
+    Swal.fire({
+      title: 'Please wait...',
+      text: 'Your enquiry is being sent',
+      allowOutsideClick: false,
+      allowEscapeKey: false,
+      didOpen: () => {
+        Swal.showLoading();
+      }
+    });
+
+    var formData = $(this).serialize();
+
+    $.ajax({
+      url: 'https://jaslokhospital.net/enquiry/send',
+      method: 'POST',
+      data: formData,
+      dataType: 'json',
+
+      success: function(response){
+        Swal.close();
+
+        if(response.status === 'success'){
+          Swal.fire({
+            icon: 'success',
+            title: 'Successfully Sent!',
+            text: 'Your enquiry has been submitted successfully.',
+            confirmButtonColor: '#28a745'
+          });
+
+          // Reset form
+          $('#contactus')[0].reset();
+
+        } else {
+          Swal.fire({
+            icon: 'error',
+            title: 'Failed!',
+            text: response.message || 'Failed to send enquiry. Please try again.',
+            confirmButtonColor: '#dc3545'
+          });
+        }
+      },
+
+      error: function(){
+        Swal.close();
+        Swal.fire({
+          icon: 'error',
+          title: 'Oops!',
+          text: 'Something went wrong. Please try again later.',
+          confirmButtonColor: '#dc3545'
+        });
+      },
+
+      complete: function(){
+        $('#formLoader').addClass('d-none');
+        $('#submitBtn').prop('disabled', false);
+      }
+    });
+
+  });
+
+});
+</script>
+
+<!-- This js use for enquiry  End-->
+
+<!-- For Feedbacl Form  -->
+
+<script>
+$(document).ready(function () {
+
+  $('#feedback-s').submit(function (e) {
+    e.preventDefault();
+
+    let form = $('#feedback-s')[0];
+    let formData = new FormData(form);
+
+    // Extra values
+    formData.append('source', 'website');
+    formData.append('type', 'Feedback');
+
+    $('#submitBtn').prop('disabled', true);
+    $('#submitLoader').removeClass('d-none');
+
+    // SweetAlert Loading
+    Swal.fire({
+      title: "Please wait...",
+      text: "Submitting your feedback",
+      allowOutsideClick: false,
+      didOpen: () => {
+        Swal.showLoading();
+      }
+    });
+
+    $.ajax({
+      url: 'https://jaslokhospital.net/feedback/send',
+      type: 'POST',
+      data: formData,
+      processData: false,
+      contentType: false,
+      dataType: 'json',
+
+      success: function (res) {
+        Swal.close();
+
+        if (res.status === 'success') {
+
+          Swal.fire({
+            icon: 'success',
+            title: 'Submitted!',
+            text: 'Your feedback has been submitted successfully. You will receive a confirmation email shortly.'
+          });
+
+          $('#feedback-s')[0].reset();
+          $('#feedbackModal').modal('hide'); // close modal
+
+        } else {
+
+          Swal.fire({
+            icon: 'error',
+            title: 'Failed!',
+            text: res.message || 'Failed to submit. Please try again.'
+          });
+        }
+      },
+
+      error: function (xhr) {
+        Swal.close();
+        console.log(xhr.responseText);
+
+        Swal.fire({
+          icon: 'error',
+          title: 'Error!',
+          text: 'Something went wrong. Please try again later.'
+        });
+      },
+
+      complete: function () {
+        $('#submitBtn').prop('disabled', false);
+        $('#submitLoader').addClass('d-none');
+      }
+
+    });
+
+  });
+
+});
+</script>
+
+
+<script>
+$(document).ready(function () {
+
+  $('#estimate-feedback-s').submit(function (e) {
+    e.preventDefault();
+
+    let form = $('#estimate-feedback-s')[0];
+    let formData = new FormData(form);
+
+    // Extra values
+    formData.append('source', 'website');
+    formData.append('type', 'Feedback');
+
+    $('#submitBtn').prop('disabled', true);
+    $('#submitLoader').removeClass('d-none');
+
+    // SweetAlert Loading
+    Swal.fire({
+      title: "Please wait...",
+      text: "Submitting your feedback",
+      allowOutsideClick: false,
+      didOpen: () => {
+        Swal.showLoading();
+      }
+    });
+
+    $.ajax({
+      url: 'https://jaslokhospital.net/feedback/estimatesend',
+      type: 'POST',
+      data: formData,
+      processData: false,
+      contentType: false,
+      dataType: 'json',
+
+      success: function (res) {
+        Swal.close();
+
+        if (res.status === 'success') {
+
+          Swal.fire({
+            icon: 'success',
+            title: 'Submitted!',
+            text: 'Your estimate has been submitted successfully. You will receive a confirmation email shortly.'
+          });
+
+          $('#estimate-feedback-s')[0].reset();
+          $('#feedbackModal').modal('hide'); // close modal
+
+        } else {
+
+          Swal.fire({
+            icon: 'error',
+            title: 'Failed!',
+            text: res.message || 'Failed to submit. Please try again.'
+          });
+        }
+      },
+
+      error: function (xhr) {
+        Swal.close();
+        console.log(xhr.responseText);
+
+        Swal.fire({
+          icon: 'error',
+          title: 'Error!',
+          text: 'Something went wrong. Please try again later.'
+        });
+      },
+
+      complete: function () {
+        $('#submitBtn').prop('disabled', false);
+        $('#submitLoader').addClass('d-none');
+      }
+
+    });
+
+  });
+
+});
+
+
+</script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+  const accordions = document.querySelectorAll(".accordion");
+
+  accordions.forEach(btn => {
+
+    // Ensure panel is closed on load
+    const panel = btn.nextElementSibling;
+    panel.style.display = "none";
+
+    btn.addEventListener("click", function () {
+      this.classList.toggle("active");
+
+      if (panel.style.display === "block") {
+        panel.style.display = "none";
+      } else {
+        panel.style.display = "block";
+      }
+    });
+  });
+});
+</script>
+
+
+<script>
+$('#estimate').submit(function(e) {
+    e.preventDefault();
+
+    // Disable submit button & show loader
+    $('#submitBtn').prop('disabled', true);
+    $('#btnLoader').removeClass('d-none');
+
+    var formData = $(this).serialize();
+
+    // SweetAlert loader
+    Swal.fire({
+        title: 'Please wait...',
+        allowOutsideClick: false,
+        didOpen: () => Swal.showLoading()
+    });
+
+    $.ajax({
+        url: 'https://jaslokhospital.net/HealthCheckup/send',
+        method: 'POST',
+        data: formData,
+        dataType: 'json',
+        success: function(response) {
+            Swal.close();
+            if(response.status === 'success') {
+                Swal.fire({
+                    icon: 'success',
+                    title: 'Thank You!',
+                    text: response.message,
+                    confirmButtonColor: '#069e76'
+                }).then(() => {
+                    window.location.href = 'https://jaslokhospital.net/thankyou';
+                });
+                $('#estimate')[0].reset();
+            } else {
+                Swal.fire({
+                    icon: 'error',
+                    title: 'Error!',
+                    text: response.message,
+                    confirmButtonColor: '#d72022'
+                });
+                console.log(response.debug);
+            }
+        },
+        error: function(xhr, status, error) {
+            Swal.close();
+            Swal.fire({
+                icon: 'error',
+                title: 'Error!',
+                text: 'Something went wrong. Please try again later.',
+                confirmButtonColor: '#d72022'
+            });
+            console.log(xhr.responseText);
+        },
+        complete: function() {
+            $('#submitBtn').prop('disabled', false);
+            $('#btnLoader').addClass('d-none');
+
+            // Refresh CSRF token
+            $.get('https://jaslokhospital.net/HealthCheckup/getCsrfToken', function(data) {
+                $('#csrf_token').val(data.token);
+            }, 'json');
+        }
+    });
+});
+
+
+
+</script>
+
+<!-- For Blog -->
+<script>
+    $(document).ready(function(){
+        $('#view-more').on('click', function(){
+            $('.extra-blog').slideDown();
+            $(this).fadeOut(); // hide button after click
+        });
+    });
+</script>
+
+<script>
+$(document).ready(function () {
+
+    $('.feedback-form-international').on('submit', function (e) {
+        e.preventDefault();
+
+        let $form = $(this);
+        let formData = new FormData(this);
+
+        // Extra fields
+        formData.append('source', 'website');
+        formData.append('type', 'International Enquiry');
+
+        let submitBtn = $form.find('.submitBtn');
+        let loader = $form.find('.submitLoader');
+
+        // ✅ Checkbox validation (fixed - scoped)
+        if (!$form.find('#agree').is(':checked')) {
+            Swal.fire({
+                icon: 'warning',
+                title: 'Required!',
+                text: 'Please agree before submitting.'
+            });
+            return;
+        }
+
+        submitBtn.prop('disabled', true);
+        loader.removeClass('d-none');
+
+        Swal.fire({
+            title: "Please wait...",
+            text: "Submitting your enquiry",
+            allowOutsideClick: false,
+            didOpen: () => Swal.showLoading()
+        });
+
+        $.ajax({
+            url: 'https://jaslokhospital.net/feedback/sendinternational',
+            type: 'POST',
+            data: formData,
+            processData: false,
+            contentType: false,
+            dataType: 'json',
+
+            success: function (res) {
+                Swal.close();
+
+                if (res.status === 'success') {
+
+                    Swal.fire({
+                        icon: 'success',
+                        title: 'Submitted!',
+                        text: 'Your enquiry submitted successfully.'
+                    });
+
+                    // ✅ FIX: correct form reset
+                    $form[0].reset();
+
+                } else {
+                    Swal.fire({
+                        icon: 'error',
+                        title: 'Failed!',
+                        text: res.message || 'Something went wrong.'
+                    });
+                }
+            },
+
+            error: function (xhr) {
+                Swal.close();
+                console.log(xhr.responseText);
+
+                Swal.fire({
+                    icon: 'error',
+                    title: 'Error!',
+                    text: 'Server error. Try again later.'
+                });
+            },
+
+            complete: function () {
+                submitBtn.prop('disabled', false);
+                loader.addClass('d-none');
+            }
+        });
+
+    });
+
+});
+</script>
+<script>
+    document.addEventListener("DOMContentLoaded", function() {
+        var input = document.querySelector("#patient_phone");
+        window.intlTelInput(input, {
+            initialCountry: "in", // default country India
+            separateDialCode: true,
+            utilsScript: "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.19/js/utils.js"
+        });
+    });
+
+   $("#healthForm").on("submit", function (e) {
+    e.preventDefault();
+
+    Swal.fire({
+        title: "Please wait...",
+        text: "We are processing your booking & sending email",
+        allowOutsideClick: false,
+        allowEscapeKey: false,
+        didOpen: () => {
+            Swal.showLoading();
+        }
+    });
+
+    $.ajax({
+        url: $(this).attr("action"),
+        type: "POST",
+        data: $(this).serialize(),
+        dataType: "json",
+        success: function (res) {
+
+            Swal.close();
+
+            if (res.status === "success") {
+                Swal.fire({
+                    icon: "success",
+                    title: "Success!",
+                    text: res.message
+                }).then(() => {
+                    window.location.href = res.redirect;
+                });
+            } else {
+                Swal.fire({
+                    icon: "error",
+                    title: "Error!",
+                    text: res.message
+                });
+            }
+        },
+        error: function () {
+            Swal.fire({
+                icon: "error",
+                title: "Server Error",
+                text: "Something went wrong!"
+            });
+        }
+    });
+});
+
+$('#customAppointmentForm').on('submit', function(e) {
+    e.preventDefault();
+
+    let form = $(this);
+    let formData = form.serialize();
+    let isValid = true;
+
+    // Clear old errors
+    $('.error').text('');
+
+    let name = $('[name="patient_name"]').val().trim();
+    let email = $('[name="patient_email"]').val().trim();
+    let phone = $('[name="patient_phone"]').val().trim();
+
+    // FRONT VALIDATION
+    if (name === '') {
+        $('.patient_name_error').text('Name is required');
+        isValid = false;
+    }
+
+    if (email === '') {
+        $('.patient_email_error').text('Email is required');
+        isValid = false;
+    }
+
+    if (phone === '') {
+        $('.patient_phone_error').text('Phone is required');
+        isValid = false;
+    }
+
+    if (!isValid) return;
+
+    // LOADER
+    Swal.fire({
+        title: 'Please Wait...',
+        text: 'Sending your request',
+        allowOutsideClick: false,
+        didOpen: () => {
+            Swal.showLoading()
+        }
+    });
+
+    $.ajax({
+        url: "https://jaslokhospital.net/custom-appointment",
+        type: "POST",
+        data: formData,
+        dataType: "json",
+        success: function(response) {
+
+            Swal.close();
+
+            // CSRF TOKEN UPDATE
+            if(response.csrf_token){
+                $('input[name="csrf_test_name"]').val(response.csrf_token);
+            }
+
+            if (response.status == 'error') {
+
+                $.each(response.errors, function(key, value) {
+                    $('.' + key + '_error').text(value);
+                });
+
+            } else {
+
+                Swal.fire({
+                    icon: 'success',
+                    title: 'Success',
+                    text: response.message
+                });
+
+                $('#customAppointmentForm')[0].reset();
+                $('#customAppointmentModal').modal('hide');
+            }
+        }
+    });
+});
+
+$(document).on('submit', '[id^=customAppointmentForm]', function(e) {
+    e.preventDefault();
+
+    let form = $(this);
+    let formData = form.serialize();
+    let isValid = true;
+
+    let submitBtn = form.find('button[type="submit"]');
+
+    // Clear errors (ONLY current form)
+    form.find('.error').text('');
+
+    let name  = form.find('[name="patient_name"]').val().trim();
+    let email = form.find('[name="patient_email"]').val().trim();
+    let phone = form.find('[name="patient_phone"]').val().trim();
+
+    // ✅ VALIDATION
+    if (name === '') {
+        form.find('.patient_name_error').text('Name is required');
+        isValid = false;
+    }
+
+    if (email === '') {
+        form.find('.patient_email_error').text('Email is required');
+        isValid = false;
+    } else {
+        let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        if (!emailPattern.test(email)) {
+            form.find('.patient_email_error').text('Invalid email');
+            isValid = false;
+        }
+    }
+
+    if (phone === '') {
+        form.find('.patient_phone_error').text('Phone is required');
+        isValid = false;
+    } else {
+        let phonePattern = /^[0-9]{10}$/;
+        if (!phonePattern.test(phone)) {
+            form.find('.patient_phone_error').text('Enter valid 10 digit number');
+            isValid = false;
+        }
+    }
+
+    if (!isValid) return;
+
+    // ✅ DISABLE BUTTON (prevent double click)
+    submitBtn.prop('disabled', true);
+
+    // ✅ LOADER
+    Swal.fire({
+        title: 'Please Wait...',
+        text: 'Sending your request',
+        allowOutsideClick: false,
+        didOpen: () => {
+            Swal.showLoading()
+        }
+    });
+
+    $.ajax({
+        url: "https://jaslokhospital.net/custom-appointment",
+        type: "POST",
+        data: formData,
+        dataType: "json",
+
+        success: function(response) {
+
+            Swal.close();
+            submitBtn.prop('disabled', false);
+
+            // ✅ CSRF UPDATE
+            if(response.csrf_token){
+                $('input[name="csrf_test_name"]').val(response.csrf_token);
+            }
+
+            if (response.status === 'error') {
+
+                $.each(response.errors, function(key, value) {
+                    form.find('.' + key + '_error').text(value);
+                });
+
+            } else {
+
+                Swal.fire({
+                    icon: 'success',
+                    title: 'Success',
+                    text: response.message
+                });
+
+                form[0].reset();
+                form.closest('.modal').modal('hide');
+            }
+        },
+
+        error: function() {
+            Swal.close();
+            submitBtn.prop('disabled', false);
+
+            Swal.fire({
+                icon: 'error',
+                title: 'Oops...',
+                text: 'Something went wrong. Please try again.'
+            });
+        }
+    });
+});
+// $(document).on('hidden.bs.modal', '.modal', function () {
+//     let form = $(this).find('form');
+
+//     if(form.length){
+//         form[0].reset();
+//     }
+
+//     $(this).find('.error').text('');
+// });
+
+// $('#search-input').select2({
+//     placeholder: "Search doctor, category, specialty...",
+//     minimumInputLength: 2,
+//     dropdownParent: $('#searchModal'),
+
+//     ajax: {
+//         url: 'https://jaslokhospital.net/search-suggestions',
+//         dataType: 'json',
+//         delay: 250,
+
+//         data: function (params) {
+//             return {
+//                 query: params.term
+//             };
+//         },
+
+//         processResults: function (data) {
+
+//             let results = [];
+
+//             // 👨‍⚕️ Doctors
+//             if(data.doctors){
+//                 data.doctors.forEach(d => {
+//                     results.push({
+//                         id: d.name,
+//                         text: '👨‍⚕️ ' + d.name
+//                     });
+//                 });
+//             }
+
+//             // 🏥 Categories
+//             if(data.categories){
+//                 data.categories.forEach(c => {
+//                     results.push({
+//                         id: c.name,
+//                         text: '🏥 ' + c.name
+//                     });
+//                 });
+//             }
+
+//             // 🧠 Specialties
+//             if(data.specialties){
+//                 data.specialties.forEach(s => {
+//                     results.push({
+//                         id: s.title,
+//                         text: '🧠 ' + s.title
+//                     });
+//                 });
+//             }
+
+//             // 📝 Blogs
+//             if(data.blogs){
+//                 data.blogs.forEach(b => {
+//                     results.push({
+//                         id: b.patient_name,
+//                         text: '📝 ' + b.patient_name
+//                     });
+//                 });
+//             }
+
+//             return { results: results };
+//         }
+//     }
+// });
+
+$(document).on('hidden.bs.modal', '.modal', function () {
+    let form = $(this).find('form');
+
+    if(form.length){
+        form[0].reset();
+    }
+
+    $(this).find('.error').text('');
+});
+let isEnterPressed = false;
+
+$('#search-input').select2({
+    placeholder: "Search doctor, category, specialty...",
+    minimumInputLength: 3,
+    dropdownParent: $('#searchModal'),
+
+    ajax: {
+        url: 'https://jaslokhospital.net/search-suggestions',
+        dataType: 'json',
+        delay: 250,
+
+        data: function (params) {
+            return { query: params.term };
+        },
+
+        processResults: function (data) {
+
+            let grouped = {
+                category: [],
+                doctor: [],
+                blog: []
+            };
+
+            // 🔥 FLAT DATA HANDLE
+            data.forEach(item => {
+                if (grouped[item.type]) {
+                    grouped[item.type].push({
+                        id: item.id,
+                        text: item.text,
+                        type: item.type
+                    });
+                }
+            });
+
+            let results = [];
+
+            if (grouped.category.length) {
+                results.push({ text: 'Speciality', children: grouped.category });
+            }
+
+            if (grouped.doctor.length) {
+                results.push({ text: 'Doctors', children: grouped.doctor });
+            }
+
+            if (grouped.blog.length) {
+                results.push({ text: 'Blogs', children: grouped.blog });
+            }
+
+            return { results: results };
+        }
+    },
+
+    // 🔥 ICON UI
+    templateResult: function (data) {
+
+        if (!data.id) {
+            return $('<strong class="text-muted">' + data.text + '</strong>');
+        }
+
+        let icon = '';
+
+        if (data.type === 'doctor') {
+            icon = '<i class="bi bi-person-badge me-2 text-primary"></i>';
+        } else if (data.type === 'category') {
+            icon = '<i class="bi bi-heart-pulse me-2 text-danger"></i>';
+        } else if (data.type === 'blog') {
+            icon = '<i class="bi bi-file-text me-2 text-success"></i>';
+        }
+
+        return $('<span>' + icon + data.text + '</span>');
+    },
+
+    templateSelection: function (data) {
+        return data.text || data.id;
+    }
+});
+
+
+// ================= 🔥 ENTER → SEARCH PAGE =================
+$(document).on('keydown', '.select2-search__field', function(e) {
+
+    if (e.key === 'Enter') {
+
+        isEnterPressed = true;
+
+        e.preventDefault();
+        e.stopPropagation(); // 🔥 important
+
+        let keyword = $(this).val();
+
+        if(keyword.length >= 2){
+
+            $('#search-input').select2('close');
+
+            setTimeout(() => {
+                window.location.href = "https://jaslokhospital.net/search?query=" + encodeURIComponent(keyword);
+            }, 100);
+        }
+    }
+});
+
+
+// ================= 🔥 BLOCK AUTO SELECT ON ENTER =================
+$('#search-input').on('select2:selecting', function (e) {
+
+    let evt = e.params.args.originalEvent;
+
+    if (evt && evt.type === 'keydown' && evt.key === 'Enter') {
+        e.preventDefault(); // ❌ stop auto select
+    }
+});
+
+
+// ================= 🔥 CLICK → DIRECT PAGE =================
+$('#search-input').on('select2:select', function (e) {
+
+    // ❌ agar Enter se trigger hua to ignore
+    if (isEnterPressed) {
+        isEnterPressed = false;
+        return;
+    }
+
+    let url = e.params.data.id;
+
+    if(url){
+        window.location.href = url;
+    }
+});
+
+
+// ================= CLEAR INPUT =================
+$('#clearSearch').on('click', function () {
+    $('#search-input').val(null).trigger('change');
+    $(this).hide();
+});
+
+
+// ================= OPTIONAL UX =================
+$('#search-input').on('keyup', function () {
+    let val = $(this).val();
+    if(val && val.length < 3){
+        $('.select2-results__options').html('<li class="select2-results__message">Type at least 3 characters</li>');
+    }
+}); 
+
+
+// FORM SUBMIT LOADER (AS IT IS)
+document.querySelector(".donationForm")?.addEventListener("submit", function () {
+    let submitBtn = this.querySelector("button[type='submit']");
+    submitBtn.disabled = true;
+    submitBtn.innerText = "Processing Payment...";
+});
+
+
+
+</script>
+
+
+
+
+<script type="text/javascript">
+  document.addEventListener("DOMContentLoaded", function () {
+
+    // 🔥 Appointment Date (only future, tomorrow onwards)
+    flatpickr("#appointment", {
+        dateFormat: "d-m-Y",              // backend compatible
+        minDate: new Date().fp_incr(1),   // ❌ today block, ✅ tomorrow allowed
+        disableMobile: true
+    });
+
+    // 🔥 DOB (future block)
+    flatpickr("#dob", {
+        dateFormat: "d-m-Y",
+        maxDate: "today",                 // ❌ future DOB block
+        disableMobile: true
+    });
+
+});
+
+
+function goBack() {
+  if (document.referrer !== "") {
+    window.history.back();
+  } else {
+    window.location.href = "https://jaslokhospital.net/";
+  }
+}
+
+</script>
+
+</body>
+</html>

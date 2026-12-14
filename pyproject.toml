@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unincognito"
+version = "1.1.0"
+description = "Consent-enforced public-web evidence chaining with offline replay"
+requires-python = ">=3.11"
+dependencies = ["cryptography>=46.0.0,<47", "msgpack>=1.1,<2", "httpx>=0.28.1,<0.29", "PyYAML>=6.0.3,<7", "tldextract>=5.4,<6", "SQLAlchemy>=2.0.59,<2.1", "psycopg[binary]>=3.3.6,<4", "argon2-cffi>=25.1,<26", "fastapi>=0.139,<1", "uvicorn>=0.51,<1", "stripe>=17.1,<18"]
+
+[project.scripts]
+unincognito = "unincognito.cli:main"
+
+[tool.setuptools.package-data]
+unincognito = ["static/*", "*.yaml"]
+
+[tool.setuptools.packages.find]
+include = ["unincognito*"]

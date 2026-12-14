@@ -1,0 +1,14 @@
+{
+  "url": "https://api.github.com/repos/codezxswin/codezxswin/readme",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "x-ratelimit-remaining": "40",
+    "x-ratelimit-reset": "1794646366"
+  },
+  "fetched_at": "2026-11-14T08:08:39.296548+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "246c98fd90ba7343c1b7dc5be9facb2f47b7e3dbbf5d147b634efa6b5118df7f",
+  "request_body": ""
+}

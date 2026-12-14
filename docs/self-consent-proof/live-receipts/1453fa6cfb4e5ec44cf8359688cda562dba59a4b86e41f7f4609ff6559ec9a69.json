@@ -1,0 +1,14 @@
+{
+  "url": "https://api.github.com/users/akshaydamle",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "x-ratelimit-remaining": "46",
+    "x-ratelimit-reset": "1794646366"
+  },
+  "fetched_at": "2026-11-14T08:08:19.664612+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "964636db7f659f602107945e40a63a9f37e6e83eb0dea09ad92586c40880b438",
+  "request_body": ""
+}

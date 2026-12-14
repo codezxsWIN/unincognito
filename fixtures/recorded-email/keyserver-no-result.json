@@ -1,0 +1,22 @@
+{
+  "scope": "Recorded public PGP no-result response; protocol handling only, not mailbox ownership or account-registration evidence",
+  "query_mailbox": "linus@kernel.org",
+  "response": {
+    "url": "https://keys.openpgp.org/pks/lookup?op=index&options=mr&search=linus%40kernel.org",
+    "status": 404,
+    "body": "No key found for email address linus@kernel.org",
+    "headers": {
+      "content-type": "text/html; charset=utf-8"
+    },
+    "fetched_at": "2026-11-16T16:26:55.744222+00:00",
+    "state": "absent",
+    "note": "",
+    "body_hash": "c4de35a95152f2d231a1e0a39528a0065b592027a48acc6bb39589d3635a3d5c",
+    "request_body": "",
+    "search_metadata": [],
+    "resolved_url": "https://keys.openpgp.org/pks/lookup?op=index&options=mr&search=linus%40kernel.org",
+    "redirects": [],
+    "projection_type": ""
+  },
+  "stored_body_sha256": "c4de35a95152f2d231a1e0a39528a0065b592027a48acc6bb39589d3635a3d5c"
+}

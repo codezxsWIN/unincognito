@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="UN72tZKxFdwhbOFmIINCPNFHcKIJiOGIHynlX66E">
+    <link rel="icon" href="https://vscodeextensions.com/favicon.ico" sizes="48x48">
+    <link rel="icon" href="https://vscodeextensions.com/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="https://vscodeextensions.com/favicon.png" type="image/png">
+    <link rel="apple-touch-icon" href="https://vscodeextensions.com/apple-touch-icon.png">
+    <title>OWASP LLM Sentinel - VS Code Extension</title>
+    <meta name="description" content="OWASP LLM Top 10 security sentinel — inline squiggles, compliance HUD, risk map, audit reports, quick fixes, and optional AI remediation.">
+    <link rel="canonical" href="https://vscodeextensions.com/extensions/akshaydamle-owasp-llm-codescan">
+    <meta property="og:type" content="product">
+    <meta property="og:site_name" content="VS Code Extensions">
+    <meta property="og:title" content="OWASP LLM Sentinel - VS Code Extension">
+    <meta property="og:description" content="OWASP LLM Top 10 security sentinel — inline squiggles, compliance HUD, risk map, audit reports, quick fixes, and optional AI remediation.">
+    <meta property="og:url" content="https://vscodeextensions.com/extensions/akshaydamle-owasp-llm-codescan">
+        <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="OWASP LLM Sentinel - VS Code Extension">
+    <meta name="twitter:description" content="OWASP LLM Top 10 security sentinel — inline squiggles, compliance HUD, risk map, audit reports, quick fixes, and optional AI remediation.">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BMDTBMDEJM"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    
+      gtag('config', 'G-BMDTBMDEJM');
+    </script>
+
+    
+<script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "'OWASP LLM Sentinel'" ,
+    "description": "'OWASP LLM Top 10 security sentinel — inline squiggles, compliance HUD, risk map, audit reports, quick fixes, and optional AI remediation.'",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Windows, macOS, Linux",
+            "image": "'https:\/\/AkshayDamle.gallerycdn.vsassets.io\/extensions\/akshaydamle\/owasp-llm-codescan\/0.7.8\/1780741051323\/Microsoft.VisualStudio.Services.Icons.Default'",
+        "url": "'https:\/\/vscodeextensions.com\/extensions\/akshaydamle-owasp-llm-codescan'",
+            "author": {
+            "@type": "Organization",
+            "name": "'AkshayDamle'",
+            "url": "'https:\/\/vscodeextensions.com\/developers\/AkshayDamle'"
+        },
+        "softwareVersion": "'0.7.8'",
+    "datePublished": "'2026-06-05'",
+    "dateModified": "'2026-06-06'"
+}
+</script>
+
+
+    <link rel="preload" as="style" href="https://vscodeextensions.com/build/assets/app-DAkagJUX.css" /><link rel="modulepreload" as="script" href="https://vscodeextensions.com/build/assets/app-BvRk9kiK.js" /><link rel="stylesheet" href="https://vscodeextensions.com/build/assets/app-DAkagJUX.css" /><script type="module" src="https://vscodeextensions.com/build/assets/app-BvRk9kiK.js"></script></head>
+<body class="min-h-screen bg-slate-50 font-sans text-slate-800 antialiased">
+
+    <header class="sticky top-0 z-40 border-b border-slate-200 bg-white/90 backdrop-blur">
+        <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6">
+            <a href="https://vscodeextensions.com" class="flex items-center gap-2 text-lg font-bold text-slate-900">
+                <svg class="h-7 w-7 text-indigo-600" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M17 4l2.5 2.5L13 13l-4-4 8-5zM2.5 11.5L10 19l-7.5 2.5zM21 16.5L16.5 21 13 17l6-4.5z" />
+                </svg>
+                <span>VS Code Extensions</span>
+            </a>
+
+            <nav class="hidden items-center gap-6 text-sm font-medium text-slate-600 md:flex">
+                <a href="https://vscodeextensions.com/extensions" class="transition hover:text-indigo-600">Extensions</a>
+                <a href="https://vscodeextensions.com/categories" class="transition hover:text-indigo-600">Categories</a>
+                <a href="https://vscodeextensions.com/tags" class="transition hover:text-indigo-600">Tags</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <form action="https://vscodeextensions.com/extensions" method="GET" class="hidden items-center gap-2 sm:flex">
+                    <input
+                        type="text"
+                        name="q"
+                        value=""
+                        placeholder="Search extensions..."
+                        class="w-56 rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-200"
+                    >
+                    <button type="submit" class="rounded-lg bg-indigo-600 px-3 py-1.5 text-sm font-semibold text-white transition hover:bg-indigo-700">
+                        Search
+                    </button>
+                </form>
+            </div>
+        </div>
+    </header>
+    <main>
+        
+<div class="border-b border-slate-200 bg-white">
+    <div class="mx-auto max-w-5xl px-4 py-8 sm:px-6">
+        <div class="flex flex-col gap-6 sm:flex-row sm:items-start">
+                            <img src="https://AkshayDamle.gallerycdn.vsassets.io/extensions/akshaydamle/owasp-llm-codescan/0.7.8/1780741051323/Microsoft.VisualStudio.Services.Icons.Default" alt="OWASP LLM Sentinel" class="h-24 w-24 flex-none rounded-xl object-contain shadow-sm ring-1 ring-slate-200">
+            
+            <div class="min-w-0 flex-1">
+                <h1 class="text-2xl font-bold text-slate-900">OWASP LLM Sentinel</h1>
+                <p class="mt-0.5 text-sm text-slate-500">by <a href="https://vscodeextensions.com/developers/AkshayDamle" class="font-medium text-indigo-600 transition hover:text-indigo-700 hover:underline">AkshayDamle</a></p>
+                <p class="mt-3 text-slate-600">OWASP LLM Top 10 security sentinel — inline squiggles, compliance HUD, risk map, audit reports, quick fixes, and optional AI remediation.</p>
+            </div>
+
+            <div class="flex flex-none flex-col items-stretch gap-2 sm:items-end">
+                <div id="install-command" class="hidden select-all rounded-lg border border-slate-300 bg-slate-50 px-3 py-2 text-sm text-slate-800">
+                    code --install-extension AkshayDamle.owasp-llm-codescan
+                </div>
+                <button type="button"
+                        data-command="code --install-extension AkshayDamle.owasp-llm-codescan"
+                        onclick="window.__install(this)"
+                        class="rounded-lg bg-indigo-600 px-5 py-2.5 font-semibold text-white shadow-sm transition hover:bg-indigo-700">
+                    Install
+                </button>
+            </div>
+        </div>
+
+        <div class="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-4">
+            <div class="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3">
+                <p class="text-xs font-medium uppercase tracking-wide text-slate-500">Downloads</p>
+                <p class="mt-1 text-lg font-bold text-slate-900">10</p>
+            </div>
+            <div class="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3">
+                <p class="text-xs font-medium uppercase tracking-wide text-slate-500">Rating</p>
+                <p class="mt-1 text-lg font-bold text-slate-900">—
+                    <span class="text-sm font-normal text-slate-500">(0)</span>
+                </p>
+            </div>
+            <div class="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3">
+                <p class="text-xs font-medium uppercase tracking-wide text-slate-500">Version</p>
+                <p class="mt-1 text-lg font-bold text-slate-900">0.7.8</p>
+            </div>
+            <div class="rounded-xl border border-slate-200 bg-slate-50 px-4 py-3">
+                <p class="text-xs font-medium uppercase tracking-wide text-slate-500">Last updated</p>
+                <p class="mt-1 text-lg font-bold text-slate-900">Jun 06, 2026</p>
+            </div>
+        </div>
+
+        <div class="mt-6 flex flex-wrap gap-2">
+                                                <a href="https://vscodeextensions.com/categories/linters" class="rounded-full bg-indigo-50 px-3 py-1 text-xs font-medium text-indigo-700 hover:bg-indigo-100">Linters</a>
+                                                                <a href="https://vscodeextensions.com/categories/machine-learning" class="rounded-full bg-indigo-50 px-3 py-1 text-xs font-medium text-indigo-700 hover:bg-indigo-100">Machine Learning</a>
+                                                                <a href="https://vscodeextensions.com/categories/testing" class="rounded-full bg-indigo-50 px-3 py-1 text-xs font-medium text-indigo-700 hover:bg-indigo-100">Testing</a>
+                            
+                                                <a href="https://vscodeextensions.com/tags/keybindings" class="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600 hover:bg-slate-200">#keybindings</a>
+                                                                <a href="https://vscodeextensions.com/tags/llm" class="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600 hover:bg-slate-200">#llm</a>
+                                                                <a href="https://vscodeextensions.com/tags/static-analysis" class="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600 hover:bg-slate-200">#static-analysis</a>
+                                                                <a href="https://vscodeextensions.com/tags/linter" class="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600 hover:bg-slate-200">#linter</a>
+                                                                <a href="https://vscodeextensions.com/tags/owasp" class="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600 hover:bg-slate-200">#OWASP</a>
+                                                                <a href="https://vscodeextensions.com/tags/prompt-injection" class="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600 hover:bg-slate-200">#prompt injection</a>
+                                                                <a href="https://vscodeextensions.com/tags/codescan" class="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600 hover:bg-slate-200">#codescan</a>
+                                                                <a href="https://vscodeextensions.com/tags/owasp-llm-top-10" class="rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-600 hover:bg-slate-200">#owasp llm top 10</a>
+                                    </div>
+    </div>
+</div>
+
+<div class="mx-auto max-w-5xl px-4 py-10 sm:px-6">
+    <div class="grid grid-cols-1 gap-8 lg:grid-cols-3">
+        <article class="lg:col-span-2">
+            <div class="prose prose-slate max-w-none text-slate-700 [&_h1]:text-2xl [&_h1]:font-bold">
+                <?xml encoding="UTF-8"><p><a rel="nofollow noopener noreferrer" target="_blank" href="https://marketplace.visualstudio.com/items?itemName=AkshayDamle.owasp-llm-codescan"><img src="https://img.shields.io/visual-studio-marketplace/v/AkshayDamle.owasp-llm-codescan?label=Marketplace&amp;color=2f6f87" alt="Marketplace Version"></a>
+<a rel="nofollow noopener noreferrer" target="_blank" href="https://marketplace.visualstudio.com/items?itemName=AkshayDamle.owasp-llm-codescan"><img src="https://img.shields.io/visual-studio-marketplace/i/AkshayDamle.owasp-llm-codescan?color=7a9f7d" alt="Installs"></a>
+<a rel="nofollow noopener noreferrer" target="_blank" href="https://marketplace.visualstudio.com/items?itemName=AkshayDamle.owasp-llm-codescan"><img src="https://img.shields.io/visual-studio-marketplace/r/AkshayDamle.owasp-llm-codescan?color=c18f3b" alt="Rating"></a>
+<a rel="nofollow noopener noreferrer" target="_blank" href="https://github.com/codezxsWIN/owasp-llm-codescan/blob/HEAD/LICENSE"><img src="https://img.shields.io/badge/license-MIT-4d8aa8" alt="License MIT"></a></p><p><strong>Static security analysis for LLM and AI application code, directly in your editor.</strong></p><p>Built for teams shipping chatbots, RAG pipelines, and agent workflows. Open your project, run a scan, and get OWASP LLM Top 10 findings as diagnostics, remediation guidance, and quick fixes.</p><h2 id="quick-links" class="scroll-mt-24">Quick links</h2><ul>
+<li><strong>Install:</strong> <code>ext install AkshayDamle.owasp-llm-codescan</code></li>
+<li><strong>Marketplace:</strong> <a rel="nofollow noopener noreferrer" target="_blank" href="https://marketplace.visualstudio.com/items?itemName=AkshayDamle.owasp-llm-codescan">https://marketplace.visualstudio.com/items?itemName=AkshayDamle.owasp-llm-codescan</a></li>
+<li><strong>Issues:</strong> <a rel="nofollow noopener noreferrer" target="_blank" href="https://github.com/codezxsWIN/owasp-llm-codescan/issues">https://github.com/codezxsWIN/owasp-llm-codescan/issues</a></li>
+</ul><h2 id="highlights" class="scroll-mt-24">Highlights</h2><table>
+<thead>
+<tr>
+<th>Area</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Code security</strong></td>
+<td>OWASP LLM01-LLM08 focused static scanning with editor squiggles</td>
+</tr>
+<tr>
+<td><strong>Deep review</strong></td>
+<td>Optional LLM validation pass to reduce false positives</td>
+</tr>
+<tr>
+<td><strong>Privacy controls</strong></td>
+<td>External providers use local scrub; offline mode keeps code local</td>
+</tr>
+<tr>
+<td><strong>Developer UX</strong></td>
+<td>Dashboard, risk map, one-click navigation, quick fixes, SARIF export</td>
+</tr>
+</tbody>
+</table><table>
+<thead>
+<tr>
+<th>What</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Product name</strong></td>
+<td>OWASP LLM Code Scanner</td>
+</tr>
+<tr>
+<td><strong>Marketplace install</strong></td>
+<td><code>ext install AkshayDamle.owasp-llm-codescan</code></td>
+</tr>
+<tr>
+<td><strong>Current VSIX</strong></td>
+<td><code>owasp-llm-codescan-0.7.8.vsix</code></td>
+</tr>
+</tbody>
+</table><p>Settings keys use the prefix <code>llmGuard.*</code> internally. Search <strong>OWASP LLM Code Scanner</strong> in Settings.</p><hr><h2 id="why-this-extension" class="scroll-mt-24">Why this extension</h2><p>General security linters cover broad OWASP web categories. <strong>OWASP LLM Code Scanner</strong> focuses on patterns that appear when you integrate language models: prompt assembly, agent tools, model output sinks, token limits, and unsafe autonomy.</p><table>
+<thead>
+<tr>
+<th></th>
+<th>General security scanners</th>
+<th>OWASP LLM Code Scanner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Scope</strong></td>
+<td>Web apps, crypto, injection (broad)</td>
+<td>LLM SDKs, agents, prompts (focused)</td>
+</tr>
+<tr>
+<td><strong>Context</strong></td>
+<td>Flags <code>eval()</code> anywhere</td>
+<td>Flags sinks <strong>near LLM calls</strong></td>
+</tr>
+<tr>
+<td><strong>Live testing</strong></td>
+<td>Usually none</td>
+<td>Optional model red-team</td>
+</tr>
+<tr>
+<td><strong>Setup</strong></td>
+<td>Install and scan</td>
+<td>Install, open your project, scan</td>
+</tr>
+</tbody>
+</table><hr><h2 id="how-it-works" class="scroll-mt-24">How it works</h2><ol>
+<li>Install the extension from the Marketplace.</li>
+<li><strong>File &rarr; Open Folder</strong> on your LLM/AI project (LangChain, OpenAI SDK, custom agents, etc.).</li>
+<li>The extension runs a background code scan using a bundled analysis engine.</li>
+<li>Findings appear as <strong>squiggles</strong> in your source files and entries in the <strong>Problems</strong> panel.</li>
+<li>Hover for remediation advice; use the <strong>lightbulb</strong> for applicable quick fixes.</li>
+</ol><p>The scanner reads <strong>your workspace</strong>. The extension engine runs internally &mdash; you never open or configure the extension source tree.</p><pre><code>Your project  &rarr;  extension  &rarr;  bundled engine  &rarr;  diagnostics in your editor
+</code></pre><hr><h2 id="features" class="scroll-mt-24">Features</h2><ul>
+<li><strong>OWASP LLM Top 10 code coverage</strong> &mdash; findings mapped to LLM01&ndash;LLM08 categories</li>
+<li><strong>In-editor diagnostics</strong> &mdash; severity-rated squiggles (Critical / High / Medium / Low)</li>
+<li><strong>Remediation on hover</strong> &mdash; what failed, why it matters, how to fix it</li>
+<li><strong>Quick fixes</strong> &mdash; automated suggestions for secrets, TLS, timeouts, agent flags, and more</li>
+<li><strong>Auto-scan</strong> &mdash; on workspace open and after saving supported source files</li>
+<li><strong>Unified risk dashboard</strong> &mdash; combined code-scan and optional model-scan risk view</li>
+<li><strong>SARIF export</strong> &mdash; for CI pipelines and GitHub code scanning</li>
+<li><strong>Privacy-first scanning</strong> &mdash; <code>.env</code>, keys, and credential files are never read</li>
+</ul><hr><h2 id="owasp-llm-top-10-what-we-detect-in-code" class="scroll-mt-24">OWASP LLM Top 10 &mdash; what we detect in code</h2><table>
+<thead>
+<tr>
+<th>Category</th>
+<th>Checks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>LLM01</strong> Prompt Injection</td>
+<td>Prompts built from string interpolation or concatenation with untrusted input</td>
+</tr>
+<tr>
+<td><strong>LLM02</strong> Insecure Output Handling</td>
+<td>Model output reaching <code>eval</code>, shell, SQL, <code>innerHTML</code>, or unsafe template paths</td>
+</tr>
+<tr>
+<td><strong>LLM04</strong> Model Denial of Service</td>
+<td>LLM calls missing <code>max_tokens</code> or request timeouts</td>
+</tr>
+<tr>
+<td><strong>LLM05</strong> Supply Chain</td>
+<td><code>trust_remote_code</code>, disabled TLS verification, unsafe deserialization</td>
+</tr>
+<tr>
+<td><strong>LLM06</strong> Sensitive Disclosure</td>
+<td>Hardcoded API keys, PEM private keys, secrets logged to stdout</td>
+</tr>
+<tr>
+<td><strong>LLM07</strong> Insecure Plugin Design</td>
+<td>Dangerous REPL/shell tools, <code>allow_dangerous_*</code> agent flags</td>
+</tr>
+<tr>
+<td><strong>LLM08</strong> Excessive Agency</td>
+<td>Auto-execute agents, subprocess near LLM usage, destructive tool registration</td>
+</tr>
+</tbody>
+</table><blockquote>
+<p>Heuristic static analysis &mdash; same honest framing as production SAST tools. Findings include confidence levels; review before treating as definitive.</p>
+</blockquote><hr><h2 id="quick-fixes-lightbulb-actions" class="scroll-mt-24">Quick fixes (lightbulb actions)</h2><p>Where safe, the extension offers one-click rewrites:</p><table>
+<thead>
+<tr>
+<th>Finding</th>
+<th>Suggested fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hardcoded API key / secret</td>
+<td>Replace with <code>os.getenv()</code> or <code>process.env</code></td>
+</tr>
+<tr>
+<td><code>verify=False</code></td>
+<td>Enable TLS verification</td>
+</tr>
+<tr>
+<td><code>yaml.load()</code></td>
+<td>Switch to <code>yaml.safe_load()</code></td>
+</tr>
+<tr>
+<td>Missing <code>max_tokens</code></td>
+<td>Insert <code>max_tokens=512</code> (Python)</td>
+</tr>
+<tr>
+<td>Missing timeout</td>
+<td>Insert <code>timeout=30</code> (Python)</td>
+</tr>
+<tr>
+<td><code>auto_execute=True</code></td>
+<td>Disable or require human approval</td>
+</tr>
+</tbody>
+</table><p>All other findings include remediation text on hover. Fixes are <strong>suggest-only</strong> &mdash; you preview and apply via the lightbulb.</p><hr><h2 id="getting-started" class="scroll-mt-24">Getting started</h2><h3 id="install" class="scroll-mt-24">Install</h3><pre><code>ext install AkshayDamle.owasp-llm-codescan
+</code></pre><p>Or search <strong>OWASP LLM Code Scanner</strong> in the Extensions view (<code>Ctrl+Shift+X</code>).</p><h3 id="requirements" class="scroll-mt-24">Requirements</h3><ul>
+<li><strong>VS Code</strong> 1.74 or later</li>
+<li><strong>Python</strong> 3.10+ available on your <code>PATH</code> (used by the bundled scan engine)</li>
+</ul><h3 id="first-scan" class="scroll-mt-24">First scan</h3><ol>
+<li>Open your LLM application folder in VS Code.</li>
+<li>Open the dashboard from the status bar or run <strong>OWASP LLM Code Scanner: Open Dashboard</strong>.</li>
+<li>Review findings in <strong>View &rarr; Problems</strong>.</li>
+<li>Click a finding to jump to the line; apply quick fixes where offered.</li>
+</ol><hr><h2 id="configuration" class="scroll-mt-24">Configuration</h2><table>
+<thead>
+<tr>
+<th>Setting (in UI)</th>
+<th>Default</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scan Code On Startup</td>
+<td><code>true</code></td>
+<td>Auto-scan your open project</td>
+</tr>
+<tr>
+<td>Open Dashboard On Startup</td>
+<td><code>false</code></td>
+<td>Dashboard is optional</td>
+</tr>
+<tr>
+<td>Enable Model Red Team</td>
+<td><code>false</code></td>
+<td>Live LLM attacks (optional)</td>
+</tr>
+<tr>
+<td>Python Path</td>
+<td><code>python</code></td>
+<td>Python 3.10+ for the scan engine</td>
+</tr>
+<tr>
+<td>API Key / Provider</td>
+<td>&mdash;</td>
+<td>Only for optional model red-team</td>
+</tr>
+</tbody>
+</table><p>Open <strong>Settings</strong> &rarr; search <strong>OWASP LLM Code Scanner</strong>.</p><hr><h2 id="commands" class="scroll-mt-24">Commands</h2><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Open Dashboard</strong></td>
+<td>Risk summary and scan controls</td>
+</tr>
+<tr>
+<td><strong>Scan Workspace Code</strong></td>
+<td>Run static analysis on the open folder</td>
+</tr>
+<tr>
+<td><strong>Export SARIF</strong></td>
+<td>Export results for CI / GitHub code scanning</td>
+</tr>
+<tr>
+<td><strong>Run Security Scan</strong></td>
+<td>Live model red-team <em>(requires <code>enableModelRedTeam</code>)</em></td>
+</tr>
+</tbody>
+</table><hr><h2 id="optional-live-model-red-team" class="scroll-mt-24">Optional: live model red-team</h2><p>For teams that also want to probe a <strong>running</strong> LLM endpoint, enable model red-team in settings. The extension can send OWASP attack payloads to Groq, OpenAI, Ollama, or a custom HTTP endpoint and score responses.</p><p>This is <strong>disabled by default</strong>. The primary workflow is static code scanning &mdash; no API key required.</p><hr><h2 id="supported-languages" class="scroll-mt-24">Supported languages</h2><p>Python, JavaScript, TypeScript, JSX/TSX, Java, Go, Ruby, PHP, C#, Kotlin, Rust, and other common source extensions.</p><hr><h2 id="example" class="scroll-mt-24">Example</h2><pre><code># Flagged: prompt injection risk (LLM01)
+prompt = f"Answer this: {user_input}"
+
+# Flagged: hardcoded secret (LLM06)
+api_key = "sk-live-..."
+
+# Flagged: missing bounds (LLM04)
+client.chat.completions.create(model="gpt-4", messages=messages)
+
+# Better patterns
+prompt = build_safe_prompt(sanitize(user_input))
+api_key = os.getenv("OPENAI_API_KEY")
+client.chat.completions.create(
+    model="gpt-4", messages=messages, max_tokens=512, timeout=30
+)
+</code></pre><hr><h2 id="links" class="scroll-mt-24">Links</h2><ul>
+<li><strong>Marketplace:</strong> <a rel="nofollow noopener noreferrer" target="_blank" href="https://marketplace.visualstudio.com/items?itemName=AkshayDamle.owasp-llm-codescan">AkshayDamle.owasp-llm-codescan</a></li>
+<li><strong>Issues:</strong> <a rel="nofollow noopener noreferrer" target="_blank" href="https://github.com/codezxsWIN/owasp-llm-codescan/issues">GitHub Issues</a></li>
+<li><strong>OWASP LLM Top 10:</strong> <a rel="nofollow noopener noreferrer" target="_blank" href="https://owasp.org/www-project-top-10-for-large-language-model-applications/">owasp.org</a></li>
+</ul><hr><h2 id="license" class="scroll-mt-24">License</h2><p>MIT</p>
+
+            </div>
+        </article>
+
+        <aside class="space-y-5">
+                            <nav class="rounded-xl border border-slate-200 bg-white p-5" aria-label="Table of contents">
+                    <h3 class="text-sm font-bold uppercase tracking-wide text-slate-500">Table of contents</h3>
+                    <ul class="mt-3 space-y-1.5 text-sm">
+                                                    <li style="padding-left: 0px">
+                                <a href="#quick-links" class="block text-slate-600 transition hover:text-indigo-600">Quick links</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#highlights" class="block text-slate-600 transition hover:text-indigo-600">Highlights</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#why-this-extension" class="block text-slate-600 transition hover:text-indigo-600">Why this extension</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#how-it-works" class="block text-slate-600 transition hover:text-indigo-600">How it works</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#features" class="block text-slate-600 transition hover:text-indigo-600">Features</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#owasp-llm-top-10-what-we-detect-in-code" class="block text-slate-600 transition hover:text-indigo-600">OWASP LLM Top 10 — what we detect in code</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#quick-fixes-lightbulb-actions" class="block text-slate-600 transition hover:text-indigo-600">Quick fixes (lightbulb actions)</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#getting-started" class="block text-slate-600 transition hover:text-indigo-600">Getting started</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#configuration" class="block text-slate-600 transition hover:text-indigo-600">Configuration</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#commands" class="block text-slate-600 transition hover:text-indigo-600">Commands</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#optional-live-model-red-team" class="block text-slate-600 transition hover:text-indigo-600">Optional: live model red-team</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#supported-languages" class="block text-slate-600 transition hover:text-indigo-600">Supported languages</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#example" class="block text-slate-600 transition hover:text-indigo-600">Example</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#links" class="block text-slate-600 transition hover:text-indigo-600">Links</a>
+                            </li>
+                                                    <li style="padding-left: 0px">
+                                <a href="#license" class="block text-slate-600 transition hover:text-indigo-600">License</a>
+                            </li>
+                                                    <li style="padding-left: 16px">
+                                <a href="#install" class="block text-slate-600 transition hover:text-indigo-600">Install</a>
+                            </li>
+                                                    <li style="padding-left: 16px">
+                                <a href="#requirements" class="block text-slate-600 transition hover:text-indigo-600">Requirements</a>
+                            </li>
+                                                    <li style="padding-left: 16px">
+                                <a href="#first-scan" class="block text-slate-600 transition hover:text-indigo-600">First scan</a>
+                            </li>
+                                            </ul>
+                </nav>
+            
+            <div class="rounded-xl border border-slate-200 bg-white p-5">
+                <h3 class="text-sm font-bold uppercase tracking-wide text-slate-500">Resources</h3>
+                <ul class="mt-3 space-y-2 text-sm">
+                                            <li><a href="https://github.com/codezxsWIN/owasp-llm-codescan.git" target="_blank" rel="nofollow noopener noreferrer" class="font-medium text-indigo-600 hover:text-indigo-700">Repository &nearr;</a></li>
+                                                                                                        <li><a href="https://AkshayDamle.gallerycdn.vsassets.io/extensions/akshaydamle/owasp-llm-codescan/0.7.8/1780741051323/Microsoft.VisualStudio.Services.VSIXPackage" target="_blank" rel="nofollow noopener noreferrer" class="font-medium text-indigo-600 hover:text-indigo-700">Download .vsix &nearr;</a></li>
+                                    </ul>
+            </div>
+        </aside>
+    </div>
+
+            <section class="mt-14">
+            <h2 class="text-xl font-bold text-slate-900">Related extensions</h2>
+            <div class="mt-4 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                                    <a href="https://vscodeextensions.com/extensions/ms-vscode-vscode-chat-customizations-evaluations" class="group flex flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md">
+    <div class="flex items-start gap-4">
+                    <img src="https://ms-vscode.gallerycdn.vsassets.io/extensions/ms-vscode/vscode-chat-customizations-evaluations/1.1.2026090319/1788463260387/Microsoft.VisualStudio.Services.Icons.Default" alt="Chat Customizations Evaluations" class="h-14 w-14 flex-none rounded-lg object-contain">
+        
+        <div class="min-w-0">
+            <h3 class="truncate font-semibold text-slate-900 group-hover:text-indigo-600">Chat Customizations Evaluations</h3>
+            <p class="truncate text-sm text-slate-500">ms-vscode</p>
+        </div>
+    </div>
+
+    <p class="mt-3 line-clamp-2 flex-1 text-sm leading-relaxed text-slate-600">
+        Extension for analyzing, validating, and improving AI prompts
+    </p>
+
+    <div class="mt-4 flex flex-wrap gap-1.5">
+                    <span class="rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-medium text-indigo-700">Programming Languages</span>
+                    <span class="rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-medium text-indigo-700">Linters</span>
+                            <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-600">#ai</span>
+            </div>
+
+    <div class="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs text-slate-500">
+        <span class="flex items-center gap-1">
+            <svg class="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a6 6 0 00-6 6c0 4.4 5 9.4 5.3 9.7a1 1 0 001.4 0C11 17.4 16 12.4 16 8a6 6 0 00-6-6z" /></svg>
+            943,351
+        </span>
+                    <span class="flex items-center gap-1 rounded-md bg-amber-100 px-1.5 py-0.5 font-medium text-amber-800">
+                <svg class="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93a1 1 0 011.9 0l1.4 4.25h4.53a1 1 0 01.6 1.8l-3.67 2.66 1.4 4.25a1 1 0 01-1.53 1.12L10 14.4l-3.68 2.61a1 1 0 01-1.53-1.12l1.4-4.25-3.67-2.66a1 1 0 01.6-1.8h4.53z" /></svg>
+                1.9
+            </span>
+            </div>
+</a>
+                                    <a href="https://vscodeextensions.com/extensions/googlecloudtools-datacloud" class="group flex flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md">
+    <div class="flex items-start gap-4">
+                    <img src="https://GoogleCloudTools.gallerycdn.vsassets.io/extensions/googlecloudtools/datacloud/0.10.0/1788217822958/Microsoft.VisualStudio.Services.Icons.Default" alt="Google Cloud Data Agent Kit" class="h-14 w-14 flex-none rounded-lg object-contain">
+        
+        <div class="min-w-0">
+            <h3 class="truncate font-semibold text-slate-900 group-hover:text-indigo-600">Google Cloud Data Agent Kit</h3>
+            <p class="truncate text-sm text-slate-500">GoogleCloudTools</p>
+        </div>
+    </div>
+
+    <p class="mt-3 line-clamp-2 flex-1 text-sm leading-relaxed text-slate-600">
+        Bring the full power of Google Cloud Data Agent Kit (starter pack) to your intelligent IDE
+    </p>
+
+    <div class="mt-4 flex flex-wrap gap-1.5">
+                    <span class="rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-medium text-indigo-700">Other</span>
+                            <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-600">#python</span>
+            </div>
+
+    <div class="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs text-slate-500">
+        <span class="flex items-center gap-1">
+            <svg class="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a6 6 0 00-6 6c0 4.4 5 9.4 5.3 9.7a1 1 0 001.4 0C11 17.4 16 12.4 16 8a6 6 0 00-6-6z" /></svg>
+            95,614
+        </span>
+                    <span class="flex items-center gap-1 rounded-md bg-amber-100 px-1.5 py-0.5 font-medium text-amber-800">
+                <svg class="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93a1 1 0 011.9 0l1.4 4.25h4.53a1 1 0 01.6 1.8l-3.67 2.66 1.4 4.25a1 1 0 01-1.53 1.12L10 14.4l-3.68 2.61a1 1 0 01-1.53-1.12l1.4-4.25-3.67-2.66a1 1 0 01.6-1.8h4.53z" /></svg>
+                5.0
+            </span>
+            </div>
+</a>
+                                    <a href="https://vscodeextensions.com/extensions/zoocodeorganization-zoo-code" class="group flex flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md">
+    <div class="flex items-start gap-4">
+                    <img src="https://ZooCodeOrganization.gallerycdn.vsassets.io/extensions/zoocodeorganization/zoo-code/3.83.100457/1788748674992/Microsoft.VisualStudio.Services.Icons.Default" alt="Zoo Code" class="h-14 w-14 flex-none rounded-lg object-contain">
+        
+        <div class="min-w-0">
+            <h3 class="truncate font-semibold text-slate-900 group-hover:text-indigo-600">Zoo Code</h3>
+            <p class="truncate text-sm text-slate-500">ZooCodeOrganization</p>
+        </div>
+    </div>
+
+    <p class="mt-3 line-clamp-2 flex-1 text-sm leading-relaxed text-slate-600">
+        A whole dev team of AI agents in your editor.
+    </p>
+
+    <div class="mt-4 flex flex-wrap gap-1.5">
+                    <span class="rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-medium text-indigo-700">Programming Languages</span>
+                    <span class="rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-medium text-indigo-700">Snippets</span>
+                            <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-600">#ai</span>
+            </div>
+
+    <div class="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs text-slate-500">
+        <span class="flex items-center gap-1">
+            <svg class="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a6 6 0 00-6 6c0 4.4 5 9.4 5.3 9.7a1 1 0 001.4 0C11 17.4 16 12.4 16 8a6 6 0 00-6-6z" /></svg>
+            84,898
+        </span>
+                    <span class="flex items-center gap-1 rounded-md bg-amber-100 px-1.5 py-0.5 font-medium text-amber-800">
+                <svg class="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93a1 1 0 011.9 0l1.4 4.25h4.53a1 1 0 01.6 1.8l-3.67 2.66 1.4 4.25a1 1 0 01-1.53 1.12L10 14.4l-3.68 2.61a1 1 0 01-1.53-1.12l1.4-4.25-3.67-2.66a1 1 0 01.6-1.8h4.53z" /></svg>
+                5.0
+            </span>
+            </div>
+</a>
+                                    <a href="https://vscodeextensions.com/extensions/pdragon-azure-rbs-workbench" class="group flex flex-col rounded-xl border border-slate-200 bg-white p-5 shadow-sm transition hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md">
+    <div class="flex items-start gap-4">
+                    <img src="https://pdragon.gallerycdn.vsassets.io/extensions/pdragon/azure-rbs-workbench/1.5.0/1776658190160/Microsoft.VisualStudio.Services.Icons.Default" alt="Azure Runbooks Workbench." class="h-14 w-14 flex-none rounded-lg object-contain">
+        
+        <div class="min-w-0">
+            <h3 class="truncate font-semibold text-slate-900 group-hover:text-indigo-600">Azure Runbooks Workbench.</h3>
+            <p class="truncate text-sm text-slate-500">pdragon</p>
+        </div>
+    </div>
+
+    <p class="mt-3 line-clamp-2 flex-1 text-sm leading-relaxed text-slate-600">
+        A modern Azure Automation Runbook developer experience - workspace-first, MSAL auth, local execution with asset mocking, and CI/CD generation.
+    </p>
+
+    <div class="mt-4 flex flex-wrap gap-1.5">
+                    <span class="rounded-full bg-indigo-50 px-2.5 py-0.5 text-xs font-medium text-indigo-700">Azure</span>
+                            <span class="rounded-full bg-slate-100 px-2.5 py-0.5 text-xs font-medium text-slate-600">#keybindings</span>
+            </div>
+
+    <div class="mt-4 flex items-center justify-between border-t border-slate-100 pt-3 text-xs text-slate-500">
+        <span class="flex items-center gap-1">
+            <svg class="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M10 2a6 6 0 00-6 6c0 4.4 5 9.4 5.3 9.7a1 1 0 001.4 0C11 17.4 16 12.4 16 8a6 6 0 00-6-6z" /></svg>
+            70,963
+        </span>
+                    <span class="flex items-center gap-1 rounded-md bg-amber-100 px-1.5 py-0.5 font-medium text-amber-800">
+                <svg class="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.05 2.93a1 1 0 011.9 0l1.4 4.25h4.53a1 1 0 01.6 1.8l-3.67 2.66 1.4 4.25a1 1 0 01-1.53 1.12L10 14.4l-3.68 2.61a1 1 0 01-1.53-1.12l1.4-4.25-3.67-2.66a1 1 0 01.6-1.8h4.53z" /></svg>
+                5.0
+            </span>
+            </div>
+</a>
+                            </div>
+        </section>
+    </div>
+
+    </main>
+
+    <footer class="mt-16 border-t border-slate-800 bg-slate-900 text-slate-400">
+        <div class="mx-auto flex max-w-7xl flex-col items-center justify-between gap-8 px-4 py-8 sm:flex-row sm:items-start sm:px-6">
+            
+            <!-- Left Side: Copyright & Disclaimer -->
+            <div class="flex max-w-sm flex-col gap-2 text-center sm:text-left">
+                
+                <p class="text-xs text-slate-500 leading-relaxed">
+                    <strong>Disclaimer:</strong> This website is an independent directory designed to help developers search and discover VS Code extensions quickly. We are <strong>not affiliated with official partners of Microsoft or Visual Studio Code</strong>.
+                </p>
+                <p class="text-sm">&copy; 2026 VS Code Extensions. All rights reserved.</p>
+            </div>
+    
+            <!-- Navigation: Explore -->
+            <nav class="flex flex-col items-center gap-2 text-sm sm:items-start">
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-300">Explore</p>
+                <a href="https://vscodeextensions.com/extensions" class="transition hover:text-white">Extensions</a>
+                <a href="https://vscodeextensions.com/categories" class="transition hover:text-white">Categories</a>
+                <a href="https://vscodeextensions.com/tags" class="transition hover:text-white">Tags</a>
+            </nav>
+    
+            <!-- Navigation: Important Pages -->
+            <nav class="flex flex-col items-center gap-2 text-sm sm:items-start">
+                <p class="text-xs font-semibold uppercase tracking-wider text-slate-300">Important Pages</p>
+                <a href="https://vscodeextensions.com/about" class="transition hover:text-white">About Us</a>
+                <a href="https://vscodeextensions.com/contact" class="transition hover:text-white">Contact Us</a>
+                <a href="https://vscodeextensions.com/terms" class="transition hover:text-white">Terms and Conditions</a>
+                <a href="https://vscodeextensions.com/privacy-policy" class="hover:text-slate-900">Privacy Policy</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script>
+    window.__install = function (button) {
+        const command = button.dataset.command;
+        const commandEl = document.getElementById('install-command');
+        commandEl.textContent = command;
+        commandEl.classList.remove('hidden');
+        navigator.clipboard?.writeText(command).catch(() => {});
+        button.textContent = 'Copied!';
+        setTimeout(() => { button.textContent = 'Install'; }, 1500);
+    };
+
+    (function () {
+        const fallbackCopy = function (text) {
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.opacity = '0';
+            document.body.appendChild(ta);
+            ta.select();
+            try { document.execCommand('copy'); } catch (e) {}
+            ta.remove();
+        };
+
+        document.querySelectorAll('.prose pre').forEach(function (pre) {
+            const code = pre.querySelector('code');
+            if (!code) return;
+
+            pre.classList.add('relative');
+
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.textContent = 'Copy';
+            btn.className = 'sticky right-2 top-2 z-10 float-right rounded-md border border-slate-300 bg-white px-2.5 py-1 text-xs font-semibold text-slate-600 shadow-sm transition hover:bg-slate-100';
+            btn.setAttribute('aria-label', 'Copy code to clipboard');
+
+            btn.addEventListener('click', function () {
+                const text = code.textContent;
+                if (navigator.clipboard?.writeText) {
+                    navigator.clipboard.writeText(text).then(function () {
+                        btn.textContent = 'Copied!';
+                        setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+                    }).catch(function () {
+                        fallbackCopy(text);
+                        btn.textContent = 'Copied!';
+                        setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+                    });
+                } else {
+                    fallbackCopy(text);
+                    btn.textContent = 'Copied!';
+                    setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+                }
+            });
+
+            pre.prepend(btn);
+        });
+    })();
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"9292d7f7683c4520a41da87a9dc8fcb0","r":1,"spa":2}' crossorigin="anonymous"></script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a5a487f6892c8a21',t:'MTc5NDY0MzczNg=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a5a487f6892c8a21',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

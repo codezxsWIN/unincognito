@@ -1,0 +1,19 @@
+{
+  "engine_version": "0.8.0",
+  "status": "prototype under reliability repair; not production-approved",
+  "engine_source_sha256": "7fda71fbb4d69606cb6693ee6d4240992d6f7a1be59e8a6494a393579f3a4508",
+  "previous_completion_claim": "Readiness claim withdrawn following operator feedback; prior checks cover specific paths, not production fitness",
+  "tests": {
+    "python_passed": 140,
+    "failed": 0,
+    "javascript_assertions_passed": 9
+  },
+  "acceptance_audit": "GOAL-COMPLETION-AUDIT.md",
+  "clean_install": "CLEAN-INSTALL.json",
+  "live_proof": "release-0.8-proof/graph.json",
+  "live_fresh_http_attempts": 3,
+  "live_cached_observations": 14,
+  "identity_result": "insufficient-evidence",
+  "coverage": "incomplete public coverage; support is uncalibrated; no cohort execution claim",
+  "current_repair": "bounded polling retry, reconnect, active-scan reattachment on browser reload; process restart recovery remains absent"
+}

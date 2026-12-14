@@ -1,0 +1,12 @@
+{
+  "url": "https://me.sh/profile/charu-wadhwa",
+  "status": 200,
+  "headers": {
+    "content-type": "text/html; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T07:54:17.848962+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "9ed2a9040bb7c8f8f3eeeaa6a2342300c12ebefd109dd344925a292335e0e2c8",
+  "request_body": ""
+}

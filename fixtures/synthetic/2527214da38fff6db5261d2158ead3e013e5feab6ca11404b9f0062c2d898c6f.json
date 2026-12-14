@@ -1,0 +1,16 @@
+{
+  "url": "https://api.github.com/users/mirav",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "b5cec6096d099d760affa8c76725f53731fbe15574843fe1fbdbcbc2e13ca168",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://gitlab.com/api/v4/users/41",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "fee4d527e064a106321cc4cca6f1ecaccda49d84629b35288848b81994e54928",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

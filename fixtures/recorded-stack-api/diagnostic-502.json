@@ -1,0 +1,22 @@
+{
+  "scope": "Recorded vendor diagnostic simulation, not an actual quota/maintenance incident and not a profile lookup",
+  "contract": "https://api.stackexchange.com/docs/error-handling",
+  "response": {
+    "url": "https://api.stackexchange.com/2.3/errors/502",
+    "status": 400,
+    "body": "{\"error_id\":502,\"error_message\":\"simulated\",\"error_name\":\"throttle_violation\"}",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "fetched_at": "2026-11-17T04:33:38.237787+00:00",
+    "state": "unknown",
+    "note": "",
+    "body_hash": "1755c96ee068c479426da7ebf3aa6a9b286cd9a53843bd04de5f39df43d7e12a",
+    "request_body": "",
+    "search_metadata": [],
+    "resolved_url": "https://api.stackexchange.com/2.3/errors/502",
+    "redirects": [],
+    "projection_type": ""
+  },
+  "stored_body_sha256": "1755c96ee068c479426da7ebf3aa6a9b286cd9a53843bd04de5f39df43d7e12a"
+}

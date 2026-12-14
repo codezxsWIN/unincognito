@@ -1,0 +1,22 @@
+{
+  "scope": "Authorized public-email protocol canary only; no graph, cross-site chaining, email delivery or mailbox verification grant",
+  "query_mailbox": "linus@kernel.org",
+  "expected_sha256": "5cac7b4efaa20d4ed99955218ce66461911b4ee39affb8b706684d5136e51d97",
+  "response": {
+    "url": "https://api.gravatar.com/v3/profiles/5cac7b4efaa20d4ed99955218ce66461911b4ee39affb8b706684d5136e51d97",
+    "status": 404,
+    "body": "{\"error\":\"Profile not found\"}",
+    "headers": {
+      "content-type": "application/json"
+    },
+    "fetched_at": "2026-11-17T06:13:24.001883+00:00",
+    "state": "absent",
+    "note": "",
+    "body_hash": "b8d984fec92bebf701dff9fdb9e02057cff87fcd052a37280d597a4e1c9b478c",
+    "request_body": "",
+    "search_metadata": [],
+    "resolved_url": "https://api.gravatar.com/v3/profiles/5cac7b4efaa20d4ed99955218ce66461911b4ee39affb8b706684d5136e51d97",
+    "redirects": [],
+    "projection_type": ""
+  }
+}

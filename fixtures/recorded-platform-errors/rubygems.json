@@ -1,0 +1,33 @@
+{
+  "platform": "rubygems",
+  "profile_url": "https://rubygems.org/profiles/akshaydamle",
+  "expected_state": "absent",
+  "source_run_id": "p1-f86ee83da36b",
+  "source_subject": "Operator-authorized own GitHub seed; no developer canaries",
+  "scope": "Recorded negative/access response replay; not positive profile acceptance or identity evidence",
+  "ip_redactions": 0,
+  "receipts": [
+    {
+      "response": {
+        "url": "https://rubygems.org/api/v1/profiles/akshaydamle.json",
+        "status": 404,
+        "body": "{\"error\":\"Not Found\"}",
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:52:56.665429+00:00",
+        "state": "absent",
+        "note": "",
+        "body_hash": "e28bf7d9fcc22cdfde0c7c8f31e3648a4847e7bda9cb69f309f24257eee3dd41",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://rubygems.org/api/v1/profiles/akshaydamle.json",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "e28bf7d9fcc22cdfde0c7c8f31e3648a4847e7bda9cb69f309f24257eee3dd41",
+      "stored_body_sha256": "e28bf7d9fcc22cdfde0c7c8f31e3648a4847e7bda9cb69f309f24257eee3dd41",
+      "transformation": "IP literals redacted; only content-type header retained"
+    }
+  ]
+}

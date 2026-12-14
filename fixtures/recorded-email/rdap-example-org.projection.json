@@ -1,0 +1,15 @@
+{
+  "scope": "Recorded privacy-filtered public RDAP response for reserved example.org; full contacts discarded.",
+  "source_url": "https://rdap.publicinterestregistry.org/rdap/domain/example.org",
+  "fetched_at": "2026-11-15T21:27:00.642963+00:00",
+  "raw_response_sha256": "2b8448acc5005199113795ce4886ed7816ce0c478a8300e552870b9d89c51864",
+  "query_mailbox": "Owner@example.org",
+  "projection": {
+    "projection_type": "rdap-email-match",
+    "email_sha256": "0e69b6cdac41477159613c88cc6e9565ea5dcd26f3e28e5aa1ca4f9a53c0b852",
+    "domain": "example.org",
+    "matches": [],
+    "truncated": false,
+    "coverage": "Only matching email fields retained. Other contact names, addresses, phones and emails discarded."
+  }
+}

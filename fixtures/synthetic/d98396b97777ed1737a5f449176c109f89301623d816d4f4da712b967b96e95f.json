@@ -1,0 +1,16 @@
+{
+  "url": "https://gql-beta.hashnode.com/#request-sha256=7826cb0948e794f3ecea0a4796ca5b84617a2f0753d0bf664bc6f8d43639e086",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "8afbf93590a913aee1982734b11714ad67d5b67b688e67b12eb99c094c745178",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

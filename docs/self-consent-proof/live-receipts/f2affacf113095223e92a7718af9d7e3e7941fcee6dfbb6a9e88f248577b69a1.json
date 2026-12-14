@@ -1,0 +1,12 @@
+{
+  "url": "https://medium.com/robots.txt",
+  "status": 200,
+  "headers": {
+    "content-type": "text/plain"
+  },
+  "fetched_at": "2026-11-14T08:08:33.577332+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "fe87c9fc79edeba118b4f5184b2472913f4057172783cf4bd4dae7c997c16e74",
+  "request_body": ""
+}

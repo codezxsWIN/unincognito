@@ -1,0 +1,35 @@
+{
+  "synthetic": true,
+  "subjects": {
+    "chain": {
+      "accounts": [
+        "https://github.com/mirav",
+        "https://miralab.example.org",
+        "https://github.com/obsidiankite",
+        "https://gitlab.com/obsidiankite",
+        "https://github.com/quietfern",
+        "https://keybase.io/nimbuskey",
+        "https://github.com/silversignal"
+      ]
+    },
+    "collision": {
+      "accounts": [
+        "https://github.com/devshah"
+      ],
+      "expected_decline": true
+    },
+    "sparse": {
+      "accounts": [
+        "https://github.com/junpark",
+        "https://gitlab.com/unlinkedj"
+      ],
+      "expected_decline": true
+    },
+    "blocked": {
+      "accounts": [
+        "https://x.com/aria_chen"
+      ],
+      "expected_decline": true
+    }
+  }
+}

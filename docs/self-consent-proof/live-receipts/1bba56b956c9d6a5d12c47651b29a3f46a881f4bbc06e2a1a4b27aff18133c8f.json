@@ -1,0 +1,12 @@
+{
+  "url": "https://me.sh/robots.txt",
+  "status": 200,
+  "headers": {
+    "content-type": "text/plain"
+  },
+  "fetched_at": "2026-11-14T08:08:35.066053+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "2bb215e55620a41a11defa317f70f5da48bae6f9b5f3233e50508dc61f92cd28",
+  "request_body": ""
+}

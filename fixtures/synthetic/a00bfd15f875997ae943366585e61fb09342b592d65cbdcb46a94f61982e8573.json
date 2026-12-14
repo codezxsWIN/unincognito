@@ -1,0 +1,16 @@
+{
+  "url": "https://api.twitch.tv/helix/users?login=nimbuskey",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "0e67a643c152d6568c10b21764bb128950c9a0ca8453025af8562206ddc36457",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

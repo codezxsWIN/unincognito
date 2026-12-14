@@ -1,0 +1,15 @@
+{
+    log default {
+        # Upstream failures otherwise include request URIs with one-use tokens.
+        exclude http.log.error
+    }
+}
+
+{$APP_DOMAIN:localhost} {
+    encode zstd gzip
+    request_body {
+        max_size 1MB
+    }
+    # Authentication tokens can occur in query strings. Access logging stays off.
+    reverse_proxy app:8080
+}

@@ -1,0 +1,62 @@
+{
+  "platform": "youtube",
+  "profile_url": "https://youtube.com/@akshaydamle",
+  "expected_state": "absent",
+  "source_run_id": "p1-f86ee83da36b",
+  "source_subject": "Operator-authorized own GitHub seed; no developer canaries",
+  "scope": "Recorded negative/access response replay; not positive profile acceptance or identity evidence",
+  "ip_redactions": 0,
+  "receipts": [
+    {
+      "response": {
+        "url": "https://youtube.com/@akshaydamle",
+        "status": 404,
+        "body": "<html lang=\"en-GB\" dir=\"ltr\"><head><title>404 Not Found</title><style nonce=\"vfPZnP6JNznApbjpPCGoBw\">*{margin:0;padding:0;border:0}html,body{height:100%;}</style><link rel=\"shortcut icon\" href=\"https://www.youtube.com/img/favicon.ico\" type=\"image/x-icon\"><link rel=\"icon\" href=\"https://www.youtube.com/img/favicon_32.png\" sizes=\"32x32\"><link rel=\"icon\" href=\"https://www.youtube.com/img/favicon_48.png\" sizes=\"48x48\"><link rel=\"icon\" href=\"https://www.youtube.com/img/favicon_96.png\" sizes=\"96x96\"><link rel=\"icon\" href=\"https://www.youtube.com/img/favicon_144.png\" sizes=\"144x144\"></head><body><iframe style=\"display:block;border:0;\" src=\"/error?src=404&amp;ifr=1&amp;error=\" width=\"100%\" height=\"100%\" frameborder=\"\\\" scrolling=\"no\"></iframe></body></html>",
+        "headers": {
+          "content-type": "text/html; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:53:03.870273+00:00",
+        "state": "absent",
+        "note": "Redirected to https://www.youtube.com/@akshaydamle; ",
+        "body_hash": "64233ed31ffa5d4cbe0b641fc3d4c19710402c50c66b2c3b8c45d35408aab8a9",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://www.youtube.com/@akshaydamle",
+        "redirects": [
+          {
+            "source_url": "https://youtube.com/@akshaydamle",
+            "target_url": "https://www.youtube.com/@akshaydamle",
+            "status": 301,
+            "followed": true
+          }
+        ],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "64233ed31ffa5d4cbe0b641fc3d4c19710402c50c66b2c3b8c45d35408aab8a9",
+      "stored_body_sha256": "64233ed31ffa5d4cbe0b641fc3d4c19710402c50c66b2c3b8c45d35408aab8a9",
+      "transformation": "IP literals redacted; only content-type header retained"
+    },
+    {
+      "response": {
+        "url": "https://www.youtube.com/@akshaydamle",
+        "status": 404,
+        "body": "<html lang=\"en-GB\" dir=\"ltr\"><head><title>404 Not Found</title><style nonce=\"vfPZnP6JNznApbjpPCGoBw\">*{margin:0;padding:0;border:0}html,body{height:100%;}</style><link rel=\"shortcut icon\" href=\"https://www.youtube.com/img/favicon.ico\" type=\"image/x-icon\"><link rel=\"icon\" href=\"https://www.youtube.com/img/favicon_32.png\" sizes=\"32x32\"><link rel=\"icon\" href=\"https://www.youtube.com/img/favicon_48.png\" sizes=\"48x48\"><link rel=\"icon\" href=\"https://www.youtube.com/img/favicon_96.png\" sizes=\"96x96\"><link rel=\"icon\" href=\"https://www.youtube.com/img/favicon_144.png\" sizes=\"144x144\"></head><body><iframe style=\"display:block;border:0;\" src=\"/error?src=404&amp;ifr=1&amp;error=\" width=\"100%\" height=\"100%\" frameborder=\"\\\" scrolling=\"no\"></iframe></body></html>",
+        "headers": {
+          "content-type": "text/html; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:53:03.870273+00:00",
+        "state": "absent",
+        "note": "",
+        "body_hash": "64233ed31ffa5d4cbe0b641fc3d4c19710402c50c66b2c3b8c45d35408aab8a9",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://www.youtube.com/@akshaydamle",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "64233ed31ffa5d4cbe0b641fc3d4c19710402c50c66b2c3b8c45d35408aab8a9",
+      "stored_body_sha256": "64233ed31ffa5d4cbe0b641fc3d4c19710402c50c66b2c3b8c45d35408aab8a9",
+      "transformation": "IP literals redacted; only content-type header retained"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://api.search.brave.com/res/v1/web/search?q=%22mirav%22+site%3Aarchiveofourown.org&count=10",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "64ff3b8ac409b6225c7e661abcb020af56fe9e1bd4af9e395bbc2313e33e81dd",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

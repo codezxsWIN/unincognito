@@ -1,0 +1,11 @@
+{
+  "url": "https://keybase.io/_/api/1.0/user/lookup.json?usernames=devshah-other&fields=basics%2Cprofile%2Cpublic_keys%2Cproofs_summary",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "99fba77136572a87eb547e634d606a221a73570947c5d74c8f4afd9869bd5902"
+}

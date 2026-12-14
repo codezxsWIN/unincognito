@@ -1,0 +1,73 @@
+User-agent: *
+Allow: /
+Disallow: /companycache/
+Disallow: /profilecache/
+Disallow: /search?*
+Disallow: /search/profiles*
+Disallow: /prospects*
+Disallow: /admin/
+Disallow: /api/
+Disallow: /users/
+Disallow: /campaigns/
+Disallow: /reports/
+Disallow: /exports/
+Disallow: /uploads/
+Disallow: /tmp/
+Disallow: /*.json
+Disallow: /*?*utm_*
+Disallow: /*?*ref=*
+
+# Allow important pages
+Allow: /searches/profiles
+Allow: /pricing
+Allow: /index/
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 1
+
+Sitemap: https://aeroleads.com/sitemap.xml
+
+User-agent: Googlebot
+Allow: /
+Disallow: /companycache/
+Disallow: /profilecache/
+Disallow: /search?*
+Disallow: /search/profiles*
+Disallow: /prospects*
+Disallow: /admin/
+Disallow: /api/
+Disallow: /users/
+Disallow: /campaigns/
+Disallow: /reports/
+Crawl-delay: 0
+
+User-agent: Bingbot
+Allow: /
+Disallow: /companycache/
+Disallow: /profilecache/
+Disallow: /search?*
+Disallow: /search/profiles*
+Disallow: /prospects*
+Disallow: /admin/
+Disallow: /api/
+Disallow: /users/
+Disallow: /campaigns/
+Disallow: /reports/
+Crawl-delay: 1
+
+# AI training crawlers: blocked everywhere (owner, 29 Oct 2026). AI answer/search bots
+# (OAI-SearchBot, ChatGPT-User, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User)
+# stay allowed under User-agent: * because they cite us with links.
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: Meta-ExternalAgent
+User-agent: cohere-training-data-crawler
+User-agent: Diffbot
+User-agent: Applebot-Extended
+Disallow: /

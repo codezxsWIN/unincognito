@@ -1,0 +1,33 @@
+{
+  "platform": "crates",
+  "profile_url": "https://crates.io/users/akshaydamle",
+  "expected_state": "absent",
+  "source_run_id": "p1-f86ee83da36b",
+  "source_subject": "Operator-authorized own GitHub seed; no developer canaries",
+  "scope": "Recorded negative/access response replay; not positive profile acceptance or identity evidence",
+  "ip_redactions": 0,
+  "receipts": [
+    {
+      "response": {
+        "url": "https://crates.io/api/v1/users/akshaydamle",
+        "status": 404,
+        "body": "{\"errors\":[{\"detail\":\"Not Found\"}]}",
+        "headers": {
+          "content-type": "application/json"
+        },
+        "fetched_at": "2026-11-15T21:52:57.474504+00:00",
+        "state": "absent",
+        "note": "",
+        "body_hash": "41433e85085c2bc2fd592a3c58ee240eb7da4dbbc3f1d8d552258de89b37bca9",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://crates.io/api/v1/users/akshaydamle",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "41433e85085c2bc2fd592a3c58ee240eb7da4dbbc3f1d8d552258de89b37bca9",
+      "stored_body_sha256": "41433e85085c2bc2fd592a3c58ee240eb7da4dbbc3f1d8d552258de89b37bca9",
+      "transformation": "IP literals redacted; only content-type header retained"
+    }
+  ]
+}

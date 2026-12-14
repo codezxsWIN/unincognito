@@ -1,0 +1,12 @@
+{
+  "url": "https://maphospitals.com/robots.txt",
+  "status": 200,
+  "headers": {
+    "content-type": "text/plain; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T07:50:19.677109+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "dc331a5b1bd85e6fef128c2b360078e26992c464a3b0e66cd73f07bc8928f292",
+  "request_body": ""
+}

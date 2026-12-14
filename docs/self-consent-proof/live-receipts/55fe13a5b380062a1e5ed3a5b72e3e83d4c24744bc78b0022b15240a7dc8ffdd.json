@@ -1,0 +1,12 @@
+{
+  "url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=3c39fb546ad5cc79ff20ea5126aaf5bb570e3a13edfe370ef1955a154549e3a8",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-11-14T08:07:33.414593+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "9f65d16631e2e57050930a4908ce20025c1ef4b3181dc13b942df5c5e32ab95b",
+  "request_body": "{\"max_completion_tokens\":2048,\"messages\":[{\"content\":\"Use browser_search to execute the user's exact public-web query, preserving quoted strings. Search the general web, not just news. Return at most ten relevant source URLs. Search once; do not open individual pages. Do not infer identity or invent account links.\",\"role\":\"system\"},{\"content\":\"\\\"Akshay Damle\\\" \\\"NMIMS\\\"\",\"role\":\"user\"}],\"model\":\"openai/gpt-oss-20b\",\"reasoning_effort\":\"low\",\"tool_choice\":\"required\",\"tools\":[{\"type\":\"browser_search\"}]}"
+}

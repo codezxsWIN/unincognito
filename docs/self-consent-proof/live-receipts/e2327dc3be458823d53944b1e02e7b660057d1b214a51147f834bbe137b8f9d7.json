@@ -1,0 +1,12 @@
+{
+  "url": "https://marketplace.visualstudio.com/robots.txt",
+  "status": 200,
+  "headers": {
+    "content-type": "text/plain; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T08:08:52.339690+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "69b77fdf4ed2cc110af1641eb5d6b4891e81c0aae76fc31a34dcf1627264f5d2",
+  "request_body": ""
+}

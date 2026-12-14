@@ -1,0 +1,23 @@
+{
+  "scope": "Actual RSS response from the authorized own-GitHub-seed exact-handle probe; Medium account ownership is unconfirmed. No developer-canary response is retained.",
+  "source_run_id": "p1-9b7b4ab3b27b",
+  "profile_url": "https://medium.com/@akshaydamle",
+  "operator_confirmed": false,
+  "response": {
+    "url": "https://medium.com/feed/@akshaydamle",
+    "status": 200,
+    "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><rss xmlns:dc=\"http://purl.org/dc/elements/1.1/\" xmlns:content=\"http://purl.org/rss/1.0/modules/content/\" xmlns:atom=\"http://www.w3.org/2005/Atom\" version=\"2.0\" xmlns:cc=\"http://cyber.law.harvard.edu/rss/creativeCommonsRssModule.html\">\n    <channel>\n        <title><![CDATA[Stories by Akshay Damle on Medium]]></title>\n        <description><![CDATA[Stories by Akshay Damle on Medium]]></description>\n        <link>https://medium.com/@akshaydamle?source=rss-472111a135c1------2</link>\n        <image>\n            <url>https://cdn-images-1.medium.com/fit/c/150/150/0*uEa1yU6zsWjhhen_.</url>\n            <title>Stories by Akshay Damle on Medium</title>\n            <link>https://medium.com/@akshaydamle?source=rss-472111a135c1------2</link>\n        </image>\n        <generator>Medium</generator>\n        <lastBuildDate>Tue, 17 Nov 2026 05:48:28 GMT</lastBuildDate>\n        <atom:link href=\"https://medium.com/@akshaydamle/feed\" rel=\"self\" type=\"application/rss+xml\"/>\n        <webMaster><![CDATA[yourfriends@medium.com]]></webMaster>\n        <atom:link href=\"http://medium.superfeedr.com\" rel=\"hub\"/>\n    </channel>\n</rss>",
+    "headers": {
+      "content-type": "text/xml; charset=UTF-8"
+    },
+    "fetched_at": "2026-11-17T05:48:27.611778+00:00",
+    "state": "ok",
+    "note": "",
+    "body_hash": "da57650d74239fd6a50b3c60a73048553c78f505476aa2e6afb616a131818743",
+    "request_body": "",
+    "search_metadata": [],
+    "resolved_url": "https://medium.com/feed/@akshaydamle",
+    "redirects": [],
+    "projection_type": ""
+  }
+}

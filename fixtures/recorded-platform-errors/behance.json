@@ -1,0 +1,97 @@
+{
+  "platform": "behance",
+  "profile_url": "https://behance.net/akshaydamle",
+  "expected_state": "blocked",
+  "source_run_id": "p1-f86ee83da36b",
+  "source_subject": "Operator-authorized own GitHub seed; no developer canaries",
+  "scope": "Recorded negative/access response replay; not positive profile acceptance or identity evidence",
+  "ip_redactions": 0,
+  "receipts": [
+    {
+      "response": {
+        "url": "https://behance.net/akshaydamle",
+        "status": 403,
+        "body": "\n       <!doctype html>\n       <html>\n         <head>\n           <meta name=\"robots\" content=\"noindex,nofollow\">\n         </head>\n         <body>\n           <script>\n             document.cookie = \"js_challenge_value=e2c48cbd541c00050fbd75375813b6bf33e96fa4c170cb1e551590cb2cfe0ef57b4d4b6a6163a4e44465231448b216c40d5bacbece394f7715dca364be2603ff; Path=/\";\n             window.location.reload();\n           </script>\n         </body>\n       </html>\n     ",
+        "headers": {
+          "content-type": "text/html; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:53:03.304605+00:00",
+        "state": "blocked",
+        "note": "Redirected to https://www.behance.net/akshaydamle; Redirected to https://www.behance.net/akshaydamle/appreciated; ",
+        "body_hash": "17b8f46b21573727f896092359e3ce45f87ad7c3fa1cf96461d5a5bdc3637714",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://www.behance.net/akshaydamle/appreciated",
+        "redirects": [
+          {
+            "source_url": "https://behance.net/akshaydamle",
+            "target_url": "https://www.behance.net/akshaydamle",
+            "status": 301,
+            "followed": true
+          },
+          {
+            "source_url": "https://www.behance.net/akshaydamle",
+            "target_url": "https://www.behance.net/akshaydamle/appreciated",
+            "status": 302,
+            "followed": true
+          }
+        ],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "17b8f46b21573727f896092359e3ce45f87ad7c3fa1cf96461d5a5bdc3637714",
+      "stored_body_sha256": "17b8f46b21573727f896092359e3ce45f87ad7c3fa1cf96461d5a5bdc3637714",
+      "transformation": "IP literals redacted; only content-type header retained"
+    },
+    {
+      "response": {
+        "url": "https://www.behance.net/akshaydamle",
+        "status": 403,
+        "body": "\n       <!doctype html>\n       <html>\n         <head>\n           <meta name=\"robots\" content=\"noindex,nofollow\">\n         </head>\n         <body>\n           <script>\n             document.cookie = \"js_challenge_value=e2c48cbd541c00050fbd75375813b6bf33e96fa4c170cb1e551590cb2cfe0ef57b4d4b6a6163a4e44465231448b216c40d5bacbece394f7715dca364be2603ff; Path=/\";\n             window.location.reload();\n           </script>\n         </body>\n       </html>\n     ",
+        "headers": {
+          "content-type": "text/html; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:53:03.304605+00:00",
+        "state": "blocked",
+        "note": "Redirected to https://www.behance.net/akshaydamle/appreciated; ",
+        "body_hash": "17b8f46b21573727f896092359e3ce45f87ad7c3fa1cf96461d5a5bdc3637714",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://www.behance.net/akshaydamle/appreciated",
+        "redirects": [
+          {
+            "source_url": "https://www.behance.net/akshaydamle",
+            "target_url": "https://www.behance.net/akshaydamle/appreciated",
+            "status": 302,
+            "followed": true
+          }
+        ],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "17b8f46b21573727f896092359e3ce45f87ad7c3fa1cf96461d5a5bdc3637714",
+      "stored_body_sha256": "17b8f46b21573727f896092359e3ce45f87ad7c3fa1cf96461d5a5bdc3637714",
+      "transformation": "IP literals redacted; only content-type header retained"
+    },
+    {
+      "response": {
+        "url": "https://www.behance.net/akshaydamle/appreciated",
+        "status": 403,
+        "body": "\n       <!doctype html>\n       <html>\n         <head>\n           <meta name=\"robots\" content=\"noindex,nofollow\">\n         </head>\n         <body>\n           <script>\n             document.cookie = \"js_challenge_value=e2c48cbd541c00050fbd75375813b6bf33e96fa4c170cb1e551590cb2cfe0ef57b4d4b6a6163a4e44465231448b216c40d5bacbece394f7715dca364be2603ff; Path=/\";\n             window.location.reload();\n           </script>\n         </body>\n       </html>\n     ",
+        "headers": {
+          "content-type": "text/html; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:53:03.304605+00:00",
+        "state": "blocked",
+        "note": "",
+        "body_hash": "17b8f46b21573727f896092359e3ce45f87ad7c3fa1cf96461d5a5bdc3637714",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://www.behance.net/akshaydamle/appreciated",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "17b8f46b21573727f896092359e3ce45f87ad7c3fa1cf96461d5a5bdc3637714",
+      "stored_body_sha256": "17b8f46b21573727f896092359e3ce45f87ad7c3fa1cf96461d5a5bdc3637714",
+      "transformation": "IP literals redacted; only content-type header retained"
+    }
+  ]
+}

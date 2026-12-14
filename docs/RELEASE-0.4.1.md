@@ -1,0 +1,9 @@
+# Structured public profile connections, 0.4.1
+
+A current-code audit found that JSON-LD parsing handled only standalone Person objects, missing ProfilePage.mainEntity and graph references. structured.profile_claims now selects the focal person and extracts their declared aliases/descriptions and HTTP(S) sameAs links. It handles JSON-LD type arrays, local @id references and link deduplication with bounded traversal. Article authors, unrelated graph people, foreign pages and ambiguous collections are excluded. providers.ProfileHTML uses this selector and supports parameterized JSON-LD media types.
+
+A real self-profile page was fetched at https://me.sh/profile/akshay-damle (HTTP 200, two actual network attempts including robots). It contained both a person sameAs LinkedIn claim and a site-wide rel=me Mastodon header tag. The live observation exposed a false-attribution path. The parser now treats header verification on subpages as unverified rather than a person's ownership claim. Replaying the actual HTTP receipt after the fix preserved only the LinkedIn sameAs claim as ownership evidence. No LinkedIn account identity is confirmed by this source. The live source and corrected reparse remain separate local artifacts outside the source ZIP.
+
+Validation: 96 Python tests and six UI assertions pass. New tests cover nested ProfilePage data, graph references, alternate names, article-author exclusion, multiple people, foreign profiles, invalid/duplicate URLs, parameterized media types, root versus subpage rel=me, and graph/Connections propagation with an inaccessible destination. The original live fetch and the post-fix offline reparse are distinguished; a new live retrieval of nested JSON-LD profile metadata is not claimed.
+
+Reference: [ProfilePage structured data](https://developers.google.com/search/docs/appearance/structured-data/profile-page).

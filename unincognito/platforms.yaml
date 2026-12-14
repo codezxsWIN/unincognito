@@ -1,0 +1,2211 @@
+# Public-profile registry. Existence never establishes human identity.
+version: 1
+platforms:
+- id: github
+  name: GitHub
+  hosts:
+  - github.com
+  profile_url: https://github.com/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://api.github.com/users/{handle}
+  adapter: github_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://docs.github.com/en/rest/users/users#get-a-user
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    additional_reserved_handles: [platform, marketplace, trending, enterprise, team, why-github, customer-stories, trust-center, resources, partners, contact, security]
+    reserved_handles: &id001
+    - login
+    - signup
+    - search
+    - about
+    - help
+    - settings
+    - explore
+    - pricing
+    - features
+    - home
+    - intent
+    - directory
+    - downloads
+    - videos
+    - subscriptions
+    - accounts
+- id: gitlab
+  name: GitLab
+  hosts:
+  - gitlab.com
+  profile_url: https://gitlab.com/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://gitlab.com/api/v4/users?username={handle}
+  adapter: gitlab_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://docs.gitlab.com/api/users/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-ACCESS
+    acceptance_note: "Access denied; no alternate identity, CAPTCHA handling or bypass attempted"
+    reserved_handles: *id001
+- id: keybase
+  name: Keybase
+  hosts:
+  - keybase.io
+  profile_url: https://keybase.io/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://keybase.io/_/api/1.0/user/lookup.json?usernames={handle}
+  adapter: keybase_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://keybase.io/docs/api/1.0/call/user/lookup
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: steam
+  name: Steam
+  hosts:
+  - steamcommunity.com
+  profile_url: https://steamcommunity.com/id/{handle}
+  profile_pattern: /(?:id|profiles)/(?P<handle>[A-Za-z0-9_-]+)
+  probe_endpoint: https://steamcommunity.com/id/{handle}?xml=1
+  adapter: steam_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://partner.steamgames.com/doc/webapi/ISteamUser
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: devto
+  name: Dev.to
+  hosts:
+  - dev.to
+  profile_url: https://dev.to/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://dev.to/api/users/by_username?url={handle}
+  adapter: devto_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://developers.forem.com/api/v0
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: rubygems
+  name: RubyGems
+  hosts:
+  - rubygems.org
+  profile_url: https://rubygems.org/profiles/{handle}
+  profile_pattern: /profiles/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://rubygems.org/api/v1/profiles/{handle}.json
+  adapter: rubygems_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://guides.rubygems.org/rubygems-org-api/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: hackernews
+  name: Hacker News
+  hosts:
+  - news.ycombinator.com
+  profile_url: https://news.ycombinator.com/user?id={handle}
+  profile_pattern: /user
+  probe_endpoint: https://hacker-news.firebaseio.com/v0/user/{handle}.json
+  adapter: hackernews_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://github.com/HackerNews/API
+  # Firebase user keys reject dots and its other reserved path characters.
+  # Do not strip them: a transformed string would be a different username.
+  handle_pattern: '[A-Za-z0-9_-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+  query_handle: id
+  case_sensitive: true
+- id: chess
+  name: Chess.com
+  hosts:
+  - chess.com
+  profile_url: https://chess.com/member/{handle}
+  profile_pattern: /member/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://api.chess.com/pub/player/{handle}
+  adapter: chess_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://www.chess.com/news/view/published-data-api
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: bluesky
+  name: Bluesky
+  hosts:
+  - bsky.app
+  profile_url: https://bsky.app/profile/{handle}
+  profile_pattern: /profile/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor={handle}
+  adapter: bluesky_profile
+  positive_codes:
+  - 200
+  negative_codes: []
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://docs.bsky.app/docs/api/app-bsky-actor-get-profile
+  # A bare label becomes <label>.bsky.social; dotted values remain custom domains.
+  handle_pattern: '[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?(?:\.[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?)*'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+    handle_suffix: .bsky.social
+- id: gravatar
+  name: Gravatar
+  hosts:
+  - gravatar.com
+  profile_url: https://gravatar.com/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://api.gravatar.com/v3/profiles/{handle}
+  adapter: gravatar_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://docs.gravatar.com/api/profiles/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: bitbucket
+  name: Bitbucket
+  hosts:
+  - bitbucket.org
+  - api.bitbucket.org
+  profile_url: https://api.bitbucket.org/2.0/users/{handle}
+  profile_pattern: /(?:2\.0/users/)?(?P<handle>[A-Za-z0-9_.:{}%\-]+)
+  probe_endpoint: https://api.bitbucket.org/2.0/users/{handle}
+  adapter: bitbucket_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: Public user API by stable ID; server access failures are retained; legacy nicknames cannot identify users
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://developer.atlassian.com/cloud/bitbucket/rest/api-group-users/
+  handle_pattern: '[A-Za-z0-9_.:{}-]{1,150}'
+  options:
+    live_acceptance: BLOCKED-IDENTIFIER
+    acceptance_note: "User API requires UUID or Atlassian account ID; nicknames are non-unique and username API paths were removed. Positive stable-ID acceptance is not established."
+    identifier_kind: service_id
+    reserved_handles: *id001
+- id: x
+  name: X
+  hosts:
+  - x.com
+  profile_url: https://x.com/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://api.x.com/2/users/by/username/{handle}?user.fields=created_at,description,entities,protected,url,verified
+  adapter: x_profile
+  auth_required: bearer_token
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: X_BEARER_TOKEN required for public user lookup; no HTML fallback
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://docs.x.com/x-api/users/lookup/introduction
+  handle_pattern: '[A-Za-z0-9_]{1,15}'
+  options:
+    live_acceptance: BLOCKED-AUTH
+    acceptance_note: "BLOCKED-AUTH: X_BEARER_TOKEN missing or invalid; no request sent"
+    reserved_handles: *id001
+- id: reddit
+  name: Reddit
+  hosts:
+  - reddit.com
+  profile_url: https://reddit.com/user/{handle}
+  profile_pattern: /(?:user|u)/(?P<handle>[A-Za-z0-9_-]+)
+  probe_endpoint: https://reddit.com/user/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://reddit.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-ROBOTS
+    acceptance_note: "robots.txt disallows this URL"
+    reserved_handles: *id001
+- id: linkedin
+  name: LinkedIn
+  hosts:
+  - linkedin.com
+  profile_url: https://linkedin.com/in/{handle}
+  profile_pattern: /in/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://linkedin.com/in/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://linkedin.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-IDENTIFIER
+    acceptance_note: "Requires a service ID or domain; an unrelated username cannot be substituted"
+    reserved_handles: *id001
+    identifier_kind: profile_slug
+- id: npm
+  name: npm
+  hosts:
+  - npmjs.com
+  profile_url: https://npmjs.com/~{handle}
+  profile_pattern: /~(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://registry.npmjs.org/-/v1/search?text=maintainer%3A{handle}&size=20
+  adapter: npm_maintainer
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://npmjs.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PUBLIC-REGISTRY-SEARCH
+    acceptance_note: "Exact public package maintainer match; empty search does not establish absence"
+    reserved_handles: *id001
+- id: pypi
+  name: PyPI
+  hosts:
+  - pypi.org
+  profile_url: https://pypi.org/user/{handle}
+  profile_pattern: /user/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://pypi.org/user/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://pypi.org/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-BOT-CHECK
+    acceptance_note: "Bot-check response; no bypass attempted"
+    reserved_handles: *id001
+- id: crates
+  name: crates.io
+  hosts:
+  - crates.io
+  profile_url: https://crates.io/users/{handle}
+  profile_pattern: /users/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://crates.io/api/v1/users/{handle}
+  adapter: crates_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://crates.io/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: dockerhub
+  name: Docker Hub
+  hosts:
+  - hub.docker.com
+  profile_url: https://hub.docker.com/u/{handle}
+  profile_pattern: /u/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://hub.docker.com/v2/users/{handle}/
+  adapter: dockerhub_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://docs.docker.com/reference/api/hub/latest/schemas/user/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: medium
+  name: Medium
+  hosts:
+  - medium.com
+  profile_url: https://medium.com/@{handle}
+  profile_pattern: /@(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://medium.com/feed/@{handle}
+  adapter: medium_rss_profile
+  positive_codes:
+  - 200
+  negative_codes: []
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 404
+  - 408
+  - 410
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://help.medium.com/hc/en-us/articles/214874118-Using-RSS-feeds-of-profiles-publications-and-topics
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real documented RSS response, bound channel/profile/self links, parsed author name and substantive channel quote. Feed availability does not establish ownership or complete publication history."
+    reserved_handles: *id001
+- id: hashnode
+  name: Hashnode
+  hosts:
+  - hashnode.com
+  profile_url: https://hashnode.com/@{handle}
+  profile_pattern: /@(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://gql-beta.hashnode.com/
+  adapter: hashnode_profile
+  positive_codes:
+  - 200
+  negative_codes: []
+  ambiguous_codes:
+  - 404
+  - 410
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public read-only GraphQL query via POST; no mutations or authenticated operations. Respect service terms and response limits.
+  docs_url: https://github.com/Hashnode/gql-skill/blob/main/skills/gql-api/references/schema.graphql
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: substack
+  name: Substack
+  hosts:
+  - substack.com
+  profile_url: https://substack.com/@{handle}
+  profile_pattern: /@(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://substack.com/@{handle}
+  adapter: substack_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://substack.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: threads
+  name: Threads
+  hosts:
+  - threads.com
+  profile_url: https://threads.com/@{handle}
+  profile_pattern: /@(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://threads.com/@{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://threads.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-ROBOTS
+    acceptance_note: "robots.txt disallows this URL"
+    reserved_handles: *id001
+- id: lobsters
+  name: Lobsters
+  hosts:
+  - lobste.rs
+  profile_url: https://lobste.rs/~{handle}
+  profile_pattern: /~(?P<handle>[A-Za-z0-9][A-Za-z0-9_-]{0,24})
+  probe_endpoint: https://lobste.rs/~{handle}.json
+  adapter: lobsters_profile
+  positive_codes:
+  - 200
+  negative_codes: []
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 404
+  - 408
+  - 410
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://github.com/lobsters/lobsters/blob/main/app/models/user.rb
+  handle_pattern: '[A-Za-z0-9][A-Za-z0-9_-]{0,24}'
+  options:
+    live_acceptance: BLOCKED-ROBOTS
+    acceptance_note: "robots.txt disallows this URL"
+    reserved_handles: *id001
+- id: kaggle
+  name: Kaggle
+  hosts:
+  - kaggle.com
+  profile_url: https://kaggle.com/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://kaggle.com/{handle}
+  adapter: kaggle_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://kaggle.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: aboutme
+  name: About.me
+  hosts:
+  - about.me
+  profile_url: https://about.me/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://about.me/{handle}
+  adapter: aboutme_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://about.me/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: linktr
+  name: Linktree
+  hosts:
+  - linktr.ee
+  profile_url: https://linktr.ee/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://linktr.ee/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://linktr.ee/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-ROBOTS
+    acceptance_note: "robots.txt disallows this URL"
+    reserved_handles: *id001
+- id: behance
+  name: Behance
+  hosts:
+  - behance.net
+  profile_url: https://behance.net/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://behance.net/{handle}
+  adapter: behance_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://behance.net/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: dribbble
+  name: Dribbble
+  hosts:
+  - dribbble.com
+  profile_url: https://dribbble.com/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://dribbble.com/{handle}
+  adapter: dribbble_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://dribbble.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: flickr
+  name: Flickr
+  hosts:
+  - flickr.com
+  profile_url: https://flickr.com/people/{handle}
+  profile_pattern: /people/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://flickr.com/people/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://flickr.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-ROBOTS
+    acceptance_note: "robots.txt disallows this URL"
+    reserved_handles: *id001
+- id: vimeo
+  name: Vimeo
+  hosts:
+  - vimeo.com
+  - api.vimeo.com
+  profile_url: https://vimeo.com/user{handle}
+  profile_pattern: /(?:user|users/)(?P<handle>[0-9]+)
+  probe_endpoint: https://api.vimeo.com/users/{handle}?fields=uri,name,bio,link,created_time
+  adapter: vimeo_profile
+  auth_required: bearer_token
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: VIMEO_ACCESS_TOKEN with public scope required; only stable user URIs are accepted; no HTML fallback
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://developer.vimeo.com/api/reference/users
+  handle_pattern: '[0-9]{1,20}'
+  options:
+    live_acceptance: BLOCKED-AUTH
+    acceptance_note: "Stable Vimeo user URI and existing API access token required; video URLs are not user profiles"
+    identifier_kind: service_id
+    reserved_handles: *id001
+- id: youtube
+  name: YouTube
+  hosts:
+  - youtube.com
+  profile_url: https://youtube.com/@{handle}
+  profile_pattern: /@(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://youtube.com/@{handle}
+  adapter: youtube_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://youtube.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: twitch
+  name: Twitch
+  hosts:
+  - twitch.tv
+  profile_url: https://twitch.tv/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://api.twitch.tv/helix/users?login={handle}
+  adapter: twitch_profile
+  auth_required: bearer_token
+  positive_codes:
+  - 200
+  negative_codes: []
+  ambiguous_codes:
+  - 404
+  - 410
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: TWITCH_ACCESS_TOKEN and matching TWITCH_CLIENT_ID required; no HTML fallback
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://dev.twitch.tv/docs/api/reference/users
+  handle_pattern: '[A-Za-z0-9_]{1,25}'
+  options:
+    live_acceptance: BLOCKED-AUTH
+    acceptance_note: "Native API requires existing access token and matching Client-ID; no live authenticated acceptance"
+    reserved_handles: *id001
+- id: letterboxd
+  name: Letterboxd
+  hosts:
+  - letterboxd.com
+  profile_url: https://letterboxd.com/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://letterboxd.com/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://letterboxd.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-CLOUDFLARE
+    acceptance_note: "Access denied; no alternate identity, CAPTCHA handling or bypass attempted"
+    reserved_handles: *id001
+- id: goodreads
+  name: Goodreads
+  hosts:
+  - goodreads.com
+  profile_url: https://goodreads.com/user/show/{handle}
+  profile_pattern: /user/show/(?P<handle>[0-9]+)(?:-[A-Za-z0-9-]+)?
+  probe_endpoint: https://goodreads.com/user/show/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://goodreads.com/
+  handle_pattern: '[0-9]+'
+  options:
+    live_acceptance: BLOCKED-IDENTIFIER
+    acceptance_note: "Requires a service ID or domain; an unrelated username cannot be substituted"
+    reserved_handles: *id001
+    identifier_kind: service_id
+- id: duolingo
+  name: Duolingo
+  hosts:
+  - duolingo.com
+  profile_url: https://duolingo.com/profile/{handle}
+  profile_pattern: /profile/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://duolingo.com/profile/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://duolingo.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-ROBOTS
+    acceptance_note: "robots.txt disallows this URL"
+    reserved_handles: *id001
+- id: strava
+  name: Strava
+  hosts:
+  - strava.com
+  profile_url: https://strava.com/athletes/{handle}
+  profile_pattern: /athletes/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://strava.com/athletes/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://strava.com/
+  handle_pattern: '[0-9]+'
+  options:
+    live_acceptance: BLOCKED-IDENTIFIER
+    acceptance_note: "Requires a service ID or domain; an unrelated username cannot be substituted"
+    reserved_handles: *id001
+    identifier_kind: service_id
+- id: spotify
+  name: Spotify
+  hosts:
+  - open.spotify.com
+  profile_url: https://open.spotify.com/user/{handle}
+  profile_pattern: /user/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://open.spotify.com/user/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://open.spotify.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-IDENTIFIER
+    acceptance_note: "Requires a service ID or domain; an unrelated username cannot be substituted"
+    reserved_handles: *id001
+    identifier_kind: service_id
+- id: soundcloud
+  name: SoundCloud
+  hosts:
+  - soundcloud.com
+  profile_url: https://soundcloud.com/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://soundcloud.com/{handle}
+  adapter: soundcloud_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://soundcloud.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+- id: pinterest
+  name: Pinterest
+  hosts:
+  - pinterest.com
+  profile_url: https://pinterest.com/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://pinterest.com/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://pinterest.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-ROBOTS
+    acceptance_note: "robots.txt disallows this URL"
+    reserved_handles: *id001
+- id: tumblr
+  name: Tumblr
+  hosts:
+  - tumblr.com
+  profile_url: https://tumblr.com/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://tumblr.com/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://tumblr.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-ROBOTS
+    acceptance_note: "robots.txt inaccessible; page not fetched"
+    reserved_handles: *id001
+- id: quora
+  name: Quora
+  hosts:
+  - quora.com
+  profile_url: https://quora.com/profile/{handle}
+  profile_pattern: /profile/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://quora.com/profile/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://quora.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-ROBOTS
+    acceptance_note: "robots.txt disallows this URL"
+    reserved_handles: *id001
+- id: telegram
+  name: Telegram
+  hosts:
+  - t.me
+  profile_url: https://t.me/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://t.me/{handle}
+  adapter: telegram_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://core.telegram.org/api/links#public-username-links
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Dedicated username-preview parser passed a real protocol check; contact placeholders and group/channel previews remain unresolved. Current acceptance hashes are in docs/CURRENT-POSITIVE-CHECK.json"
+    reserved_handles: *id001
+- id: wattpad
+  name: Wattpad
+  hosts:
+  - wattpad.com
+  profile_url: https://wattpad.com/user/{handle}
+  profile_pattern: /user/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://wattpad.com/user/{handle}
+  adapter: wattpad_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://wattpad.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-ROBOTS
+    acceptance_note: "robots.txt inaccessible; page not fetched"
+    reserved_handles: *id001
+- id: instagram
+  name: Instagram
+  hosts:
+  - instagram.com
+  profile_url: https://instagram.com/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://instagram.com/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://instagram.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-ROBOTS
+    acceptance_note: "robots.txt disallows this URL"
+    reserved_handles: *id001
+- id: stackoverflow
+  name: Stack Overflow
+  hosts:
+  - stackoverflow.com
+  profile_url: https://stackoverflow.com/users/{handle}
+  profile_pattern: /users/(?P<handle>[1-9][0-9]*)(?:/[^/]+)?
+  probe_endpoint: https://api.stackexchange.com/2.3/users/{handle}?site=stackoverflow&filter=withbody
+  adapter: stackoverflow_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public API reads; API quota and backoff are retained
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://api.stackexchange.com/docs/users-by-ids
+  handle_pattern: '[1-9][0-9]*'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real account-bound API response. Protocol canaries use documented same-provider ID resolution; associated profile links are not followed or stored."
+    reserved_handles: *id001
+    identifier_kind: service_id
+- id: stackexchange
+  name: Stack Exchange network
+  hosts:
+  - stackexchange.com
+  profile_url: https://stackexchange.com/users/{handle}
+  profile_pattern: /users/(?P<handle>[1-9][0-9]*)(?:/[^/]+)?
+  probe_endpoint: https://api.stackexchange.com/2.3/users/{handle}/associated?pagesize=100
+  adapter: stackexchange_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public API reads; API quota and backoff are retained
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://api.stackexchange.com/docs/associated-users
+  handle_pattern: '[1-9][0-9]*'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real account-bound API response. Protocol canaries use documented same-provider ID resolution; associated profile links are not followed or stored."
+    reserved_handles: *id001
+    identifier_kind: service_id
+- id: orcid
+  name: ORCID
+  case_sensitive: true
+  hosts:
+  - orcid.org
+  profile_url: https://orcid.org/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://pub.orcid.org/v3.0/{handle}/person
+  adapter: orcid_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://info.orcid.org/documentation/api-tutorials/api-tutorial-read-data-on-a-record/
+  handle_pattern: '[0-9]{4}-[0-9]{4}-[0-9]{4}-[0-9]{3}[0-9X]'
+  options:
+    live_acceptance: BLOCKED-IDENTIFIER
+    acceptance_note: "Requires a service ID or domain; an unrelated username cannot be substituted"
+    reserved_handles: *id001
+    identifier_kind: service_id
+- id: googlescholar
+  name: Google Scholar
+  hosts:
+  - scholar.google.com
+  profile_url: https://scholar.google.com/citations?user={handle}
+  profile_pattern: /citations
+  probe_endpoint: https://scholar.google.com/citations?user={handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://scholar.google.com/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-IDENTIFIER
+    acceptance_note: "Requires a service ID or domain; an unrelated username cannot be substituted"
+    reserved_handles: *id001
+    identifier_kind: service_id
+  query_handle: user
+- id: semanticscholar
+  name: Semantic Scholar
+  hosts:
+  - semanticscholar.org
+  profile_url: https://semanticscholar.org/author/{handle}
+  profile_pattern: /author/(?:[^/]+/)?(?P<handle>[0-9]+)
+  probe_endpoint: https://semanticscholar.org/author/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://semanticscholar.org/
+  handle_pattern: '[0-9]+'
+  options:
+    live_acceptance: BLOCKED-IDENTIFIER
+    acceptance_note: "Requires a service ID or domain; an unrelated username cannot be substituted"
+    reserved_handles: *id001
+    identifier_kind: service_id
+- id: researchgate
+  name: ResearchGate
+  hosts:
+  - researchgate.net
+  profile_url: https://researchgate.net/profile/{handle}
+  profile_pattern: /profile/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://researchgate.net/profile/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://researchgate.net/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-IDENTIFIER
+    acceptance_note: "Requires a service ID or domain; an unrelated username cannot be substituted"
+    reserved_handles: *id001
+    identifier_kind: profile_slug
+- id: arxiv
+  name: arXiv
+  hosts:
+  - arxiv.org
+  profile_url: https://arxiv.org/a/{handle}
+  profile_pattern: /a/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://arxiv.org/a/{handle}
+  adapter: public_html
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://arxiv.org/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: BLOCKED-IDENTIFIER
+    acceptance_note: "Requires a service ID or domain; an unrelated username cannot be substituted"
+    reserved_handles: *id001
+    identifier_kind: author_id
+- id: discord
+  name: Discord public user
+  hosts:
+  - discord.com
+  profile_url: https://discord.com/users/{handle}
+  profile_pattern: /users/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://discord.com/api/v10/users/@me
+  adapter: discord_profile
+  auth_required: oauth2_user_token
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: Owner OAuth2 access token in DISCORD_OAUTH_TOKEN with identify and connections scopes; bot tokens and standard user session tokens are not supported
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://discord.com/developers/docs/resources/user
+  handle_pattern: '[0-9]{15,22}'
+  options:
+    live_acceptance: BLOCKED-AUTH
+    acceptance_note: "Owner OAuth2 token unavailable; supplied numeric ID must match users/@me. Bot tokens cannot authorize owner connections."
+    reserved_handles: *id001
+    identifier_kind: service_id
+- id: bandcamp
+  name: Bandcamp
+  hosts:
+  - bandcamp.com
+  - '*.bandcamp.com'
+  profile_url: https://{handle}.bandcamp.com/
+  profile_pattern: /
+  probe_endpoint: https://{handle}.bandcamp.com/
+  adapter: bandcamp_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://get.bandcamp.help/en/articles/15263318-how-do-i-change-my-username
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Live public fan page bound by fan ID, username, self URL and canonical metadata. Artist-storefront positive parsing remains synthetic-only; artist signup redirects are unresolved."
+    reserved_handles: *id001
+    host_handle: true
+    fan_profile_url: https://bandcamp.com/{handle}
+    fan_profile_pattern: /(?P<handle>[A-Za-z0-9_.-]+)
+    fan_reserved_handles: [discover, artists, terms, privacy, copyright, contact, jobs, radio, app, gift_cards, login, signup, settings, about, help, search, tag, merch, download, music, api, oauth_login, logout]
+- id: mastodon
+  name: Mastodon
+  hosts:
+  - mastodon.social
+  - mastodon.online
+  profile_url: https://mastodon.social/@{handle}
+  profile_pattern: /@(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://mastodon.social/api/v1/accounts/lookup?acct={handle}
+  adapter: mastodon_profile
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  - 410
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://docs.joinmastodon.org/methods/accounts/
+  handle_pattern: '[A-Za-z0-9_.-]{1,100}'
+  options:
+    live_acceptance: PASS
+    acceptance_note: "Real HTTP response, account-bound parser, nonempty extracted fields"
+    reserved_handles: *id001
+    instances:
+    - mastodon.social
+    - mastodon.online
+- id: codeberg
+  name: Codeberg
+  hosts: [codeberg.org]
+  profile_url: https://codeberg.org/{handle}
+  profile_pattern: /(?P<handle>[A-Za-z0-9][A-Za-z0-9_.-]{0,38})
+  probe_endpoint: https://codeberg.org/{handle}
+  adapter: public_html
+  positive_codes: [200]
+  negative_codes: [404, 410]
+  ambiguous_codes: [400, 401, 403, 408, 418, 422, 429, 451, 500, 502, 503, 504]
+  auth_requirement: None for public profiles; report access restrictions
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-consented public profile discovery; respect robots and service restrictions
+  docs_url: https://docs.codeberg.org/
+  handle_pattern: '[A-Za-z0-9][A-Za-z0-9_.-]{0,38}'
+  options:
+    identifier_kind: handle
+    profile_username_class: username
+    reserved_handles: [explore, user, repo, issues, pulls, search, api, assets, admin]
+- id: whois
+  name: Domain registration (RDAP)
+  hosts:
+  - rdap.org
+  profile_url: https://rdap.org/domain/{handle}
+  profile_pattern: /domain/(?P<handle>[A-Za-z0-9_.-]+)
+  probe_endpoint: https://rdap.org/domain/{handle}
+  adapter: rdap_domain
+  positive_codes:
+  - 200
+  negative_codes:
+  - 404
+  ambiguous_codes:
+  - 400
+  - 401
+  - 403
+  - 408
+  - 410
+  - 418
+  - 422
+  - 429
+  - 451
+  - 500
+  - 502
+  - 503
+  - 504
+  - 999
+  auth_requirement: None for public profile; access restrictions are reported, never
+    bypassed
+  rate_limit_seconds: 1.5
+  legal_basis: Operator-owned public identity audit; public GET only; respect robots,
+    service terms and response limits. Public availability is not a legal permission
+    guarantee.
+  docs_url: https://www.rfc-editor.org/rfc/rfc9083.html
+  handle_pattern: '[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+'
+  options:
+    live_acceptance: BLOCKED-IDENTIFIER
+    acceptance_note: "Requires a service ID or domain; an unrelated username cannot be substituted"
+    reserved_handles: *id001
+    identifier_kind: domain

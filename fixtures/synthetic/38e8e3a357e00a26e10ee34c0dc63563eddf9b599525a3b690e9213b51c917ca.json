@@ -1,0 +1,15 @@
+{
+  "url": "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=junpark.bsky.social",
+  "status": 404,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "absent",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "8ccc9767c57984a997ff0266384ce384bf929a664a0c6c7ba6630e5dd737aea8",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": []
+}

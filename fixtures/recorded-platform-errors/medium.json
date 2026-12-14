@@ -1,0 +1,35 @@
+{
+  "platform": "medium",
+  "replay_kind": "legacy_endpoint",
+  "interpretation": "Recorded HTML profile access error at its original URL; not a response from the subsequently introduced public RSS endpoint.",
+  "profile_url": "https://medium.com/@akshaydamle",
+  "expected_state": "blocked",
+  "source_run_id": "p1-f86ee83da36b",
+  "source_subject": "Operator-authorized own GitHub seed; no developer canaries",
+  "scope": "Recorded negative/access response replay; not positive profile acceptance or identity evidence",
+  "ip_redactions": 6,
+  "receipts": [
+    {
+      "response": {
+        "url": "https://medium.com/@akshaydamle",
+        "status": 403,
+        "body": "<!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-equiv=\"X-UA-Compatible\" content=\"IE=Edge\"><meta name=\"robots\" content=\"noindex,nofollow\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta http-equiv=\"content-security-policy\" content=\"default-src &#39;none&#39;; script-src &#39;nonce-QdnajvtND4ifmGelS8Wo5k&#39; &#39;unsafe-eval&#39; https://challenges.cloudflare.com; script-src-attr &#39;none&#39;; style-src &#39;unsafe-inline&#39;; img-src &#39;self&#39; https://challenges.cloudflare.com; connect-src &#39;self&#39; https://challenges.cloudflare.com; frame-src &#39;self&#39; https://challenges.cloudflare.com blob:; child-src &#39;self&#39; https://challenges.cloudflare.com blob:; worker-src blob:; form-action http: https:; base-uri &#39;self&#39;\"><style>*{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,\"Helvetica Neue\",Arial,\"Noto Sans\",sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"}body{display:flex;flex-direction:column;height:100vh;min-height:100vh}.main-content{margin:8rem auto;padding-left:1.5rem;max-width:60rem}@media (width <= 720px){.main-content{margin-top:4rem}}#challenge-error-text{background-image:url(\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMiIgaGVpZ2h0PSIzMiIgZmlsbD0ibm9uZSI+PHBhdGggZmlsbD0iI0IyMEYwMyIgZD0iTTE2IDNhMTMgMTMgMCAxIDAgMTMgMTNBMTMuMDE1IDEzLjAxNSAwIDAgMCAxNiAzbTAgMjRhMTEgMTEgMCAxIDEgMTEtMTEgMTEuMDEgMTEuMDEgMCAwIDEtMTEgMTEiLz48cGF0aCBmaWxsPSIjQjIwRjAzIiBkPSJNMTcuMDM4IDE4LjYxNUgxNC44N0wxNC41NjMgOS41aDIuNzgzem0tMS4wODQgMS40MjdxLjY2IDAgMS4wNTcuMzg4LjQwNy4zODkuNDA3Ljk5NCAwIC41OTYtLjQwNy45ODQtLjM5Ny4zOS0xLjA1Ny4zODktLjY1IDAtMS4wNTYtLjM4OS0uMzk4LS4zODktLjM5OC0uOTg0IDAtLjU5Ny4zOTgtLjk4NS40MDYtLjM5NyAxLjA1Ni0uMzk3Ii8+PC9zdmc+\");background-repeat:no-repeat;background-size:contain;padding-left:34px}</style><meta http-equiv=\"refresh\" content=\"360\"></head><body><div class=\"main-wrapper\" role=\"main\"><div class=\"main-content\"><noscript><div class=\"h2\"><span id=\"challenge-error-text\">Enable JavaScript and cookies to continue</span></div></noscript></div></div><script nonce=\"QdnajvtND4ifmGelS8Wo5k\">(function(){window._cf_chl_opt = {cFPWv: 'b',cH: 'VJOknb_aSU4tC69mEhCksAgdSRv0gBku_THAgLcHX2E-1794779578-[REDACTED_IP]-MryAc7Y8zfUUiYWaMM8vtZq8PlF_OBpZ9uuB4neXeKfAdzAmppVfyjVLPjFQWmdB',cITimeS: '1794779578',cN: 'QdnajvtND4ifmGelS8Wo5k',cRay: 'a5b17c6edd02ffa7',cTplC:0,cTplO:0,cTplV:5,cType: 'managed',cUPMDTk:\"/@akshaydamle?__cf_chl_tk=uIP0NAnQd_yDYgzyDSxrKnoYKjPfuovpucL8ziZbEuM-1794779578-[REDACTED_IP]-MBa2LJ8Gq4Sib.30_gtDDT5GbKiozo.810L3ZMKVLPM\",cvId: '3',cZone: 'medium.com',fa:\"/@akshaydamle?__cf_chl_f_tk=uIP0NAnQd_yDYgzyDSxrKnoYKjPfuovpucL8ziZbEuM-1794779578-[REDACTED_IP]-MBa2LJ8Gq4Sib.30_gtDDT5GbKiozo.810L3ZMKVLPM\",md: 'XOrsYRp8ltTrqZXm8nRYT5NY6rId1Dw.fvMEL0ojc7s-1794779578-[REDACTED_IP]-L8yTrqS.kMDCv1Pq_n9jed5xZeRbRNIE_m8QhK0Dql7B7HapO_bIoL3xykx3cQDMQlU6z5Euo_y9exYoDfVUhBzT_duzzzKhynLxUkpwPLSIzlVpBzjU8Cc2O9xlnEmvhh6rpDazodY3DY2hTkl9KtYCED5qKJGoM.AyGkxU9CkVcPzvY5q4CwD7lW3E0ameU3GCwgLShqQMsV2ICfRuJQIe4djQpGqjTBATZcU6_PlXwaZvaU5lKWA55mvi0V75YwOdeudKmPXCwSaTEbMHYEb232mK93U0kK1MuEJKRdhNFrAa.SIPOE5Xyd_xHTxjPXmY_ZkbqH_JRUNz2ohpQ93rKGbT5jKmlIhGoO1ZkeGoQF7EL1mDZHXoL2NKeksP.6DtWjFUTSVrCvelLusuC8mHDVW5cjwns8LqN_Ig0mnWxjfYJRivNeVlnDKfYm1032eNdWi777ZehImrwj_6bsxmVBAWVZwz2aHKZ2Zm51rc5vTYRNn8FM52HFu5SWfLqJQocpkmDEW5TwdyDeRVQ9rjKIO0F0q9Z133iFjp1NctZ.MpHbU_1ZhvgBWYQ5wldRXy67KUMWIvsok7PaQYceGf5vtYm.s.kiJgAzhDCEq4Ub1sWeX9_kAypKhcqroLKlo9e9ekFr58LL2Rm.UR0uyMA69URAwebuYeBewjxjDjsXpTwfOv9YRPYW.o3NiXJ94C3wCJS94lyMh037chAk231gxeQLuVJEmCfKy0R39qf60cB9NWk6bVZo3EzvGIYTjdQ7sSofpYUtN2OSYltFB7P79xeTABy2jAlA8JKrUnF9Px47OIrWNKpW8kHDMI6H6CjxGhYUwviwC2Hekbm6yH5.oJnnj2ivRDN_ZI6RuEH5Zc9i6D1ifyIOanVJpZZKgwg_x1N3HYkPb3828dsRN9kj.BYTexOsOFCN_GHShVSoxC6CuQVPtyM91FhGYYi5nGFn2zxzF3NrK.lUYNUwR1EbelpcHz9WeteIKGK58i3.5DNtZOq5vOoXzgJmI6_rcIOf9kAiGtLH9NISubO596HsN38L4emOEQWbIDT28kMnKDdOjrGV0kIMwTIAhIYoXjwlJ_1VDfAGIzSdwceA6Gkcg85XIZ8JrKMn0RpgmbqQ2lyvhdmTmp3Vq9R2AAjiv.EQYN3VDWBzDjKVywPg',mdrd: '9JDSWeFa58aKYO6EJsKgrfWTdbWH1VG_CWxOhPAV5aw-1794779578-[REDACTED_IP]-10NOnUb_Yujncof6A4kyY9REZAeToPGoY_iGzFrKxYHtYGWyo.OI4aNJ.NJvnDh4gbybHeWPnhAz377tS6srsGYM9qQImswAiz_qJWsTTD2XlusL53kDVTrQEt1n1Ve.1bGB0C5TMzuKjzuho7xS1_xF_wD3swk.QBLE3_zDnoo9lkb8qxDnyL.QVb7jA4pgO.MGNjwbcjCPZkN4Dq3eSqQ94jvcBe7gqMNKK.Gz1f17Y_qNEj9ulD6LZJLremvv99GTyn7nXxyN1g6uGqFxyLDrVRDtrW5ZhQyacXkqegV8XZwzdpkELoBuHHPfWMGV7gAmmhfW0.JFhO8cAtbKtg',};var a = document.createElement('script');a.nonce = 'QdnajvtND4ifmGelS8Wo5k';a.src = '/cdn-cgi/challenge-platform/h/b/orchestrate/chl_page/v1?ray=a5b17c6edd02ffa7';window._cf_chl_opt.cOgUHash = location.hash === '' && location.href.indexOf('#') !== -1 ? '#' : location.hash;window._cf_chl_opt.cOgUQuery = location.search === '' && location.href.slice(0, location.href.length - window._cf_chl_opt.cOgUHash.length).indexOf('?') !== -1 ? '?' : location.search;if (window.history && window.history.replaceState) {var ogU = location.pathname + window._cf_chl_opt.cOgUQuery + window._cf_chl_opt.cOgUHash;history.replaceState(null, null,\"/@akshaydamle?__cf_chl_rt_tk=uIP0NAnQd_yDYgzyDSxrKnoYKjPfuovpucL8ziZbEuM-1794779578-[REDACTED_IP]-MBa2LJ8Gq4Sib.30_gtDDT5GbKiozo.810L3ZMKVLPM\"+ window._cf_chl_opt.cOgUHash);a.onload = function() {history.replaceState(null, null, ogU);}}document.getElementsByTagName('head')[0].appendChild(a);}());</script></body></html>",
+        "headers": {
+          "content-type": "text/html; charset=UTF-8"
+        },
+        "fetched_at": "2026-11-15T21:52:58.422183+00:00",
+        "state": "blocked",
+        "note": "",
+        "body_hash": "1e273c45bda4849eaa30f41ef00f57ace6ada26df5aaaafbb535148a6a0d9f83",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://medium.com/@akshaydamle",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "4057da66f49fac0dceedc131c2c39ba07a5ec072de997b10d76d98e6e3f492d2",
+      "stored_body_sha256": "1e273c45bda4849eaa30f41ef00f57ace6ada26df5aaaafbb535148a6a0d9f83",
+      "transformation": "IP literals redacted; only content-type header retained"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://keybase.io/_/api/1.0/user/lookup.json?usernames=akshaydamle&fields=basics%2Cprofile%2Cpublic_keys%2Cproofs_summary",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T07:53:10.879149+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "82f02ac208f638b5acf85fd538d113fa413f9b4fd9b5d78b850a1e8848a26989",
+  "request_body": ""
+}

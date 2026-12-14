@@ -1,0 +1,33 @@
+{
+  "platform": "devto",
+  "profile_url": "https://dev.to/akshaydamle",
+  "expected_state": "absent",
+  "source_run_id": "p1-f86ee83da36b",
+  "source_subject": "Operator-authorized own GitHub seed; no developer canaries",
+  "scope": "Recorded negative/access response replay; not positive profile acceptance or identity evidence",
+  "ip_redactions": 0,
+  "receipts": [
+    {
+      "response": {
+        "url": "https://dev.to/api/users/by_username?url=akshaydamle",
+        "status": 404,
+        "body": "{\"error\":\"not found\",\"status\":404}",
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:52:55.635450+00:00",
+        "state": "absent",
+        "note": "",
+        "body_hash": "e8c770f12b137822dd89ccdb021c5358339cfd167b630a350e7949b82ab42a01",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://dev.to/api/users/by_username?url=akshaydamle",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "e8c770f12b137822dd89ccdb021c5358339cfd167b630a350e7949b82ab42a01",
+      "stored_body_sha256": "e8c770f12b137822dd89ccdb021c5358339cfd167b630a350e7949b82ab42a01",
+      "transformation": "IP literals redacted; only content-type header retained"
+    }
+  ]
+}

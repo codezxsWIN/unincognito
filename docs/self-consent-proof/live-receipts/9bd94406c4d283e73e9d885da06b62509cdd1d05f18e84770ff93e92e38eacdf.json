@@ -1,0 +1,12 @@
+{
+  "url": "https://vscodeextensions.com/robots.txt",
+  "status": 200,
+  "headers": {
+    "content-type": "text/plain; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T08:08:54.109370+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "5c3a4e73b981cb4a90ee1a3efd5d92384340ea2aff307a1333e8eab5eef4a7f6",
+  "request_body": ""
+}

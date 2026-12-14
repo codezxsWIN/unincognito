@@ -1,0 +1,33 @@
+{
+  "platform": "keybase",
+  "profile_url": "https://keybase.io/akshaydamle",
+  "expected_state": "absent",
+  "source_run_id": "p1-f86ee83da36b",
+  "source_subject": "Operator-authorized own GitHub seed; no developer canaries",
+  "scope": "Recorded negative/access response replay; not positive profile acceptance or identity evidence",
+  "ip_redactions": 0,
+  "receipts": [
+    {
+      "response": {
+        "url": "https://keybase.io/_/api/1.0/user/lookup.json?usernames=akshaydamle&fields=basics%2Cprofile%2Cpublic_keys%2Cproofs_summary",
+        "status": 200,
+        "body": "{\"status\":{\"code\":0,\"name\":\"OK\"},\"them\":[null]}",
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:52:56.221408+00:00",
+        "state": "ok",
+        "note": "",
+        "body_hash": "82f02ac208f638b5acf85fd538d113fa413f9b4fd9b5d78b850a1e8848a26989",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://keybase.io/_/api/1.0/user/lookup.json?usernames=akshaydamle&fields=basics%2Cprofile%2Cpublic_keys%2Cproofs_summary",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "82f02ac208f638b5acf85fd538d113fa413f9b4fd9b5d78b850a1e8848a26989",
+      "stored_body_sha256": "82f02ac208f638b5acf85fd538d113fa413f9b4fd9b5d78b850a1e8848a26989",
+      "transformation": "IP literals redacted; only content-type header retained"
+    }
+  ]
+}

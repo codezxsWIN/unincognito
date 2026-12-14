@@ -1,0 +1,16 @@
+{
+  "url": "https://api.search.brave.com/res/v1/web/search?q=%22Mira+Venkataraman%22+%22Pune%22&count=10",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "081fe79bbeb8c15a5c37cbf01aa1c5e3832e374e4a7111ddd54fc7ae2d13e634",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

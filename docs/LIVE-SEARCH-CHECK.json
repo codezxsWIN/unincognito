@@ -1,0 +1,51 @@
+{
+  "real_network": true,
+  "contains_human_subjects": false,
+  "purpose": "Actual configured provider; non-person documentation query only",
+  "provider": "groq",
+  "status": 200,
+  "state": "ok",
+  "note": "Groq browser search executed query: Keybase Ed25519 signature packet",
+  "results": [
+    {
+      "url": "https://book.keybase.io/docs/chat/crypto",
+      "title": "Keybase Book: Chat Crypto"
+    },
+    {
+      "url": "https://keybase.io/docs/api/1.0/sigs",
+      "title": "Api - 1.0 - Sigs | Keybase Docs"
+    },
+    {
+      "url": "https://github.com/keybase/client/blob/master/go/chat/signencrypt/codec.go",
+      "title": "go/chat/signencrypt/codec.go at master · keybase/client"
+    },
+    {
+      "url": "https://github.com/Skarlso/client/blob/v1.0.30/go/protocol/keybase1/crypto.go",
+      "title": "go/protocol/keybase1/crypto.go"
+    },
+    {
+      "url": "https://book.keybase.io/docs/crypto/kbfs",
+      "title": "Keybase Book: Chat Crypto"
+    },
+    {
+      "url": "https://github.com/keybase/client/blob/476324f913af/go/chat/attachments/crypt.go",
+      "title": "go/chat/attachments/crypt.go"
+    },
+    {
+      "url": "https://github.com/keybase/saltpack/blob/master/signcrypt_seal.go",
+      "title": "signcrypt_seal.go"
+    },
+    {
+      "url": "https://book.keybase.io/docs/teams/sigchain",
+      "title": "Keybase Book: Keybase Docs"
+    },
+    {
+      "url": "https://keybase.io/docs",
+      "title": "Docs"
+    },
+    {
+      "url": "https://pkg.go.dev/github.com/KEYBASE/STELLAR-AGL-ED25519",
+      "title": "stellaragled25519 package - github.com/KEYBASE ..."
+    }
+  ]
+}

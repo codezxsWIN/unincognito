@@ -1,0 +1,16 @@
+{
+  "url": "https://api.github.com/search/commits?q=committer%3Adevshah-other&per_page=100&page=1",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "700ca4b9c2a85312538225157f165fee2416fc3c21b96aa093b6740b9e769b55",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

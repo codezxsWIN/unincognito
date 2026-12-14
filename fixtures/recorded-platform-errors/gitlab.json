@@ -1,0 +1,33 @@
+{
+  "platform": "gitlab",
+  "profile_url": "https://gitlab.com/akshaydamle",
+  "expected_state": "absent",
+  "source_run_id": "p1-f86ee83da36b",
+  "source_subject": "Operator-authorized own GitHub seed; no developer canaries",
+  "scope": "Recorded negative/access response replay; not positive profile acceptance or identity evidence",
+  "ip_redactions": 0,
+  "receipts": [
+    {
+      "response": {
+        "url": "https://gitlab.com/api/v4/users?username=akshaydamle",
+        "status": 200,
+        "body": "[]",
+        "headers": {
+          "content-type": "application/json"
+        },
+        "fetched_at": "2026-11-15T21:52:55.962529+00:00",
+        "state": "ok",
+        "note": "",
+        "body_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://gitlab.com/api/v4/users?username=akshaydamle",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "stored_body_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "transformation": "IP literals redacted; only content-type header retained"
+    }
+  ]
+}

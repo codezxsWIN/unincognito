@@ -1,0 +1,33 @@
+{
+  "platform": "bluesky",
+  "profile_url": "https://bsky.app/profile/akshaydamle.bsky.social",
+  "expected_state": "unknown",
+  "source_run_id": "p1-f86ee83da36b",
+  "source_subject": "Operator-authorized own GitHub seed; no developer canaries",
+  "scope": "Recorded negative/access response replay; not positive profile acceptance or identity evidence",
+  "ip_redactions": 0,
+  "receipts": [
+    {
+      "response": {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=akshaydamle.bsky.social",
+        "status": 400,
+        "body": "{\"error\":\"InvalidRequest\",\"message\":\"Profile not found\"}",
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:52:56.354148+00:00",
+        "state": "unknown",
+        "note": "",
+        "body_hash": "231968bcd46729f475c2f300e3cf409f41f93e9988a153b2bcc3cbacdcd73f3c",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=akshaydamle.bsky.social",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "231968bcd46729f475c2f300e3cf409f41f93e9988a153b2bcc3cbacdcd73f3c",
+      "stored_body_sha256": "231968bcd46729f475c2f300e3cf409f41f93e9988a153b2bcc3cbacdcd73f3c",
+      "transformation": "IP literals redacted; only content-type header retained"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "chain",
+    "name": "Mira Venkataraman",
+    "context": {
+      "college": "Helix College",
+      "city": "Pune"
+    }
+  },
+  {
+    "id": "collision",
+    "name": "Dev Shah",
+    "context": {
+      "city": "Jaipur"
+    }
+  },
+  {
+    "id": "sparse",
+    "name": "Jun Park",
+    "context": {
+      "city": "Chennai"
+    }
+  },
+  {
+    "id": "blocked",
+    "name": "Aria Chen",
+    "context": {
+      "college": "Delta College"
+    }
+  }
+]

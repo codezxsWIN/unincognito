@@ -1,0 +1,12 @@
+{
+  "name": "Akshay Damle",
+  "context": {
+    "city": "Thane",
+    "college": "NMIMS",
+    "employer": "Anix AI"
+  },
+  "operator_self_consent": true,
+  "consent_at": "2026-11-14T07:49:04.229356+00:00",
+  "consent_record_sha256": "336a5a25d4487a03781affbeb07b7d37b1b645bb7b21380a13b8d7b48ab2eba1",
+  "ground_truth_accounts_supplied": false
+}

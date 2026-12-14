@@ -1,0 +1,12 @@
+{
+  "url": "https://www.hospitalsurf.com/robots.txt",
+  "status": 200,
+  "headers": {
+    "content-type": "text/plain; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T07:50:16.655038+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "61b94d05f74e94d467e91370ade7ef28a803c927f6b3adbc46073acf3e706394",
+  "request_body": ""
+}

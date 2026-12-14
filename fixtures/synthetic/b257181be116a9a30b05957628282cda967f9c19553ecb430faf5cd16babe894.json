@@ -1,0 +1,16 @@
+{
+  "url": "https://gitlab.com/api/v4/users?username=obsidiankite",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "2335ae2d99cfaf83866eb9857fae6d9a2a265a8c6ed5f4a90d727b5df40e0a79",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

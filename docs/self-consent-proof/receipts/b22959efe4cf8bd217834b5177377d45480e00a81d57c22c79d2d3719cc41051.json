@@ -1,0 +1,12 @@
+{
+  "url": "https://keybase.io/_/api/1.0/user/lookup.json?github=codezxswin&fields=basics%2Cprofile%2Cpublic_keys%2Cproofs_summary",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T07:53:50.708961+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "eeba1ce1f1043422a2f1f5bf4b043a50b0ecef324fde0ca4b64d127c25a9984a",
+  "request_body": ""
+}

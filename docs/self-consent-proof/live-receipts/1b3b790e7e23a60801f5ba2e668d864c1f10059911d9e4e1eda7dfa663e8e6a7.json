@@ -1,0 +1,12 @@
+{
+  "url": "https://gitlab.com/api/v4/users?search=Akshay+Damle&per_page=10",
+  "status": 403,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-11-14T08:07:04.926860+00:00",
+  "state": "blocked",
+  "note": "",
+  "body_hash": "d068ff1b9ee3f7ab51320eb3b7c0454c5dfb2d81eb7499f998617b82f95d5c15",
+  "request_body": ""
+}

@@ -1,0 +1,33 @@
+{
+  "platform": "steam",
+  "profile_url": "https://steamcommunity.com/id/akshaydamle",
+  "expected_state": "absent",
+  "source_run_id": "p1-f86ee83da36b",
+  "source_subject": "Operator-authorized own GitHub seed; no developer canaries",
+  "scope": "Recorded negative/access response replay; not positive profile acceptance or identity evidence",
+  "ip_redactions": 0,
+  "receipts": [
+    {
+      "response": {
+        "url": "https://steamcommunity.com/id/akshaydamle?xml=1",
+        "status": 200,
+        "body": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><response><error><![CDATA[The specified profile could not be found.]]></error></response>",
+        "headers": {
+          "content-type": "text/xml;charset=UTF-8"
+        },
+        "fetched_at": "2026-11-15T21:52:57.156188+00:00",
+        "state": "ok",
+        "note": "",
+        "body_hash": "f9a2bf3e9fb62ee0fe6f154cc043ff0c1c185dfa93b8829c7aabc28b6f05e78f",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://steamcommunity.com/id/akshaydamle?xml=1",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "f9a2bf3e9fb62ee0fe6f154cc043ff0c1c185dfa93b8829c7aabc28b6f05e78f",
+      "stored_body_sha256": "f9a2bf3e9fb62ee0fe6f154cc043ff0c1c185dfa93b8829c7aabc28b6f05e78f",
+      "transformation": "IP literals redacted; only content-type header retained"
+    }
+  ]
+}

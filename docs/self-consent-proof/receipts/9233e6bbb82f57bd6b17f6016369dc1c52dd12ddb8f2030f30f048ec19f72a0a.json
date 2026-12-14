@@ -1,0 +1,12 @@
+{
+  "url": "https://me.sh/nexus",
+  "status": 200,
+  "headers": {
+    "content-type": "text/html; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T07:54:24.532079+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "05c3cc40dafa8db6f727eaffe599fa7a48cad94f9de62b47d4f6cd6e7101c446",
+  "request_body": ""
+}

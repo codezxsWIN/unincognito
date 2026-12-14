@@ -1,0 +1,42 @@
+{
+  "fresh_virtual_environment": true,
+  "installed_imports_isolated_from_checkout": true,
+  "engine_source_sha256": "5283003dc3b5f0676eccd08ca4ec1c51334cd0794a280393338a23e61efa43a6",
+  "all_checks_passed": true,
+  "checks": {
+    "install_from_zip": {
+      "exit_code": 0,
+      "passed": true
+    },
+    "installed_runtime_and_static_bytes": {
+      "passed": true,
+      "files": 21
+    },
+    "installed_package_tests": {
+      "exit_code": 0,
+      "passed": true
+    },
+    "installed_cli_seed": {
+      "exit_code": 0,
+      "passed": true
+    },
+    "installed_cli_scan": {
+      "exit_code": 0,
+      "passed": true
+    },
+    "installed_cli_proof": {
+      "exit_code": 0,
+      "passed": true
+    },
+    "installed_cli_evaluator": {
+      "exit_code": 0,
+      "passed": true
+    },
+    "installed_ui_and_consent_intake": {
+      "passed": true,
+      "missing_consent_status": 400,
+      "confirmed_intake_status": 201
+    }
+  },
+  "scope": "Fresh Python environment on this Windows machine; no separate physical-machine or remote-CI claim"
+}

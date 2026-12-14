@@ -1,0 +1,108 @@
+{
+  "direct_count": 16,
+  "direct": [
+    {
+      "platform": "github",
+      "function": "github_profile",
+      "line": 460,
+      "lines": 24
+    },
+    {
+      "platform": "gitlab",
+      "function": "gitlab_profile",
+      "line": 486,
+      "lines": 30
+    },
+    {
+      "platform": "keybase",
+      "function": "keybase_profile",
+      "line": 518,
+      "lines": 25
+    },
+    {
+      "platform": "steam",
+      "function": "steam_profile",
+      "line": 545,
+      "lines": 45
+    },
+    {
+      "platform": "devto",
+      "function": "devto_profile",
+      "line": 201,
+      "lines": 32
+    },
+    {
+      "platform": "rubygems",
+      "function": "rubygems_profile",
+      "line": 294,
+      "lines": 23
+    },
+    {
+      "platform": "hackernews",
+      "function": "hackernews_profile",
+      "line": 235,
+      "lines": 30
+    },
+    {
+      "platform": "chess",
+      "function": "chess_profile",
+      "line": 267,
+      "lines": 25
+    },
+    {
+      "platform": "bluesky",
+      "function": "bluesky_profile",
+      "line": 319,
+      "lines": 27
+    },
+    {
+      "platform": "gravatar",
+      "function": "gravatar_profile",
+      "line": 348,
+      "lines": 40
+    },
+    {
+      "platform": "x",
+      "function": "x_profile",
+      "line": 623,
+      "lines": 35
+    },
+    {
+      "platform": "crates",
+      "function": "crates_profile",
+      "line": 396,
+      "lines": 27
+    },
+    {
+      "platform": "kaggle",
+      "function": "kaggle_profile",
+      "line": 108,
+      "lines": 26
+    },
+    {
+      "platform": "dribbble",
+      "function": "dribbble_profile",
+      "line": 136,
+      "lines": 22
+    },
+    {
+      "platform": "youtube",
+      "function": "youtube_profile",
+      "line": 425,
+      "lines": 33
+    },
+    {
+      "platform": "discord",
+      "function": "discord_profile",
+      "line": 592,
+      "lines": 29
+    }
+  ],
+  "shared": {
+    "public_html": 34,
+    "structured_person_profile": 3
+  },
+  "generic_json": [
+    "whois"
+  ]
+}

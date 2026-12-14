@@ -1,0 +1,12 @@
+{
+  "url": "https://medium.com/@akshaydamle.code",
+  "status": 403,
+  "headers": {
+    "content-type": "text/html; charset=UTF-8"
+  },
+  "fetched_at": "2026-11-14T08:04:29.617600+00:00",
+  "state": "blocked",
+  "note": "",
+  "body_hash": "f7c1f865409e06513a899443fdc8fa418a82f8f3c8debff4e0930a8bbd9390d2",
+  "request_body": ""
+}

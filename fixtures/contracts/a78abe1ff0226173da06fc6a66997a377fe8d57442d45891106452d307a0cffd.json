@@ -1,0 +1,11 @@
+{
+  "url": "https://rdap.org/domain/unincognito-contract-check.invalid",
+  "status": 404,
+  "headers": {
+    "content-type": "application/rdap+json"
+  },
+  "fetched_at": "2026-11-14T07:01:45.194218+00:00",
+  "state": "absent",
+  "note": "",
+  "body_hash": "d0c3b1e47dc26d893e10380845ab877cfd11d34bb98fa44c8798c5c79abac0d9"
+}

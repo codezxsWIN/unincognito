@@ -1,0 +1,33 @@
+{
+  "platform": "gravatar",
+  "profile_url": "https://gravatar.com/akshaydamle",
+  "expected_state": "absent",
+  "source_run_id": "p1-f86ee83da36b",
+  "source_subject": "Operator-authorized own GitHub seed; no developer canaries",
+  "scope": "Recorded negative/access response replay; not positive profile acceptance or identity evidence",
+  "ip_redactions": 0,
+  "receipts": [
+    {
+      "response": {
+        "url": "https://api.gravatar.com/v3/profiles/akshaydamle",
+        "status": 404,
+        "body": "{\"error\":\"Profile not found\"}",
+        "headers": {
+          "content-type": "application/json"
+        },
+        "fetched_at": "2026-11-15T21:52:56.819377+00:00",
+        "state": "absent",
+        "note": "",
+        "body_hash": "b8d984fec92bebf701dff9fdb9e02057cff87fcd052a37280d597a4e1c9b478c",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://api.gravatar.com/v3/profiles/akshaydamle",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "b8d984fec92bebf701dff9fdb9e02057cff87fcd052a37280d597a4e1c9b478c",
+      "stored_body_sha256": "b8d984fec92bebf701dff9fdb9e02057cff87fcd052a37280d597a4e1c9b478c",
+      "transformation": "IP literals redacted; only content-type header retained"
+    }
+  ]
+}

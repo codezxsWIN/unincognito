@@ -1,0 +1,16 @@
+{
+  "url": "https://api.x.com/2/users/by/username/aria_chen?user.fields=created_at,description,entities,protected,url,verified",
+  "status": 403,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "blocked",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "6f37e02f5ee1b29f1d78e34bee87dc2b13e0a03ff3aff8c76b3db4f1123d27fe",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

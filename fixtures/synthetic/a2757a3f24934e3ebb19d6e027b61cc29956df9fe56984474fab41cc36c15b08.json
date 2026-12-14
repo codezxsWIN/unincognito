@@ -1,0 +1,16 @@
+{
+  "url": "https://api.search.brave.com/res/v1/web/search?q=%22Jun+Park%22+%22Chennai%22&count=10",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "d635afaccfa7c0391d996b80b8d24f90fa783137b30b40cd7fb8220195b35e83",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

@@ -1,0 +1,52 @@
+{
+  "real_network": true,
+  "contains_human_subjects": false,
+  "description": "Infrastructure/error contracts only; not a real-person discovery evaluation",
+  "checks": [
+    {
+      "check": "GitHub metadata",
+      "url": "https://api.github.com/meta",
+      "status": 200,
+      "state": "ok",
+      "body_hash": "b8f0041694d6391ca141422e3bbc7073b88b5a8e5c708e8a47afad38638d9a2e",
+      "fetched_at": "2026-11-14T07:01:42.474485+00:00",
+      "note": ""
+    },
+    {
+      "check": "GitHub invalid account syntax",
+      "url": "https://api.github.com/users/invalid_account_syntax!",
+      "status": 404,
+      "state": "absent",
+      "body_hash": "3a32eab6ffbfd1cf2684b1a409bf40db46e46c5eaff44de656e499df05d92730",
+      "fetched_at": "2026-11-14T07:01:43.487576+00:00",
+      "note": ""
+    },
+    {
+      "check": "GitLab invalid username query",
+      "url": "https://gitlab.com/api/v4/users?username=%21unincognito_contract_probe%21",
+      "status": 200,
+      "state": "ok",
+      "body_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "fetched_at": "2026-11-14T07:01:43.917872+00:00",
+      "note": ""
+    },
+    {
+      "check": "Keybase invalid account syntax",
+      "url": "https://keybase.io/_/api/1.0/user/lookup.json?usernames=invalid%21&fields=basics",
+      "status": 200,
+      "state": "ok",
+      "body_hash": "440336045ef3eafdb7d304c7deadd4e20c674bb06e2f371c19acf779044bd466",
+      "fetched_at": "2026-11-14T07:01:44.582185+00:00",
+      "note": ""
+    },
+    {
+      "check": "RDAP reserved invalid TLD",
+      "url": "https://rdap.org/domain/unincognito-contract-check.invalid",
+      "status": 404,
+      "state": "absent",
+      "body_hash": "d0c3b1e47dc26d893e10380845ab877cfd11d34bb98fa44c8798c5c79abac0d9",
+      "fetched_at": "2026-11-14T07:01:45.194218+00:00",
+      "note": ""
+    }
+  ]
+}

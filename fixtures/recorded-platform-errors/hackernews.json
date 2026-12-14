@@ -1,0 +1,33 @@
+{
+  "platform": "hackernews",
+  "profile_url": "https://news.ycombinator.com/user?id=akshaydamle",
+  "expected_state": "absent",
+  "source_run_id": "p1-f86ee83da36b",
+  "source_subject": "Operator-authorized own GitHub seed; no developer canaries",
+  "scope": "Recorded negative/access response replay; not positive profile acceptance or identity evidence",
+  "ip_redactions": 0,
+  "receipts": [
+    {
+      "response": {
+        "url": "https://hacker-news.firebaseio.com/v0/user/akshaydamle.json",
+        "status": 200,
+        "body": "null",
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:52:56.149931+00:00",
+        "state": "ok",
+        "note": "",
+        "body_hash": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://hacker-news.firebaseio.com/v0/user/akshaydamle.json",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "stored_body_sha256": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+      "transformation": "IP literals redacted; only content-type header retained"
+    }
+  ]
+}

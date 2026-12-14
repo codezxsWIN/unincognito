@@ -1,0 +1,12 @@
+{
+  "url": "https://me.sh/integrations",
+  "status": 200,
+  "headers": {
+    "content-type": "text/html; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T07:54:23.293784+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "ea87f07aabc10399dc630cc719984e6e4c5d47c59879d71024e5dbc3ea2df5d6",
+  "request_body": ""
+}

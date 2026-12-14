@@ -1,0 +1,22 @@
+{
+  "scope": "Recorded vendor diagnostic simulation, not an actual quota/maintenance incident and not a profile lookup",
+  "contract": "https://api.stackexchange.com/docs/error-handling",
+  "response": {
+    "url": "https://api.stackexchange.com/2.3/errors/503",
+    "status": 400,
+    "body": "{\"error_id\":503,\"error_message\":\"simulated\",\"error_name\":\"temporarily_unavailable\"}",
+    "headers": {
+      "content-type": "application/json; charset=utf-8"
+    },
+    "fetched_at": "2026-11-17T04:33:39.679741+00:00",
+    "state": "unknown",
+    "note": "",
+    "body_hash": "f0d50a91b071269f00114b8c5d50938fc5389d0f67ab879c88eb263f6016d543",
+    "request_body": "",
+    "search_metadata": [],
+    "resolved_url": "https://api.stackexchange.com/2.3/errors/503",
+    "redirects": [],
+    "projection_type": ""
+  },
+  "stored_body_sha256": "f0d50a91b071269f00114b8c5d50938fc5389d0f67ab879c88eb263f6016d543"
+}

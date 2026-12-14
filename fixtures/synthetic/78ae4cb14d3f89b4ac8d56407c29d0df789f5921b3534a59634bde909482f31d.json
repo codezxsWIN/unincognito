@@ -1,0 +1,16 @@
+{
+  "url": "https://api.search.brave.com/res/v1/web/search?q=%22mira%40miralab.example.org%22&count=10",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "8551b2917c081a2f71f79f4b42fd3ccff55e2ae87e72375db89d3d54603b2853",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

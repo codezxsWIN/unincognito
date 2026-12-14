@@ -1,0 +1,12 @@
+{
+  "url": "https://me.sh/teams",
+  "status": 200,
+  "headers": {
+    "content-type": "text/html; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T07:54:25.771390+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "5c05516be1c567608509d5f09d96d9d63c95c99ae3669f96fe6fbb194287d9e8",
+  "request_body": ""
+}

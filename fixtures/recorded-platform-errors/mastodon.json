@@ -1,0 +1,99 @@
+{
+  "platform": "mastodon",
+  "profile_url": "https://mastodon.online/@akshaydamle",
+  "expected_state": "absent",
+  "source_run_id": "p1-f86ee83da36b",
+  "source_subject": "Operator-authorized own GitHub seed; no developer canaries",
+  "scope": "Recorded negative/access response replay; not positive profile acceptance or identity evidence",
+  "ip_redactions": 0,
+  "receipts": [
+    {
+      "response": {
+        "url": "https://mastodon.social/api/v1/accounts/lookup?acct=akshaydamle",
+        "status": 404,
+        "body": "{\"error\":\"Record not found\"}",
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:53:05.620730+00:00",
+        "state": "absent",
+        "note": "",
+        "body_hash": "138f7d72f891fa9fb25dd79304a5a638455eeed2cd20442c8aa04c9853c1c390",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://mastodon.social/api/v1/accounts/lookup?acct=akshaydamle",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "138f7d72f891fa9fb25dd79304a5a638455eeed2cd20442c8aa04c9853c1c390",
+      "stored_body_sha256": "138f7d72f891fa9fb25dd79304a5a638455eeed2cd20442c8aa04c9853c1c390",
+      "transformation": "IP literals redacted; only content-type header retained"
+    },
+    {
+      "response": {
+        "url": "https://mastodon.online/api/v1/accounts/lookup?acct=akshaydamle",
+        "status": 404,
+        "body": "{\"error\":\"Record not found\"}",
+        "headers": {
+          "content-type": "application/json; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:53:05.854632+00:00",
+        "state": "absent",
+        "note": "",
+        "body_hash": "138f7d72f891fa9fb25dd79304a5a638455eeed2cd20442c8aa04c9853c1c390",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://mastodon.online/api/v1/accounts/lookup?acct=akshaydamle",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "138f7d72f891fa9fb25dd79304a5a638455eeed2cd20442c8aa04c9853c1c390",
+      "stored_body_sha256": "138f7d72f891fa9fb25dd79304a5a638455eeed2cd20442c8aa04c9853c1c390",
+      "transformation": "IP literals redacted; only content-type header retained"
+    },
+    {
+      "response": {
+        "url": "https://mastodon.social/@akshaydamle",
+        "status": 404,
+        "body": "<!DOCTYPE html>\n<html data-color-scheme=\"auto\" data-contrast=\"auto\" lang=\"en\">\n<head>\n<meta content=\"text/html; charset=UTF-8\" http-equiv=\"Content-Type\">\n<meta charset=\"utf-8\">\n<title>The page you are looking for isn&#39;t here.\n - Mastodon</title>\n<meta content=\"width=device-width,initial-scale=1\" name=\"viewport\">\n\n\n<script src=\"/packs/polyfills-DNX-ejKw.js\" crossorigin=\"anonymous\" type=\"module\" integrity=\"sha384-6/XHCcgvPYXdd0ZNjRDBsQDwY2sr5bNU/erp5RDnQiImsVSE9I1sOD9FGnz4nYew\"></script>\n<script src=\"/packs/theme-selection-CsHSifyN.js\" crossorigin=\"anonymous\" integrity=\"sha384-IUsVvmu169uH0bLPEievIRMV8CzFUzT9/o+TlQY8yhFN4MHruN/RWHLJd/AEp6gL\" type=\"module\" blocking=\"render\"></script>\n<link rel=\"stylesheet\" crossorigin=\"anonymous\" href=\"/packs/assets/themes/default-6BL-bGIx.css\" integrity=\"sha384-M4MNgR22xM66cjO4P0sIzvRjkthIOiAOXbXTY/KWRdeFhvcTmrltk6NSwwiSYlbD\" media=\"all\" />\n<script src=\"/packs/error-BVgPTIG-.js\" crossorigin=\"anonymous\" integrity=\"sha384-rZH143yE//bTLW26hWgnUGP1vLOs3pNcph0Wtir8L54pqj4YiVYsOxoT4buyHTia\" type=\"module\"></script><link rel=\"modulepreload\" href=\"/packs/ready-B3bZnx13.js\" as=\"script\" crossorigin=\"anonymous\" integrity=\"sha384-nTEv3TKyDyKr3e4qK2oN+eC8U/HypVFL2mkgEIOeCkg0JKQpaxDFc3Y4nX46gXb8\">\n</head>\n<body class=\"error\">\n<main class=\"dialog\">\n<div class=\"dialog__illustration\">\n<img alt=\"Mastodon\" src=\"/oops.png\">\n</div>\n<div class=\"dialog__message\">\n<h1>The page you are looking for isn&#39;t here.\n</h1>\n<a class=\"button button-secondary\" href=\"/\">Go home</a>\n</div>\n</main>\n</body>\n</html>\n",
+        "headers": {
+          "content-type": "text/html; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:53:08.033139+00:00",
+        "state": "absent",
+        "note": "",
+        "body_hash": "6087a0978f7252065c086f6b6dc63c397896545da26a254508f97f63e608b2c4",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://mastodon.social/@akshaydamle",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "6087a0978f7252065c086f6b6dc63c397896545da26a254508f97f63e608b2c4",
+      "stored_body_sha256": "6087a0978f7252065c086f6b6dc63c397896545da26a254508f97f63e608b2c4",
+      "transformation": "IP literals redacted; only content-type header retained"
+    },
+    {
+      "response": {
+        "url": "https://mastodon.online/@akshaydamle",
+        "status": 404,
+        "body": "<!DOCTYPE html>\n<html data-color-scheme=\"auto\" data-contrast=\"auto\" lang=\"en\">\n<head>\n<meta content=\"text/html; charset=UTF-8\" http-equiv=\"Content-Type\">\n<meta charset=\"utf-8\">\n<title>The page you are looking for isn&#39;t here.\n - Mastodon</title>\n<meta content=\"width=device-width,initial-scale=1\" name=\"viewport\">\n\n\n<script src=\"/packs/polyfills-DNX-ejKw.js\" crossorigin=\"anonymous\" type=\"module\" integrity=\"sha384-6/XHCcgvPYXdd0ZNjRDBsQDwY2sr5bNU/erp5RDnQiImsVSE9I1sOD9FGnz4nYew\"></script>\n<script src=\"/packs/theme-selection-CsHSifyN.js\" crossorigin=\"anonymous\" integrity=\"sha384-IUsVvmu169uH0bLPEievIRMV8CzFUzT9/o+TlQY8yhFN4MHruN/RWHLJd/AEp6gL\" type=\"module\" blocking=\"render\"></script>\n<link rel=\"stylesheet\" crossorigin=\"anonymous\" href=\"/packs/assets/themes/default-6BL-bGIx.css\" integrity=\"sha384-M4MNgR22xM66cjO4P0sIzvRjkthIOiAOXbXTY/KWRdeFhvcTmrltk6NSwwiSYlbD\" media=\"all\" />\n<script src=\"/packs/error-BVgPTIG-.js\" crossorigin=\"anonymous\" integrity=\"sha384-rZH143yE//bTLW26hWgnUGP1vLOs3pNcph0Wtir8L54pqj4YiVYsOxoT4buyHTia\" type=\"module\"></script><link rel=\"modulepreload\" href=\"/packs/ready-B3bZnx13.js\" as=\"script\" crossorigin=\"anonymous\" integrity=\"sha384-nTEv3TKyDyKr3e4qK2oN+eC8U/HypVFL2mkgEIOeCkg0JKQpaxDFc3Y4nX46gXb8\">\n</head>\n<body class=\"error\">\n<main class=\"dialog\">\n<div class=\"dialog__illustration\">\n<img alt=\"Mastodon\" src=\"/oops.png\">\n</div>\n<div class=\"dialog__message\">\n<h1>The page you are looking for isn&#39;t here.\n</h1>\n<a class=\"button button-secondary\" href=\"/\">Go home</a>\n</div>\n</main>\n</body>\n</html>\n",
+        "headers": {
+          "content-type": "text/html; charset=utf-8"
+        },
+        "fetched_at": "2026-11-15T21:53:08.938170+00:00",
+        "state": "absent",
+        "note": "",
+        "body_hash": "6087a0978f7252065c086f6b6dc63c397896545da26a254508f97f63e608b2c4",
+        "request_body": "",
+        "search_metadata": [],
+        "resolved_url": "https://mastodon.online/@akshaydamle",
+        "redirects": [],
+        "projection_type": ""
+      },
+      "original_decoded_body_sha256": "6087a0978f7252065c086f6b6dc63c397896545da26a254508f97f63e608b2c4",
+      "stored_body_sha256": "6087a0978f7252065c086f6b6dc63c397896545da26a254508f97f63e608b2c4",
+      "transformation": "IP literals redacted; only content-type header retained"
+    }
+  ]
+}

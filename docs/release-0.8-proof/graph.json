@@ -1,0 +1,1020 @@
+{
+  "subject_id": "volunteer-419f3f4496",
+  "subject_name": "Shreya Dikhonda",
+  "mode": "live",
+  "stage": "Finished",
+  "elapsed_seconds": 1.2,
+  "synthetic": false,
+  "state": "insufficient-evidence",
+  "created_at": "2026-11-14T17:19:14.852742+00:00",
+  "search_provider": "groq",
+  "engine_version": "0.8.0",
+  "engine_source_sha256": "7fda71fbb4d69606cb6693ee6d4240992d6f7a1be59e8a6494a393579f3a4508",
+  "consent_method": "operator-confirmation",
+  "consent_sha256": "08ede76e971e080bd1d4493f315ba4840479a5eae4c99426ce660710f070fc1b",
+  "consent_at": "2026-11-14T08:45:31.171000+00:00",
+  "disabled": [],
+  "graph": {
+    "nodes": [
+      {
+        "url": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+        "platform": "linkedin",
+        "handle": "shreya-dikhonda-1a062a281",
+        "hop": 0,
+        "name": "",
+        "text": "",
+        "state": "unknown",
+        "score": 0.2891,
+        "tier": "possible",
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability.",
+        "evidence": [
+          {
+            "parent": "subject:volunteer-419f3f4496",
+            "target": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=6e46733461ce712f8fc279124eddc48083ec09cc9ad94c22d005d216ca3da1da",
+            "quote": "Shreya Dikhonda\n",
+            "source_hash": "8daa0d2303de83060c21055fc04306acbf37689fcbe68fb11af7903aeabaf96a",
+            "hop": 0,
+            "detail": "Search proposal for '\"Shreya Dikhonda\"'; destination must be checked. Groq browser search executed query: \"Shreya Dikhonda\"",
+            "hard": false,
+            "group": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+            "fetched_at": "2026-11-14T08:55:17.852669+00:00",
+            "content_hash": "346178a17d2822d6856b0c0fb684ad8a323b0c922f31667db65fea735b010922",
+            "connection": {},
+            "observation_type": "search_provider_record"
+          },
+          {
+            "parent": "subject:volunteer-419f3f4496",
+            "target": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=f6af080ebd23d077484f4e33843c6eb0f339e407c494e9a919e6d844d8aab87b",
+            "quote": "Shreya Dikhonda\n",
+            "source_hash": "444e11629271999dd3bd27ebf773f49427a0ea8d05f99371bea2a0cdcfb9f86b",
+            "hop": 0,
+            "detail": "Search proposal for '\"Shreya Dikhonda\" \"Thane\"'; destination must be checked. Groq browser search executed query: \"Shreya Dikhonda\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+            "hard": false,
+            "group": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+            "fetched_at": "2026-11-14T08:45:38.373766+00:00",
+            "content_hash": "a1547f2d79436665abbf91b22bcee1d13de0aadae72704adcf1e042410d611f7",
+            "connection": {},
+            "observation_type": "search_provider_record"
+          },
+          {
+            "parent": "subject:volunteer-419f3f4496",
+            "target": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=8154db5b490ff388b681b5c6b272a20258dcd79801568f48ea5c71ffd89bb83f",
+            "quote": "Shreya Dikhonda\n",
+            "source_hash": "f9bd7c72febf281757577166b329fbca6bc862e89c3e22aadd827e8fa3bc8897",
+            "hop": 0,
+            "detail": "Search proposal for '\"Shreya Dikhonda\" \"NMIMS\"'; destination must be checked. Groq browser search executed query: \"Shreya Dikhonda\" \"NMIMS\" \"student\"  (query rewritten by provider; cannot establish exact-string rarity)",
+            "hard": false,
+            "group": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+            "fetched_at": "2026-11-14T08:45:46.958515+00:00",
+            "content_hash": "0fb416000d3fe2b131367d973e85672a9e7b0135bd5128edf08c71c6a4406a4e",
+            "connection": {},
+            "observation_type": "search_provider_record"
+          },
+          {
+            "parent": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+            "target": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=977eb02cb4a1a154279ad9a0db45b008bc4e8854728786d6d9ba83804dc8620f",
+            "quote": "Shreya Dikhonda\n",
+            "source_hash": "4188b53f3d109604b138e256f704e70b74bc6d10d2ae8d4c74d9f1288620ded7",
+            "hop": 1,
+            "detail": "Web search lead for exact handle 'shreya-dikhonda-1a062a281'; ownership unverified",
+            "hard": false,
+            "group": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+            "fetched_at": "2026-11-14T08:46:03.210508+00:00",
+            "content_hash": "a7641db934a337f55f063018063cda4e550bb360368030c31eada525fac33bd5",
+            "connection": {},
+            "observation_type": "search_provider_record"
+          }
+        ],
+        "expanded": false,
+        "calculation": {
+          "model": "log-odds-v1",
+          "prior_log_odds": -2.0,
+          "families": [
+            {
+              "family": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+              "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=6e46733461ce712f8fc279124eddc48083ec09cc9ad94c22d005d216ca3da1da",
+              "mechanism": "seed",
+              "weight": 1.1,
+              "hop": 0,
+              "hop_decay": 1.0,
+              "parent_support": 1.0,
+              "contribution": 1.1
+            }
+          ],
+          "independent_sources": 1,
+          "hard_sources": 0,
+          "log_odds": -0.8999999999999999,
+          "sigmoid_support": 0.28905049737499605,
+          "caps": [
+            "inaccessible <= 0.64",
+            "no hard source <= 0.64"
+          ],
+          "final_support": 0.2891
+        },
+        "provided_seed": false,
+        "facts": []
+      },
+      {
+        "url": "https://medium.com/@shreyadikhonda06",
+        "platform": "medium",
+        "handle": "shreyadikhonda06",
+        "hop": 0,
+        "name": "",
+        "text": "",
+        "state": "unknown",
+        "score": 0.4918,
+        "tier": "possible",
+        "explanation": "log_odds = -2.0000 + [1.1000 + 0.8673] = -0.0327; sigmoid(log_odds) = 0.4918; 2 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.4918. This is a heuristic log-odds support index, not a calibrated probability.",
+        "evidence": [
+          {
+            "parent": "subject:volunteer-419f3f4496",
+            "target": "https://medium.com/@shreyadikhonda06",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=6e46733461ce712f8fc279124eddc48083ec09cc9ad94c22d005d216ca3da1da",
+            "quote": "2 followers\n",
+            "source_hash": "8daa0d2303de83060c21055fc04306acbf37689fcbe68fb11af7903aeabaf96a",
+            "hop": 0,
+            "detail": "Search proposal for '\"Shreya Dikhonda\"'; destination must be checked. Groq browser search executed query: \"Shreya Dikhonda\"",
+            "hard": false,
+            "group": "https://medium.com/@shreyadikhonda06/followers",
+            "fetched_at": "2026-11-14T08:55:17.852669+00:00",
+            "content_hash": "346178a17d2822d6856b0c0fb684ad8a323b0c922f31667db65fea735b010922",
+            "connection": {},
+            "observation_type": "search_provider_record"
+          },
+          {
+            "parent": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+            "target": "https://medium.com/@shreyadikhonda06",
+            "mechanism": "crosslink",
+            "source_url": "https://lnkd.in/dvCFj2g3",
+            "quote": "https://medium.com/@shreyadikhonda06/the-ai-dilemma-powering-progress-or-creating-problems-6575759c711f",
+            "source_hash": "92cddb3d83dc3bd3a8404d65354a14a1807b6f74ea9b00a0b24eab7ba6c71e3c",
+            "hop": 1,
+            "detail": "Published public-page link via https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_the-ai-dilemma-powering-progress-or-creating-activity-7423632217832120320-G7D- -> https://lnkd.in/dvCFj2g3 -> https://medium.com/@shreyadikhonda06/the-ai-dilemma-powering-progress-or-creating-problems-6575759c711f; provider receipt 92cddb3d83dc3bd3a8404d65354a14a1807b6f74ea9b00a0b24eab7ba6c71e3c; ownership unproven",
+            "hard": false,
+            "group": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+            "fetched_at": "2026-11-14T14:35:02.430892+00:00",
+            "content_hash": "80543d58f283ff9e2d73dce0507b6863ee503ab70d558892821907f30c32b9e2",
+            "connection": {},
+            "observation_type": "provider_rendered_page"
+          }
+        ],
+        "expanded": false,
+        "calculation": {
+          "model": "log-odds-v1",
+          "prior_log_odds": -2.0,
+          "families": [
+            {
+              "family": "https://medium.com/@shreyadikhonda06",
+              "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=6e46733461ce712f8fc279124eddc48083ec09cc9ad94c22d005d216ca3da1da",
+              "mechanism": "seed",
+              "weight": 1.1,
+              "hop": 0,
+              "hop_decay": 1.0,
+              "parent_support": 1.0,
+              "contribution": 1.1
+            },
+            {
+              "family": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+              "source_url": "https://lnkd.in/dvCFj2g3",
+              "mechanism": "crosslink",
+              "weight": 3.0,
+              "hop": 1,
+              "hop_decay": 1.0,
+              "parent_support": 0.2891,
+              "contribution": 0.8673000000000001
+            }
+          ],
+          "independent_sources": 2,
+          "hard_sources": 0,
+          "log_odds": -0.03269999999999973,
+          "sigmoid_support": 0.49182572837592814,
+          "caps": [
+            "inaccessible <= 0.64",
+            "no hard source <= 0.64"
+          ],
+          "final_support": 0.4918
+        },
+        "provided_seed": false,
+        "facts": []
+      },
+      {
+        "url": "https://github.com/shreyadikhonda06",
+        "platform": "github",
+        "handle": "shreyadikhonda06",
+        "hop": 1,
+        "name": "",
+        "text": "",
+        "state": "absent",
+        "score": 0.0,
+        "tier": "rejected",
+        "explanation": "Authoritative profile endpoint returned not found; evidence retained.",
+        "evidence": [
+          {
+            "parent": "https://medium.com/@shreyadikhonda06",
+            "target": "https://github.com/shreyadikhonda06",
+            "mechanism": "handle",
+            "source_url": "https://api.github.com/users/shreyadikhonda06",
+            "quote": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"404\"}",
+            "source_hash": "3a32eab6ffbfd1cf2684b1a409bf40db46e46c5eaff44de656e499df05d92730",
+            "hop": 1,
+            "detail": "Exact-handle probe returned absence; not identity evidence",
+            "hard": false,
+            "group": "https://github.com/shreyadikhonda06",
+            "fetched_at": "2026-11-14T08:58:55.396392+00:00",
+            "content_hash": "36e21776cbe6e56ae2d271611693545e62b824462af79efe5785355a09c4ad3a",
+            "connection": {},
+            "observation_type": "direct_public_response"
+          }
+        ],
+        "expanded": false,
+        "calculation": {
+          "model": "log-odds-v1",
+          "prior_log_odds": -2.0,
+          "families": [
+            {
+              "family": "https://github.com/shreyadikhonda06",
+              "source_url": "https://api.github.com/users/shreyadikhonda06",
+              "mechanism": "handle",
+              "weight": 2.0,
+              "hop": 1,
+              "hop_decay": 1.0,
+              "parent_support": 0.4918,
+              "contribution": 0.9836
+            }
+          ],
+          "independent_sources": 1,
+          "hard_sources": 0,
+          "log_odds": -1.0164,
+          "sigmoid_support": 0.26572922981284613,
+          "caps": [
+            "authoritative absence: 0"
+          ],
+          "final_support": 0.0
+        },
+        "provided_seed": false,
+        "facts": []
+      },
+      {
+        "url": "https://gitlab.com/shreyadikhonda06",
+        "platform": "gitlab",
+        "handle": "shreyadikhonda06",
+        "hop": 1,
+        "name": "",
+        "text": "",
+        "state": "absent",
+        "score": 0.0,
+        "tier": "rejected",
+        "explanation": "Authoritative profile endpoint returned not found; evidence retained.",
+        "evidence": [
+          {
+            "parent": "https://medium.com/@shreyadikhonda06",
+            "target": "https://gitlab.com/shreyadikhonda06",
+            "mechanism": "handle",
+            "source_url": "https://gitlab.com/api/v4/users?username=shreyadikhonda06",
+            "quote": "[]",
+            "source_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "hop": 1,
+            "detail": "Exact-handle probe returned absence; not identity evidence",
+            "hard": false,
+            "group": "https://gitlab.com/api/v4/users",
+            "fetched_at": "2026-11-14T08:58:55.538235+00:00",
+            "content_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+            "connection": {},
+            "observation_type": "direct_public_response"
+          }
+        ],
+        "expanded": false,
+        "calculation": {
+          "model": "log-odds-v1",
+          "prior_log_odds": -2.0,
+          "families": [
+            {
+              "family": "https://gitlab.com/api",
+              "source_url": "https://gitlab.com/api/v4/users?username=shreyadikhonda06",
+              "mechanism": "handle",
+              "weight": 2.0,
+              "hop": 1,
+              "hop_decay": 1.0,
+              "parent_support": 0.4918,
+              "contribution": 0.9836
+            }
+          ],
+          "independent_sources": 1,
+          "hard_sources": 0,
+          "log_odds": -1.0164,
+          "sigmoid_support": 0.26572922981284613,
+          "caps": [
+            "authoritative absence: 0"
+          ],
+          "final_support": 0.0
+        },
+        "provided_seed": false,
+        "facts": []
+      },
+      {
+        "url": "https://keybase.io/shreyadikhonda06",
+        "platform": "keybase",
+        "handle": "shreyadikhonda06",
+        "hop": 1,
+        "name": "",
+        "text": "",
+        "state": "absent",
+        "score": 0.0,
+        "tier": "rejected",
+        "explanation": "Authoritative profile endpoint returned not found; evidence retained.",
+        "evidence": [
+          {
+            "parent": "https://medium.com/@shreyadikhonda06",
+            "target": "https://keybase.io/shreyadikhonda06",
+            "mechanism": "handle",
+            "source_url": "https://keybase.io/_/api/1.0/user/lookup.json?usernames=shreyadikhonda06&fields=basics%2Cprofile%2Cpublic_keys%2Cproofs_summary",
+            "quote": "{\"status\":{\"code\":0,\"name\":\"OK\"},\"them\":[null]}",
+            "source_hash": "82f02ac208f638b5acf85fd538d113fa413f9b4fd9b5d78b850a1e8848a26989",
+            "hop": 1,
+            "detail": "Exact-handle probe returned absence; not identity evidence",
+            "hard": false,
+            "group": "https://keybase.io/shreyadikhonda06",
+            "fetched_at": "2026-11-14T08:58:55.983486+00:00",
+            "content_hash": "5e0a919271ae8de1ca771840414e0603c0b21db150ff87268619efeb78a39b6d",
+            "connection": {},
+            "observation_type": "direct_public_response"
+          }
+        ],
+        "expanded": false,
+        "calculation": {
+          "model": "log-odds-v1",
+          "prior_log_odds": -2.0,
+          "families": [
+            {
+              "family": "https://keybase.io/shreyadikhonda06",
+              "source_url": "https://keybase.io/_/api/1.0/user/lookup.json?usernames=shreyadikhonda06&fields=basics%2Cprofile%2Cpublic_keys%2Cproofs_summary",
+              "mechanism": "handle",
+              "weight": 2.0,
+              "hop": 1,
+              "hop_decay": 1.0,
+              "parent_support": 0.4918,
+              "contribution": 0.9836
+            }
+          ],
+          "independent_sources": 1,
+          "hard_sources": 0,
+          "log_odds": -1.0164,
+          "sigmoid_support": 0.26572922981284613,
+          "caps": [
+            "authoritative absence: 0"
+          ],
+          "final_support": 0.0
+        },
+        "provided_seed": false,
+        "facts": []
+      },
+      {
+        "url": "https://x.com/shreyadikhonda06",
+        "platform": "x",
+        "handle": "shreyadikhonda06",
+        "hop": 1,
+        "name": "",
+        "text": "",
+        "state": "unknown",
+        "score": 0.2657,
+        "tier": "possible",
+        "explanation": "log_odds = -2.0000 + [0.9836] = -1.0164; sigmoid(log_odds) = 0.2657; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2657. This is a heuristic log-odds support index, not a calibrated probability.",
+        "evidence": [
+          {
+            "parent": "https://medium.com/@shreyadikhonda06",
+            "target": "https://x.com/shreyadikhonda06",
+            "mechanism": "handle",
+            "source_url": "https://medium.com/@shreyadikhonda06",
+            "quote": "shreyadikhonda06",
+            "source_hash": "1dc586f0b540c018f2704cf5d3b06dee0e0554432445c5b3c31dc0f52fa130e9",
+            "hop": 1,
+            "detail": "Exact-handle reuse; rarity is bounded to <=3 search hits and <=1 successful alternative probe, not a global rarity claim. Independent contextual corroboration is still needed; target existence receipt e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855; the source handle is read from the discovered URL and an inaccessible source cannot establish ownership",
+            "hard": false,
+            "group": "https://medium.com/@shreyadikhonda06",
+            "fetched_at": "2026-11-14T17:19:14.808415+00:00",
+            "content_hash": "1af9bc1d8803149a299a781c4d30ad79ada4a122ede685d5b2b26dd51311e79c",
+            "connection": {},
+            "observation_type": "direct_public_response"
+          }
+        ],
+        "expanded": false,
+        "calculation": {
+          "model": "log-odds-v1",
+          "prior_log_odds": -2.0,
+          "families": [
+            {
+              "family": "https://medium.com/@shreyadikhonda06",
+              "source_url": "https://medium.com/@shreyadikhonda06",
+              "mechanism": "handle",
+              "weight": 2.0,
+              "hop": 1,
+              "hop_decay": 1.0,
+              "parent_support": 0.4918,
+              "contribution": 0.9836
+            }
+          ],
+          "independent_sources": 1,
+          "hard_sources": 0,
+          "log_odds": -1.0164,
+          "sigmoid_support": 0.26572922981284613,
+          "caps": [
+            "inaccessible <= 0.64",
+            "no hard source <= 0.64"
+          ],
+          "final_support": 0.2657
+        },
+        "provided_seed": false,
+        "facts": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "115a7e380dc138037510",
+        "parent": "subject:volunteer-419f3f4496",
+        "target": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=6e46733461ce712f8fc279124eddc48083ec09cc9ad94c22d005d216ca3da1da",
+        "quote": "Shreya Dikhonda\n",
+        "source_hash": "8daa0d2303de83060c21055fc04306acbf37689fcbe68fb11af7903aeabaf96a",
+        "hop": 0,
+        "detail": "Search proposal for '\"Shreya Dikhonda\"'; destination must be checked. Groq browser search executed query: \"Shreya Dikhonda\"",
+        "hard": false,
+        "group": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+        "fetched_at": "2026-11-14T08:55:17.852669+00:00",
+        "content_hash": "346178a17d2822d6856b0c0fb684ad8a323b0c922f31667db65fea735b010922",
+        "connection": {},
+        "observation_type": "search_provider_record",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "a7dd264cebdf6733855d",
+        "parent": "subject:volunteer-419f3f4496",
+        "target": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=f6af080ebd23d077484f4e33843c6eb0f339e407c494e9a919e6d844d8aab87b",
+        "quote": "Shreya Dikhonda\n",
+        "source_hash": "444e11629271999dd3bd27ebf773f49427a0ea8d05f99371bea2a0cdcfb9f86b",
+        "hop": 0,
+        "detail": "Search proposal for '\"Shreya Dikhonda\" \"Thane\"'; destination must be checked. Groq browser search executed query: \"Shreya Dikhonda\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+        "hard": false,
+        "group": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+        "fetched_at": "2026-11-14T08:45:38.373766+00:00",
+        "content_hash": "a1547f2d79436665abbf91b22bcee1d13de0aadae72704adcf1e042410d611f7",
+        "connection": {},
+        "observation_type": "search_provider_record",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "5785d6632e54b82808e7",
+        "parent": "subject:volunteer-419f3f4496",
+        "target": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=8154db5b490ff388b681b5c6b272a20258dcd79801568f48ea5c71ffd89bb83f",
+        "quote": "Shreya Dikhonda\n",
+        "source_hash": "f9bd7c72febf281757577166b329fbca6bc862e89c3e22aadd827e8fa3bc8897",
+        "hop": 0,
+        "detail": "Search proposal for '\"Shreya Dikhonda\" \"NMIMS\"'; destination must be checked. Groq browser search executed query: \"Shreya Dikhonda\" \"NMIMS\" \"student\"  (query rewritten by provider; cannot establish exact-string rarity)",
+        "hard": false,
+        "group": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+        "fetched_at": "2026-11-14T08:45:46.958515+00:00",
+        "content_hash": "0fb416000d3fe2b131367d973e85672a9e7b0135bd5128edf08c71c6a4406a4e",
+        "connection": {},
+        "observation_type": "search_provider_record",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "34c34a89afbcbf1c3038",
+        "parent": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+        "target": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=977eb02cb4a1a154279ad9a0db45b008bc4e8854728786d6d9ba83804dc8620f",
+        "quote": "Shreya Dikhonda\n",
+        "source_hash": "4188b53f3d109604b138e256f704e70b74bc6d10d2ae8d4c74d9f1288620ded7",
+        "hop": 1,
+        "detail": "Web search lead for exact handle 'shreya-dikhonda-1a062a281'; ownership unverified",
+        "hard": false,
+        "group": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+        "fetched_at": "2026-11-14T08:46:03.210508+00:00",
+        "content_hash": "a7641db934a337f55f063018063cda4e550bb360368030c31eada525fac33bd5",
+        "connection": {},
+        "observation_type": "search_provider_record",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "e206fa9e0c8c016a65d1",
+        "parent": "subject:volunteer-419f3f4496",
+        "target": "https://medium.com/@shreyadikhonda06",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=6e46733461ce712f8fc279124eddc48083ec09cc9ad94c22d005d216ca3da1da",
+        "quote": "2 followers\n",
+        "source_hash": "8daa0d2303de83060c21055fc04306acbf37689fcbe68fb11af7903aeabaf96a",
+        "hop": 0,
+        "detail": "Search proposal for '\"Shreya Dikhonda\"'; destination must be checked. Groq browser search executed query: \"Shreya Dikhonda\"",
+        "hard": false,
+        "group": "https://medium.com/@shreyadikhonda06/followers",
+        "fetched_at": "2026-11-14T08:55:17.852669+00:00",
+        "content_hash": "346178a17d2822d6856b0c0fb684ad8a323b0c922f31667db65fea735b010922",
+        "connection": {},
+        "observation_type": "search_provider_record",
+        "confidence": 0.4918,
+        "explanation": "log_odds = -2.0000 + [1.1000 + 0.8673] = -0.0327; sigmoid(log_odds) = 0.4918; 2 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.4918. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "784dcbd249dbb2e04d7e",
+        "parent": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+        "target": "https://medium.com/@shreyadikhonda06",
+        "mechanism": "crosslink",
+        "source_url": "https://lnkd.in/dvCFj2g3",
+        "quote": "https://medium.com/@shreyadikhonda06/the-ai-dilemma-powering-progress-or-creating-problems-6575759c711f",
+        "source_hash": "92cddb3d83dc3bd3a8404d65354a14a1807b6f74ea9b00a0b24eab7ba6c71e3c",
+        "hop": 1,
+        "detail": "Published public-page link via https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_the-ai-dilemma-powering-progress-or-creating-activity-7423632217832120320-G7D- -> https://lnkd.in/dvCFj2g3 -> https://medium.com/@shreyadikhonda06/the-ai-dilemma-powering-progress-or-creating-problems-6575759c711f; provider receipt 92cddb3d83dc3bd3a8404d65354a14a1807b6f74ea9b00a0b24eab7ba6c71e3c; ownership unproven",
+        "hard": false,
+        "group": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+        "fetched_at": "2026-11-14T14:35:02.430892+00:00",
+        "content_hash": "80543d58f283ff9e2d73dce0507b6863ee503ab70d558892821907f30c32b9e2",
+        "connection": {},
+        "observation_type": "provider_rendered_page",
+        "confidence": 0.4918,
+        "explanation": "log_odds = -2.0000 + [1.1000 + 0.8673] = -0.0327; sigmoid(log_odds) = 0.4918; 2 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.4918. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "abb39f413bd5513a543f",
+        "parent": "https://medium.com/@shreyadikhonda06",
+        "target": "https://github.com/shreyadikhonda06",
+        "mechanism": "handle",
+        "source_url": "https://api.github.com/users/shreyadikhonda06",
+        "quote": "{\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest\",\"status\":\"404\"}",
+        "source_hash": "3a32eab6ffbfd1cf2684b1a409bf40db46e46c5eaff44de656e499df05d92730",
+        "hop": 1,
+        "detail": "Exact-handle probe returned absence; not identity evidence",
+        "hard": false,
+        "group": "https://github.com/shreyadikhonda06",
+        "fetched_at": "2026-11-14T08:58:55.396392+00:00",
+        "content_hash": "36e21776cbe6e56ae2d271611693545e62b824462af79efe5785355a09c4ad3a",
+        "connection": {},
+        "observation_type": "direct_public_response",
+        "confidence": 0.0,
+        "explanation": "Authoritative profile endpoint returned not found; evidence retained."
+      },
+      {
+        "id": "3c27a356f82197c187ea",
+        "parent": "https://medium.com/@shreyadikhonda06",
+        "target": "https://gitlab.com/shreyadikhonda06",
+        "mechanism": "handle",
+        "source_url": "https://gitlab.com/api/v4/users?username=shreyadikhonda06",
+        "quote": "[]",
+        "source_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "hop": 1,
+        "detail": "Exact-handle probe returned absence; not identity evidence",
+        "hard": false,
+        "group": "https://gitlab.com/api/v4/users",
+        "fetched_at": "2026-11-14T08:58:55.538235+00:00",
+        "content_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "connection": {},
+        "observation_type": "direct_public_response",
+        "confidence": 0.0,
+        "explanation": "Authoritative profile endpoint returned not found; evidence retained."
+      },
+      {
+        "id": "07d9c4bcb32df154a6e5",
+        "parent": "https://medium.com/@shreyadikhonda06",
+        "target": "https://keybase.io/shreyadikhonda06",
+        "mechanism": "handle",
+        "source_url": "https://keybase.io/_/api/1.0/user/lookup.json?usernames=shreyadikhonda06&fields=basics%2Cprofile%2Cpublic_keys%2Cproofs_summary",
+        "quote": "{\"status\":{\"code\":0,\"name\":\"OK\"},\"them\":[null]}",
+        "source_hash": "82f02ac208f638b5acf85fd538d113fa413f9b4fd9b5d78b850a1e8848a26989",
+        "hop": 1,
+        "detail": "Exact-handle probe returned absence; not identity evidence",
+        "hard": false,
+        "group": "https://keybase.io/shreyadikhonda06",
+        "fetched_at": "2026-11-14T08:58:55.983486+00:00",
+        "content_hash": "5e0a919271ae8de1ca771840414e0603c0b21db150ff87268619efeb78a39b6d",
+        "connection": {},
+        "observation_type": "direct_public_response",
+        "confidence": 0.0,
+        "explanation": "Authoritative profile endpoint returned not found; evidence retained."
+      },
+      {
+        "id": "d33dc34f2287db450f9c",
+        "parent": "https://medium.com/@shreyadikhonda06",
+        "target": "https://x.com/shreyadikhonda06",
+        "mechanism": "handle",
+        "source_url": "https://medium.com/@shreyadikhonda06",
+        "quote": "shreyadikhonda06",
+        "source_hash": "1dc586f0b540c018f2704cf5d3b06dee0e0554432445c5b3c31dc0f52fa130e9",
+        "hop": 1,
+        "detail": "Exact-handle reuse; rarity is bounded to <=3 search hits and <=1 successful alternative probe, not a global rarity claim. Independent contextual corroboration is still needed; target existence receipt e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855; the source handle is read from the discovered URL and an inaccessible source cannot establish ownership",
+        "hard": false,
+        "group": "https://medium.com/@shreyadikhonda06",
+        "fetched_at": "2026-11-14T17:19:14.808415+00:00",
+        "content_hash": "1af9bc1d8803149a299a781c4d30ad79ada4a122ede685d5b2b26dd51311e79c",
+        "connection": {},
+        "observation_type": "direct_public_response",
+        "confidence": 0.2657,
+        "explanation": "log_odds = -2.0000 + [0.9836] = -1.0164; sigmoid(log_odds) = 0.2657; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2657. This is a heuristic log-odds support index, not a calibrated probability."
+      }
+    ],
+    "identifier_nodes_omitted": 0
+  },
+  "events": [
+    {
+      "url": "https://api.github.com/search/users?q=%22Shreya+Dikhonda%22+in%3Afullname&per_page=10",
+      "status": 200,
+      "state": "ok",
+      "note": "",
+      "cached": true,
+      "body_hash": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f",
+      "fetched_at": "2026-11-14T08:45:32.316219+00:00"
+    },
+    {
+      "url": "https://gitlab.com/api/v4/users?search=Shreya+Dikhonda&per_page=10",
+      "status": 403,
+      "state": "blocked",
+      "note": "",
+      "cached": false,
+      "body_hash": "d068ff1b9ee3f7ab51320eb3b7c0454c5dfb2d81eb7499f998617b82f95d5c15",
+      "fetched_at": "2026-11-14T17:19:14.565970+00:00"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=6e46733461ce712f8fc279124eddc48083ec09cc9ad94c22d005d216ca3da1da",
+      "status": 200,
+      "state": "ok",
+      "note": "Groq browser search executed query: \"Shreya Dikhonda\"",
+      "cached": true,
+      "body_hash": "8daa0d2303de83060c21055fc04306acbf37689fcbe68fb11af7903aeabaf96a",
+      "fetched_at": "2026-11-14T08:55:17.852669+00:00"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=f6af080ebd23d077484f4e33843c6eb0f339e407c494e9a919e6d844d8aab87b",
+      "status": 200,
+      "state": "ok",
+      "note": "Groq browser search executed query: \"Shreya Dikhonda\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+      "cached": true,
+      "body_hash": "444e11629271999dd3bd27ebf773f49427a0ea8d05f99371bea2a0cdcfb9f86b",
+      "fetched_at": "2026-11-14T08:45:38.373766+00:00"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=8154db5b490ff388b681b5c6b272a20258dcd79801568f48ea5c71ffd89bb83f",
+      "status": 200,
+      "state": "ok",
+      "note": "Groq browser search executed query: \"Shreya Dikhonda\" \"NMIMS\" \"student\"  (query rewritten by provider; cannot establish exact-string rarity)",
+      "cached": true,
+      "body_hash": "f9bd7c72febf281757577166b329fbca6bc862e89c3e22aadd827e8fa3bc8897",
+      "fetched_at": "2026-11-14T08:45:46.958515+00:00"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=a2d2fe1b2b20d02029c1b0f49f77529af9eaeacade4b1c2773baeea566392d4e",
+      "status": 200,
+      "state": "ok",
+      "note": "",
+      "cached": true,
+      "body_hash": "92cddb3d83dc3bd3a8404d65354a14a1807b6f74ea9b00a0b24eab7ba6c71e3c",
+      "fetched_at": "2026-11-14T14:35:02.430892+00:00"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=c576442a314fb074d70d63b1111067efc035584ffe81358b879ea114344fc8a6",
+      "status": 200,
+      "state": "ok",
+      "note": "",
+      "cached": true,
+      "body_hash": "0d32ef356548ce4cb9bcac6668aee3d2a958dc77af6e169d66b1a44a5eaf533a",
+      "fetched_at": "2026-11-14T17:09:20.806431+00:00"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=215db6580a2b46ec7b2838642babbb53b46c1333bfce37aee0516b4e6741444d",
+      "status": 200,
+      "state": "ok",
+      "note": "",
+      "cached": true,
+      "body_hash": "e768a5beaf431ee17252b588413d75d255662adb2b9af74d069b6173c7c0d532",
+      "fetched_at": "2026-11-14T17:09:23.827852+00:00"
+    },
+    {
+      "url": "https://linkedin.com/robots.txt",
+      "status": 200,
+      "state": "blocked",
+      "note": "",
+      "cached": false,
+      "body_hash": "cb3fa98630ca08cb41a4f0252a5d7f6e2799bd45ec261b36880c592c540ae6bb",
+      "fetched_at": "2026-11-14T17:19:14.745828+00:00"
+    },
+    {
+      "url": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+      "status": 0,
+      "state": "unknown",
+      "note": "robots.txt inaccessible; page not fetched",
+      "cached": false,
+      "body_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "fetched_at": "2026-11-14T17:19:14.747822+00:00"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=977eb02cb4a1a154279ad9a0db45b008bc4e8854728786d6d9ba83804dc8620f",
+      "status": 200,
+      "state": "ok",
+      "note": "Groq browser search executed query: shreya-dikhonda-1a062a281 (query rewritten by provider; cannot establish exact-string rarity)",
+      "cached": true,
+      "body_hash": "4188b53f3d109604b138e256f704e70b74bc6d10d2ae8d4c74d9f1288620ded7",
+      "fetched_at": "2026-11-14T08:46:03.210508+00:00"
+    },
+    {
+      "url": "https://medium.com/robots.txt",
+      "status": 200,
+      "state": "ok",
+      "note": "",
+      "cached": true,
+      "body_hash": "fe87c9fc79edeba118b4f5184b2472913f4057172783cf4bd4dae7c997c16e74",
+      "fetched_at": "2026-11-14T08:55:19.518652+00:00"
+    },
+    {
+      "url": "https://medium.com/@shreyadikhonda06",
+      "status": 403,
+      "state": "blocked",
+      "note": "",
+      "cached": false,
+      "body_hash": "1dc586f0b540c018f2704cf5d3b06dee0e0554432445c5b3c31dc0f52fa130e9",
+      "fetched_at": "2026-11-14T17:19:14.808415+00:00"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=1c03c03142296015c388b2704c3f087749945b78ee1a21ccafb78e0d67221648",
+      "status": 200,
+      "state": "ok",
+      "note": "Groq browser search executed query: \"shreyadikhonda06\" github (query rewritten by provider; cannot establish exact-string rarity)",
+      "cached": true,
+      "body_hash": "959088a06bb978e2d4733cabe44a16f881a41fda941b298d1303e3d92a6794f5",
+      "fetched_at": "2026-11-14T08:58:55.020288+00:00"
+    },
+    {
+      "url": "https://api.github.com/users/shreyadikhonda06",
+      "status": 404,
+      "state": "absent",
+      "note": "",
+      "cached": true,
+      "body_hash": "3a32eab6ffbfd1cf2684b1a409bf40db46e46c5eaff44de656e499df05d92730",
+      "fetched_at": "2026-11-14T08:58:55.396392+00:00"
+    },
+    {
+      "url": "https://gitlab.com/api/v4/users?username=shreyadikhonda06",
+      "status": 200,
+      "state": "absent",
+      "note": "",
+      "cached": true,
+      "body_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "fetched_at": "2026-11-14T08:58:55.538235+00:00"
+    },
+    {
+      "url": "https://keybase.io/_/api/1.0/user/lookup.json?usernames=shreyadikhonda06&fields=basics%2Cprofile%2Cpublic_keys%2Cproofs_summary",
+      "status": 200,
+      "state": "absent",
+      "note": "",
+      "cached": true,
+      "body_hash": "82f02ac208f638b5acf85fd538d113fa413f9b4fd9b5d78b850a1e8848a26989",
+      "fetched_at": "2026-11-14T08:58:55.983486+00:00"
+    },
+    {
+      "url": "https://x.com/robots.txt",
+      "status": 200,
+      "state": "ok",
+      "note": "",
+      "cached": true,
+      "body_hash": "b54dd4fefb8786b6441dc95ab04db1dbe4c6b9fcb5e7bb60d8381ab6e40989ff",
+      "fetched_at": "2026-11-14T08:45:54.457920+00:00"
+    },
+    {
+      "url": "https://x.com/shreyadikhonda06",
+      "status": 0,
+      "state": "blocked",
+      "note": "robots.txt disallows this URL",
+      "cached": false,
+      "body_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "fetched_at": "2026-11-14T17:19:14.819369+00:00"
+    }
+  ],
+  "notes": [
+    "Discarded handle-search hit without the exact handle: https://linkedin.com/in/shreya-dikhonda-1a062a281",
+    "Discarded handle-search hit without the exact handle: https://linkedin.com/in/shreya-dikonda-75b480345",
+    "Discarded handle-search hit without the exact handle: https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_cybersecurity-ai-artificialintelligence-activity-7501472513919709184-vVKP",
+    "Discarded handle-search hit without the exact handle: https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_drone-diy-engineering-activity-7473547616568631296-1HTf",
+    "Discarded handle-search hit without the exact handle: https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_just-wrapped-up-an-incredible-21-day-community-activity-7370826975923507200-55mr",
+    "Discarded handle-search hit without the exact handle: https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_the-ai-dilemma-powering-progress-or-creating-activity-7423632217832120320-G7D-",
+    "Discarded handle-search hit without the exact handle: https://www.linkedin.com/posts/shreya-dikonda-75b480345_dsa-with-java-activity-7483767218795802624-Zyx9",
+    "Discarded handle-search hit without the exact handle: https://www.linkedin.com/posts/shreya-dikonda-75b480345_generativeai-buildathon-ai-activity-7369271459870945280-_nHM",
+    "Discarded handle-search hit without the exact handle: https://www.linkedin.com/posts/shreya-dikonda-75b480345_internship-syntaxchub-taskcompletion-activity-7408874809687736320-M5VH",
+    "Discarded handle-search hit without the exact handle: https://www.linkedin.com/posts/shreya-dikonda-75b480345_internshipoffer-artificialintelligence-activity-7417806101087178752-b7aF",
+    "Discarded handle-search hit without the exact handle: https://www.linkedin.com/posts/shreya-dikonda-75b480345_phntechnology-industrialvisit-iot-activity-7358501264541847552-qDml",
+    "Discarded handle-search hit without the exact handle: https://www.linkedin.com/posts/shreya-dikonda-75b480345_portfolio-techjourney-engineeringstudent-activity-7401989409123979265-OXlS",
+    "Discarded unrelated name-search hit: https://linkedin.com/in/kshitij-deshpande-b45112296",
+    "Discarded unrelated name-search hit: https://linkedin.com/in/riakate",
+    "Discarded unrelated name-search hit: https://medium.com/@akshaydamle.code/followers",
+    "Discarded unrelated name-search hit: https://www.linkedin.com/posts/akshay-damle-858263252_cybersecurity-websecurity-ethicalhacking-activity-7407440538628505600-WqTR",
+    "Discarded unrelated name-search hit: https://www.linkedin.com/posts/ayush-waman-633407265_ai-cybersecurity-machinelearning-activity-7320485157189115904-5DMo",
+    "Discarded unrelated name-search hit: https://www.linkedin.com/posts/dr-deepa-krishnan-0917b4169_httpslnkdindrfshk9t-activity-7320690695759970305-xEfG",
+    "Discarded unrelated name-search hit: https://www.linkedin.com/posts/kshitij-deshpande-b45112296_hackathon-buildfest-nodejs-activity-7480517280355868673-StHI",
+    "Discarded unrelated name-search hit: https://www.scribd.com/document/1066938710/De-Bti-Ce-Sem-Ix-List",
+    "Platform profile IDs/slugs are not assumed to be reusable usernames; web leads retained without guessed profile probes",
+    "Retained a published document link without treating it as the subject account: https://linkedin.com/in/rohitmishrayotm",
+    "Search window saturated for 'shreyadikhonda06'; exact profile probes still run, without rarity credit"
+  ],
+  "proof_failures": [],
+  "connections": [],
+  "evidence_pages": [
+    {
+      "url": "https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_cybersecurity-ai-artificialintelligence-activity-7501472513919709184-vVKP",
+      "title": "https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_cybersecurity-ai-artificialintelligence-activity-7501472513919709184-vVKP",
+      "quote": "\nURL:\nhttps://www.linkedin.com/posts/shreya-dikhonda-1a062a281_cybersecurity-ai-artificialintelligence-activity-7501472513919709184-vVKP\n```\n# Exploring the Security Risks of Our Digital Footprints | Shreya Dikhonda \u00b7\nLinkedIn \u00b7 2026-09-04T00:00:00+00:00\n\n**Shreya Dikhonda**: Student at SVKM\u2019s NMIMS Mukesh Patel School of Technology\nManagement & Engineering.\n\n---\n",
+      "kind": "provider_page_record",
+      "parent": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+      "parent_page_url": null,
+      "observation_source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=c576442a314fb074d70d63b1111067efc035584ffe81358b879ea114344fc8a6",
+      "source_hash": "0d32ef356548ce4cb9bcac6668aee3d2a958dc77af6e169d66b1a44a5eaf533a",
+      "fetched_at": "2026-11-14T17:09:20.806431+00:00",
+      "destination_fetched": false,
+      "interpretation": "Public page rendering returned by executed provider browser.open; not a direct platform response",
+      "published_links": [],
+      "queries": [
+        "\"Shreya Dikhonda\"",
+        "\"Shreya Dikhonda\" \"NMIMS\"",
+        "\"Shreya Dikhonda\" \"Thane\""
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_the-ai-dilemma-powering-progress-or-creating-activity-7423632217832120320-G7D-",
+      "title": "https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_the-ai-dilemma-powering-progress-or-creating-activity-7423632217832120320-G7D-",
+      "quote": "\nURL:\nhttps://www.linkedin.com/posts/shreya-dikhonda-1a062a281_the-ai-dilemma-powering-progress-or-creating-activity-7423632217832120320-G7D-\n```\n# I\u2019m pleased to share that I have published a new blog on Generative AI,\ndiscussing its impact and the evolving question of whether it is a boon or a\nchallenge for society | Shreya Dikhonda \u00b7 LinkedIn \u00b7 2026-02-01T00:00:00+00:00\n\n**Shreya Dikhonda**: Student at SVKM\u2019s NMIMS Mukesh Patel School of Technology\nManagement & Engineering.\n\n---",
+      "kind": "provider_page_record",
+      "parent": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+      "parent_page_url": null,
+      "observation_source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=a2d2fe1b2b20d02029c1b0f49f77529af9eaeacade4b1c2773baeea566392d4e",
+      "source_hash": "92cddb3d83dc3bd3a8404d65354a14a1807b6f74ea9b00a0b24eab7ba6c71e3c",
+      "fetched_at": "2026-11-14T14:35:02.430892+00:00",
+      "destination_fetched": false,
+      "interpretation": "Public page rendering returned by executed provider browser.open; not a direct platform response",
+      "published_links": [
+        {
+          "url": "https://lnkd.in/dvCFj2g3",
+          "quote": "Read here: https://lnkd.in/dvCFj2g3"
+        }
+      ],
+      "queries": [
+        "\"Shreya Dikhonda\"",
+        "\"Shreya Dikhonda\" \"NMIMS\"",
+        "\"Shreya Dikhonda\" \"Thane\""
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_just-wrapped-up-an-incredible-21-day-community-activity-7370826975923507200-55mr",
+      "title": "https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_just-wrapped-up-an-incredible-21-day-community-activity-7370826975923507200-55mr",
+      "quote": "\nURL:\nhttps://www.linkedin.com/posts/shreya-dikhonda-1a062a281_just-wrapped-up-an-incredible-21-day-community-activity-7370826975923507200-55mr\n```\n# Just wrapped up an incredible 21-day community service journey with Youth on\nThe Move! | Shreya Dikhonda \u00b7 LinkedIn \u00b7 2025-09-08\n\n**Shreya Dikhonda**: Shreya Dikhonda has held roles including Social Media And\nContent Writing Executive at Google Developer Students Club (GDSC - DTU) and\nExecutive at Research and Development at IETE. Based in Mumbai, Maharashtra,\nIndia [IN].\n",
+      "kind": "provider_page_record",
+      "parent": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+      "parent_page_url": null,
+      "observation_source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=215db6580a2b46ec7b2838642babbb53b46c1333bfce37aee0516b4e6741444d",
+      "source_hash": "e768a5beaf431ee17252b588413d75d255662adb2b9af74d069b6173c7c0d532",
+      "fetched_at": "2026-11-14T17:09:23.827852+00:00",
+      "destination_fetched": false,
+      "interpretation": "Public page rendering returned by executed provider browser.open; not a direct platform response",
+      "published_links": [
+        {
+          "url": "https://linkedin.com/in/rohitmishrayotm",
+          "quote": "MISHRA](https://linkedin.com/in/rohitmishrayotm), teammates, and the entire"
+        },
+        {
+          "url": "https://linkedin.com/company/youth-youthonthemove",
+          "quote": "[YOUTHONTHEMOVE NGO](https://linkedin.com/company/youth-youthonthemove) team for"
+        },
+        {
+          "url": "https://media.licdn.com/dms/image/v2/D4D22AQEOc_IbASK3kA/feedshare-shrink_800/B4DZkpwEC8JcAk-/0/1757342091261?e=2147483647&v=beta&t=2MXNP8x8peTQ9i13bfXpkkjfYZjstcEfmcZWQaoQNwc",
+          "quote": "image](https://media.licdn.com/dms/image/v2/D4D22AQEOc_IbASK3kA/feedshare-shrink_800/B4DZkpwEC8JcAk-/0/1757342091261?e=2147483647&v=beta&t=2MXNP8x8peTQ9i13bfXpkkjfYZjstcEfmcZWQaoQNwc)"
+        }
+      ],
+      "queries": [
+        "\"Shreya Dikhonda\"",
+        "\"Shreya Dikhonda\" \"Thane\""
+      ]
+    },
+    {
+      "url": "https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_drone-diy-engineering-activity-7473547616568631296-1HTf",
+      "title": "Last weekend was taken over by assembling a quadcopter drone with my dad Shrinivas Dikhonda and my uncle Ashish Bhusa. | Shreya Dikhonda",
+      "quote": "Last weekend was taken over by assembling a quadcopter drone with my dad Shrinivas Dikhonda and my uncle Ashish Bhusa. | Shreya Dikhonda\n",
+      "kind": "indexed_post",
+      "parent": "subject:volunteer-419f3f4496",
+      "observation_source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=8154db5b490ff388b681b5c6b272a20258dcd79801568f48ea5c71ffd89bb83f",
+      "source_hash": "f9bd7c72febf281757577166b329fbca6bc862e89c3e22aadd827e8fa3bc8897",
+      "fetched_at": "2026-11-14T08:45:46.958515+00:00",
+      "queries": [
+        "\"Shreya Dikhonda\"",
+        "\"Shreya Dikhonda\" \"NMIMS\"",
+        "\"Shreya Dikhonda\" \"Thane\""
+      ],
+      "destination_fetched": false,
+      "interpretation": "Indexed title/snippet only; ownership and destination accessibility are unverified",
+      "quote_format": "indexed metadata; long numeric identifiers redacted"
+    },
+    {
+      "url": "https://www.linkedin.com/posts/akshay-damle-858263252_proud-to-be-part-of-this-project-alongside-activity-7320506286507286530-DPA6",
+      "title": "Proud to be part of this project alongside Ayush Waman, Shreya Dikhonda and Aaryan Shah. It was an amazing experience working together and learning throughout the process. Building a system that could \u2026 | Akshay Damle",
+      "quote": "Proud to be part of this project alongside Ayush Waman, Shreya Dikhonda and Aaryan Shah. It was an amazing experience working together and learning throughout the process. Building a system that could \u2026 | Akshay Damle\n",
+      "kind": "indexed_post",
+      "parent": "subject:volunteer-419f3f4496",
+      "observation_source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=8154db5b490ff388b681b5c6b272a20258dcd79801568f48ea5c71ffd89bb83f",
+      "source_hash": "f9bd7c72febf281757577166b329fbca6bc862e89c3e22aadd827e8fa3bc8897",
+      "fetched_at": "2026-11-14T08:45:46.958515+00:00",
+      "queries": [
+        "\"Shreya Dikhonda\"",
+        "\"Shreya Dikhonda\" \"NMIMS\"",
+        "\"Shreya Dikhonda\" \"Thane\""
+      ],
+      "destination_fetched": false,
+      "interpretation": "Indexed title/snippet only; ownership and destination accessibility are unverified",
+      "quote_format": "indexed metadata; long numeric identifiers redacted"
+    },
+    {
+      "url": "https://aeroleads.com/in/shreya-dikhonda-1a062a281",
+      "title": "Shreya Dikhonda Email & Phone Number @ Google Developer ...",
+      "quote": "Shreya Dikhonda Email & Phone Number @ Google Developer ...\n",
+      "kind": "directory_mention",
+      "parent": "subject:volunteer-419f3f4496",
+      "observation_source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=8154db5b490ff388b681b5c6b272a20258dcd79801568f48ea5c71ffd89bb83f",
+      "source_hash": "f9bd7c72febf281757577166b329fbca6bc862e89c3e22aadd827e8fa3bc8897",
+      "fetched_at": "2026-11-14T08:45:46.958515+00:00",
+      "queries": [
+        "\"Shreya Dikhonda\"",
+        "\"Shreya Dikhonda\" \"NMIMS\""
+      ],
+      "destination_fetched": false,
+      "interpretation": "Indexed title/snippet only; ownership and destination accessibility are unverified",
+      "quote_format": "indexed metadata; long numeric identifiers redacted"
+    },
+    {
+      "url": "https://lnkd.in/dvCFj2g3",
+      "title": "https://lnkd.in/dvCFj2g3",
+      "quote": "\nURL: https://lnkd.in/dvCFj2g3\nLinkedIn\n\n## Because this is an external link, we\u2019re unable to verify it for safety.\n\nhttps://medium.com/@shreyadikhonda06/the-ai-dilemma-powering-progress-or-creating-problems-6575759c711f",
+      "kind": "provider_page_record",
+      "parent": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+      "parent_page_url": "https://www.linkedin.com/posts/shreya-dikhonda-1a062a281_the-ai-dilemma-powering-progress-or-creating-activity-7423632217832120320-G7D-",
+      "observation_source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=a2d2fe1b2b20d02029c1b0f49f77529af9eaeacade4b1c2773baeea566392d4e",
+      "source_hash": "92cddb3d83dc3bd3a8404d65354a14a1807b6f74ea9b00a0b24eab7ba6c71e3c",
+      "fetched_at": "2026-11-14T14:35:02.430892+00:00",
+      "destination_fetched": false,
+      "interpretation": "Public page rendering returned by executed provider browser.open; not a direct platform response",
+      "published_links": [
+        {
+          "url": "https://medium.com/@shreyadikhonda06/the-ai-dilemma-powering-progress-or-creating-problems-6575759c711f",
+          "quote": "https://medium.com/@shreyadikhonda06/the-ai-dilemma-powering-progress-or-creating-problems-6575759c711f"
+        }
+      ],
+      "queries": [
+        "\"Shreya Dikhonda\"",
+        "\"Shreya Dikhonda\" \"NMIMS\"",
+        "\"Shreya Dikhonda\" \"Thane\""
+      ]
+    },
+    {
+      "url": "https://medium.com/@shreyadikhonda06/the-ai-dilemma-powering-progress-or-creating-problems-6575759c711f",
+      "title": "https://medium.com/@shreyadikhonda06/the-ai-dilemma-powering-progress-or-creating-problems-6575759c711f",
+      "quote": "\nURL:\nhttps://medium.com/@shreyadikhonda06/the-ai-dilemma-powering-progress-or-creating-problems-6575759c711f\nMedium\n\n# The AI Dilemma: Powering Progress or Creating Problems?\n\nShreya Dikhonda\n\nJan 31, 2026\n\nPress enter or click to view image in full size",
+      "kind": "provider_page_record",
+      "parent": "https://linkedin.com/in/shreya-dikhonda-1a062a281",
+      "parent_page_url": "https://lnkd.in/dvCFj2g3",
+      "observation_source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=a2d2fe1b2b20d02029c1b0f49f77529af9eaeacade4b1c2773baeea566392d4e",
+      "source_hash": "92cddb3d83dc3bd3a8404d65354a14a1807b6f74ea9b00a0b24eab7ba6c71e3c",
+      "fetched_at": "2026-11-14T14:35:02.430892+00:00",
+      "destination_fetched": false,
+      "interpretation": "Public page rendering returned by executed provider browser.open; not a direct platform response",
+      "published_links": [],
+      "queries": [
+        "\"Shreya Dikhonda\"",
+        "\"Shreya Dikhonda\" \"NMIMS\"",
+        "\"Shreya Dikhonda\" \"Thane\""
+      ]
+    }
+  ],
+  "requests": 3,
+  "queries": [
+    "\"Shreya Dikhonda\"",
+    "\"Shreya Dikhonda\" \"NMIMS\"",
+    "\"Shreya Dikhonda\" \"Thane\"",
+    "\"shreya-dikhonda-1a062a281\"",
+    "\"shreyadikhonda06\""
+  ],
+  "limits": {
+    "requests": 45,
+    "nodes": 45,
+    "hops": 4,
+    "searches": 14
+  },
+  "warning": "Insufficient evidence to identify accounts confidently"
+}

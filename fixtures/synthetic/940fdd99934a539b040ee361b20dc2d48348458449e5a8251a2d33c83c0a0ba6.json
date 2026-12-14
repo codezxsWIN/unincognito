@@ -1,0 +1,16 @@
+{
+  "url": "https://keybase.io/_/api/1.0/user/lookup.json?github=mirav&fields=basics%2Cprofile%2Cpublic_keys%2Cproofs_summary",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "ebc4da29ce6bb00713774750c20326a1ad3cda15cc26c3eb5942ed075538dcf4",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

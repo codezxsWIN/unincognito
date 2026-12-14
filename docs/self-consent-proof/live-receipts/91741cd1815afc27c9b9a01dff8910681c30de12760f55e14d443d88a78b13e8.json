@@ -1,0 +1,12 @@
+{
+  "url": "https://keybase.io/_/api/1.0/user/lookup.json?usernames=akshay-damle-74a7a027&fields=basics%2Cprofile%2Cpublic_keys%2Cproofs_summary",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T08:08:07.794407+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "440336045ef3eafdb7d304c7deadd4e20c674bb06e2f371c19acf779044bd466",
+  "request_body": ""
+}

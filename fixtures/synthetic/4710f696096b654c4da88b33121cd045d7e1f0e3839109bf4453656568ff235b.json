@@ -1,0 +1,16 @@
+{
+  "url": "https://api.search.brave.com/res/v1/web/search?q=%22Mira+Venkataraman%22+%22Helix+College%22&count=10",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "fa5240d57321332a62b6fcd33ff24827c057ec3858ce7aab62791b953268c0de",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

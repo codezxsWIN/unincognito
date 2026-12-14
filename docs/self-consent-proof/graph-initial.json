@@ -1,0 +1,805 @@
+{
+  "subject_id": "self-akshay-damle",
+  "subject_name": "Akshay Damle",
+  "mode": "live",
+  "synthetic": false,
+  "state": "insufficient-evidence",
+  "created_at": "2026-11-14T07:50:23.872689+00:00",
+  "search_provider": "groq",
+  "consent_sha256": "336a5a25d4487a03781affbeb07b7d37b1b645bb7b21380a13b8d7b48ab2eba1",
+  "consent_at": "2026-11-14T07:49:04.229356+00:00",
+  "disabled": [],
+  "graph": {
+    "nodes": [
+      {
+        "url": "https://linkedin.com/in/akshay-damle-858263252",
+        "platform": "linkedin",
+        "handle": "akshay-damle-858263252",
+        "hop": 0,
+        "name": "",
+        "text": "",
+        "state": "unknown",
+        "score": 0.2891,
+        "tier": "possible",
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability.",
+        "evidence": [
+          {
+            "parent": "subject:self-akshay-damle",
+            "target": "https://linkedin.com/in/akshay-damle-858263252",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+            "quote": "akshay damle\n",
+            "source_hash": "954222b640496b6857b2065bfc5beb0b27eab61932664ce744c0c458547a3cc5",
+            "hop": 0,
+            "detail": "Search proposal for '\"Akshay Damle\" \"Thane\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+            "hard": false,
+            "group": "https://linkedin.com/in/akshay-damle-858263252",
+            "fetched_at": "2026-11-14T07:49:35.061509+00:00",
+            "content_hash": "80cb1466ccfde3a31ba82981454c8f5b9523b17c7b7ca4ae0c2ac4bc0949be3e"
+          },
+          {
+            "parent": "subject:self-akshay-damle",
+            "target": "https://linkedin.com/in/akshay-damle-858263252",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=3c39fb546ad5cc79ff20ea5126aaf5bb570e3a13edfe370ef1955a154549e3a8",
+            "quote": "akshay damle\n",
+            "source_hash": "c80a4399b0fc1d8011650e0f15a7915e227235dc9c4d0c1ed2c29a7f4990d253",
+            "hop": 0,
+            "detail": "Search proposal for '\"Akshay Damle\" \"NMIMS\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" \"NMIMS\" \"MBA\" (query rewritten by provider; cannot establish exact-string rarity)",
+            "hard": false,
+            "group": "https://linkedin.com/in/akshay-damle-858263252",
+            "fetched_at": "2026-11-14T07:49:45.084510+00:00",
+            "content_hash": "697305476938bfd5ef429f96cc2de872d9589a9d8b546daafb4e56381b3eb729"
+          },
+          {
+            "parent": "subject:self-akshay-damle",
+            "target": "https://linkedin.com/in/akshay-damle-858263252",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=bc63f8510613b45e69e9de13b9518a623874fa9fcc8b48de56655bc34c46d7d9",
+            "quote": "akshay damle\n",
+            "source_hash": "8ad68ee975747d23d5a85fcadc35010a7a85470c4fd0fd552cf40349d689c069",
+            "hop": 0,
+            "detail": "Search proposal for '\"Akshay Damle\" \"Anix AI\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" \"Anix AI\" \"author\" (query rewritten by provider; cannot establish exact-string rarity)",
+            "hard": false,
+            "group": "https://linkedin.com/in/akshay-damle-858263252",
+            "fetched_at": "2026-11-14T07:50:07.007599+00:00",
+            "content_hash": "871c7603e2c021e0fefa11599ab5a6715dbb8c7617fb7698a1af14e81c99c3a3"
+          }
+        ],
+        "expanded": false,
+        "calculation": {
+          "model": "log-odds-v1",
+          "prior_log_odds": -2.0,
+          "families": [
+            {
+              "family": "https://linkedin.com/in/akshay-damle-858263252",
+              "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+              "mechanism": "seed",
+              "weight": 1.1,
+              "hop": 0,
+              "hop_decay": 1.0,
+              "parent_support": 1.0,
+              "contribution": 1.1
+            }
+          ],
+          "independent_sources": 1,
+          "hard_sources": 0,
+          "log_odds": -0.8999999999999999,
+          "sigmoid_support": 0.28905049737499605,
+          "caps": [
+            "inaccessible <= 0.64",
+            "no hard source <= 0.64"
+          ],
+          "final_support": 0.2891
+        }
+      },
+      {
+        "url": "https://linkedin.com/in/akshay-damle-74a7a027",
+        "platform": "linkedin",
+        "handle": "akshay-damle-74a7a027",
+        "hop": 0,
+        "name": "",
+        "text": "",
+        "state": "unknown",
+        "score": 0.2891,
+        "tier": "possible",
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability.",
+        "evidence": [
+          {
+            "parent": "subject:self-akshay-damle",
+            "target": "https://linkedin.com/in/akshay-damle-74a7a027",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+            "quote": "akshay damle\n",
+            "source_hash": "954222b640496b6857b2065bfc5beb0b27eab61932664ce744c0c458547a3cc5",
+            "hop": 0,
+            "detail": "Search proposal for '\"Akshay Damle\" \"Thane\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+            "hard": false,
+            "group": "https://linkedin.com/in/akshay-damle-74a7a027",
+            "fetched_at": "2026-11-14T07:49:35.061509+00:00",
+            "content_hash": "80cb1466ccfde3a31ba82981454c8f5b9523b17c7b7ca4ae0c2ac4bc0949be3e"
+          },
+          {
+            "parent": "subject:self-akshay-damle",
+            "target": "https://linkedin.com/in/akshay-damle-74a7a027",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=3c39fb546ad5cc79ff20ea5126aaf5bb570e3a13edfe370ef1955a154549e3a8",
+            "quote": "Akshay Damle\n",
+            "source_hash": "c80a4399b0fc1d8011650e0f15a7915e227235dc9c4d0c1ed2c29a7f4990d253",
+            "hop": 0,
+            "detail": "Search proposal for '\"Akshay Damle\" \"NMIMS\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" \"NMIMS\" \"MBA\" (query rewritten by provider; cannot establish exact-string rarity)",
+            "hard": false,
+            "group": "https://linkedin.com/in/akshay-damle-74a7a027",
+            "fetched_at": "2026-11-14T07:49:45.084510+00:00",
+            "content_hash": "697305476938bfd5ef429f96cc2de872d9589a9d8b546daafb4e56381b3eb729"
+          }
+        ],
+        "expanded": false,
+        "calculation": {
+          "model": "log-odds-v1",
+          "prior_log_odds": -2.0,
+          "families": [
+            {
+              "family": "https://linkedin.com/in/akshay-damle-74a7a027",
+              "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+              "mechanism": "seed",
+              "weight": 1.1,
+              "hop": 0,
+              "hop_decay": 1.0,
+              "parent_support": 1.0,
+              "contribution": 1.1
+            }
+          ],
+          "independent_sources": 1,
+          "hard_sources": 0,
+          "log_odds": -0.8999999999999999,
+          "sigmoid_support": 0.28905049737499605,
+          "caps": [
+            "inaccessible <= 0.64",
+            "no hard source <= 0.64"
+          ],
+          "final_support": 0.2891
+        }
+      },
+      {
+        "url": "https://jaslokhospital.net/doctor/akshay-damle",
+        "platform": "web",
+        "handle": "jaslokhospital.net",
+        "hop": 0,
+        "name": "",
+        "text": "",
+        "state": "unknown",
+        "score": 0.2891,
+        "tier": "possible",
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability.",
+        "evidence": [
+          {
+            "parent": "subject:self-akshay-damle",
+            "target": "https://jaslokhospital.net/doctor/akshay-damle",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+            "quote": "Jaslok\n",
+            "source_hash": "954222b640496b6857b2065bfc5beb0b27eab61932664ce744c0c458547a3cc5",
+            "hop": 0,
+            "detail": "Search proposal for '\"Akshay Damle\" \"Thane\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+            "hard": false,
+            "group": "https://www.jaslokhospital.net/doctor/akshay-damle",
+            "fetched_at": "2026-11-14T07:49:35.061509+00:00",
+            "content_hash": "80cb1466ccfde3a31ba82981454c8f5b9523b17c7b7ca4ae0c2ac4bc0949be3e"
+          }
+        ],
+        "expanded": false,
+        "calculation": {
+          "model": "log-odds-v1",
+          "prior_log_odds": -2.0,
+          "families": [
+            {
+              "family": "https://jaslokhospital.net",
+              "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+              "mechanism": "seed",
+              "weight": 1.1,
+              "hop": 0,
+              "hop_decay": 1.0,
+              "parent_support": 1.0,
+              "contribution": 1.1
+            }
+          ],
+          "independent_sources": 1,
+          "hard_sources": 0,
+          "log_odds": -0.8999999999999999,
+          "sigmoid_support": 0.28905049737499605,
+          "caps": [
+            "inaccessible <= 0.64",
+            "no hard source <= 0.64"
+          ],
+          "final_support": 0.2891
+        }
+      },
+      {
+        "url": "https://hospitalsurf.com/doctor/dr-akshay-damle",
+        "platform": "web",
+        "handle": "hospitalsurf.com",
+        "hop": 0,
+        "name": "",
+        "text": "",
+        "state": "unknown",
+        "score": 0.2891,
+        "tier": "possible",
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability.",
+        "evidence": [
+          {
+            "parent": "subject:self-akshay-damle",
+            "target": "https://hospitalsurf.com/doctor/dr-akshay-damle",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+            "quote": "Dr. Akshay Damle - Hospital Surf\n",
+            "source_hash": "954222b640496b6857b2065bfc5beb0b27eab61932664ce744c0c458547a3cc5",
+            "hop": 0,
+            "detail": "Search proposal for '\"Akshay Damle\" \"Thane\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+            "hard": false,
+            "group": "https://www.hospitalsurf.com/doctor/dr-akshay-damle",
+            "fetched_at": "2026-11-14T07:49:35.061509+00:00",
+            "content_hash": "80cb1466ccfde3a31ba82981454c8f5b9523b17c7b7ca4ae0c2ac4bc0949be3e"
+          }
+        ],
+        "expanded": false,
+        "calculation": {
+          "model": "log-odds-v1",
+          "prior_log_odds": -2.0,
+          "families": [
+            {
+              "family": "https://hospitalsurf.com",
+              "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+              "mechanism": "seed",
+              "weight": 1.1,
+              "hop": 0,
+              "hop_decay": 1.0,
+              "parent_support": 1.0,
+              "contribution": 1.1
+            }
+          ],
+          "independent_sources": 1,
+          "hard_sources": 0,
+          "log_odds": -0.8999999999999999,
+          "sigmoid_support": 0.28905049737499605,
+          "caps": [
+            "inaccessible <= 0.64",
+            "no hard source <= 0.64"
+          ],
+          "final_support": 0.2891
+        }
+      },
+      {
+        "url": "https://maphospitals.com/doctor/dr-akshay-damle-free-heart-surgery-hospital-in-mumbai-angioplasty-bypass-surgery-in-thane-mumbai",
+        "platform": "web",
+        "handle": "maphospitals.com",
+        "hop": 0,
+        "name": "",
+        "text": "",
+        "state": "unknown",
+        "score": 0.2891,
+        "tier": "possible",
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability.",
+        "evidence": [
+          {
+            "parent": "subject:self-akshay-damle",
+            "target": "https://maphospitals.com/doctor/dr-akshay-damle-free-heart-surgery-hospital-in-mumbai-angioplasty-bypass-surgery-in-thane-mumbai",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+            "quote": "Dr. Akshay Damle, Free Heart Surgery Hospital in Mumbai\n",
+            "source_hash": "954222b640496b6857b2065bfc5beb0b27eab61932664ce744c0c458547a3cc5",
+            "hop": 0,
+            "detail": "Search proposal for '\"Akshay Damle\" \"Thane\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+            "hard": false,
+            "group": "https://maphospitals.com/doctor/dr-akshay-damle-free-heart-surgery-hospital-in-mumbai-angioplasty-bypass-surgery-in-thane-mumbai",
+            "fetched_at": "2026-11-14T07:49:35.061509+00:00",
+            "content_hash": "80cb1466ccfde3a31ba82981454c8f5b9523b17c7b7ca4ae0c2ac4bc0949be3e"
+          }
+        ],
+        "expanded": false,
+        "calculation": {
+          "model": "log-odds-v1",
+          "prior_log_odds": -2.0,
+          "families": [
+            {
+              "family": "https://maphospitals.com",
+              "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+              "mechanism": "seed",
+              "weight": 1.1,
+              "hop": 0,
+              "hop_decay": 1.0,
+              "parent_support": 1.0,
+              "contribution": 1.1
+            }
+          ],
+          "independent_sources": 1,
+          "hard_sources": 0,
+          "log_odds": -0.8999999999999999,
+          "sigmoid_support": 0.28905049737499605,
+          "caps": [
+            "inaccessible <= 0.64",
+            "no hard source <= 0.64"
+          ],
+          "final_support": 0.2891
+        }
+      },
+      {
+        "url": "https://aeroleads.com/in/akshay-damle-858263252",
+        "platform": "web",
+        "handle": "aeroleads.com",
+        "hop": 0,
+        "name": "",
+        "text": "",
+        "state": "unknown",
+        "score": 0.2891,
+        "tier": "possible",
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability.",
+        "evidence": [
+          {
+            "parent": "subject:self-akshay-damle",
+            "target": "https://aeroleads.com/in/akshay-damle-858263252",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=3c39fb546ad5cc79ff20ea5126aaf5bb570e3a13edfe370ef1955a154549e3a8",
+            "quote": "Akshay Damle Email & Phone Number @ IETE MPSTME\n",
+            "source_hash": "c80a4399b0fc1d8011650e0f15a7915e227235dc9c4d0c1ed2c29a7f4990d253",
+            "hop": 0,
+            "detail": "Search proposal for '\"Akshay Damle\" \"NMIMS\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" \"NMIMS\" \"MBA\" (query rewritten by provider; cannot establish exact-string rarity)",
+            "hard": false,
+            "group": "https://aeroleads.com/in/akshay-damle-858263252",
+            "fetched_at": "2026-11-14T07:49:45.084510+00:00",
+            "content_hash": "697305476938bfd5ef429f96cc2de872d9589a9d8b546daafb4e56381b3eb729"
+          }
+        ],
+        "expanded": false,
+        "calculation": {
+          "model": "log-odds-v1",
+          "prior_log_odds": -2.0,
+          "families": [
+            {
+              "family": "https://aeroleads.com",
+              "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=3c39fb546ad5cc79ff20ea5126aaf5bb570e3a13edfe370ef1955a154549e3a8",
+              "mechanism": "seed",
+              "weight": 1.1,
+              "hop": 0,
+              "hop_decay": 1.0,
+              "parent_support": 1.0,
+              "contribution": 1.1
+            }
+          ],
+          "independent_sources": 1,
+          "hard_sources": 0,
+          "log_odds": -0.8999999999999999,
+          "sigmoid_support": 0.28905049737499605,
+          "caps": [
+            "inaccessible <= 0.64",
+            "no hard source <= 0.64"
+          ],
+          "final_support": 0.2891
+        }
+      },
+      {
+        "url": "https://theorg.com/people-directory/a-273",
+        "platform": "web",
+        "handle": "theorg.com",
+        "hop": 0,
+        "name": "",
+        "text": "",
+        "state": "unknown",
+        "score": 0.2891,
+        "tier": "possible",
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability.",
+        "evidence": [
+          {
+            "parent": "subject:self-akshay-damle",
+            "target": "https://theorg.com/people-directory/a-273",
+            "mechanism": "seed",
+            "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=bc63f8510613b45e69e9de13b9518a623874fa9fcc8b48de56655bc34c46d7d9",
+            "quote": "People by \"A\"\n",
+            "source_hash": "8ad68ee975747d23d5a85fcadc35010a7a85470c4fd0fd552cf40349d689c069",
+            "hop": 0,
+            "detail": "Search proposal for '\"Akshay Damle\" \"Anix AI\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" \"Anix AI\" \"author\" (query rewritten by provider; cannot establish exact-string rarity)",
+            "hard": false,
+            "group": "https://theorg.com/people-directory/a-273",
+            "fetched_at": "2026-11-14T07:50:07.007599+00:00",
+            "content_hash": "871c7603e2c021e0fefa11599ab5a6715dbb8c7617fb7698a1af14e81c99c3a3"
+          }
+        ],
+        "expanded": false,
+        "calculation": {
+          "model": "log-odds-v1",
+          "prior_log_odds": -2.0,
+          "families": [
+            {
+              "family": "https://theorg.com",
+              "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=bc63f8510613b45e69e9de13b9518a623874fa9fcc8b48de56655bc34c46d7d9",
+              "mechanism": "seed",
+              "weight": 1.1,
+              "hop": 0,
+              "hop_decay": 1.0,
+              "parent_support": 1.0,
+              "contribution": 1.1
+            }
+          ],
+          "independent_sources": 1,
+          "hard_sources": 0,
+          "log_odds": -0.8999999999999999,
+          "sigmoid_support": 0.28905049737499605,
+          "caps": [
+            "inaccessible <= 0.64",
+            "no hard source <= 0.64"
+          ],
+          "final_support": 0.2891
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "e00fced677668d43ea45",
+        "parent": "subject:self-akshay-damle",
+        "target": "https://linkedin.com/in/akshay-damle-858263252",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+        "quote": "akshay damle\n",
+        "source_hash": "954222b640496b6857b2065bfc5beb0b27eab61932664ce744c0c458547a3cc5",
+        "hop": 0,
+        "detail": "Search proposal for '\"Akshay Damle\" \"Thane\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+        "hard": false,
+        "group": "https://linkedin.com/in/akshay-damle-858263252",
+        "fetched_at": "2026-11-14T07:49:35.061509+00:00",
+        "content_hash": "80cb1466ccfde3a31ba82981454c8f5b9523b17c7b7ca4ae0c2ac4bc0949be3e",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "ee3e55c3a38825f2fb85",
+        "parent": "subject:self-akshay-damle",
+        "target": "https://linkedin.com/in/akshay-damle-858263252",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=3c39fb546ad5cc79ff20ea5126aaf5bb570e3a13edfe370ef1955a154549e3a8",
+        "quote": "akshay damle\n",
+        "source_hash": "c80a4399b0fc1d8011650e0f15a7915e227235dc9c4d0c1ed2c29a7f4990d253",
+        "hop": 0,
+        "detail": "Search proposal for '\"Akshay Damle\" \"NMIMS\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" \"NMIMS\" \"MBA\" (query rewritten by provider; cannot establish exact-string rarity)",
+        "hard": false,
+        "group": "https://linkedin.com/in/akshay-damle-858263252",
+        "fetched_at": "2026-11-14T07:49:45.084510+00:00",
+        "content_hash": "697305476938bfd5ef429f96cc2de872d9589a9d8b546daafb4e56381b3eb729",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "6833faeffcc93cbb344b",
+        "parent": "subject:self-akshay-damle",
+        "target": "https://linkedin.com/in/akshay-damle-858263252",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=bc63f8510613b45e69e9de13b9518a623874fa9fcc8b48de56655bc34c46d7d9",
+        "quote": "akshay damle\n",
+        "source_hash": "8ad68ee975747d23d5a85fcadc35010a7a85470c4fd0fd552cf40349d689c069",
+        "hop": 0,
+        "detail": "Search proposal for '\"Akshay Damle\" \"Anix AI\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" \"Anix AI\" \"author\" (query rewritten by provider; cannot establish exact-string rarity)",
+        "hard": false,
+        "group": "https://linkedin.com/in/akshay-damle-858263252",
+        "fetched_at": "2026-11-14T07:50:07.007599+00:00",
+        "content_hash": "871c7603e2c021e0fefa11599ab5a6715dbb8c7617fb7698a1af14e81c99c3a3",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "28c35a7922ce7cd4e9b2",
+        "parent": "subject:self-akshay-damle",
+        "target": "https://linkedin.com/in/akshay-damle-74a7a027",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+        "quote": "akshay damle\n",
+        "source_hash": "954222b640496b6857b2065bfc5beb0b27eab61932664ce744c0c458547a3cc5",
+        "hop": 0,
+        "detail": "Search proposal for '\"Akshay Damle\" \"Thane\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+        "hard": false,
+        "group": "https://linkedin.com/in/akshay-damle-74a7a027",
+        "fetched_at": "2026-11-14T07:49:35.061509+00:00",
+        "content_hash": "80cb1466ccfde3a31ba82981454c8f5b9523b17c7b7ca4ae0c2ac4bc0949be3e",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "3d05b5661fee046591a7",
+        "parent": "subject:self-akshay-damle",
+        "target": "https://linkedin.com/in/akshay-damle-74a7a027",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=3c39fb546ad5cc79ff20ea5126aaf5bb570e3a13edfe370ef1955a154549e3a8",
+        "quote": "Akshay Damle\n",
+        "source_hash": "c80a4399b0fc1d8011650e0f15a7915e227235dc9c4d0c1ed2c29a7f4990d253",
+        "hop": 0,
+        "detail": "Search proposal for '\"Akshay Damle\" \"NMIMS\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" \"NMIMS\" \"MBA\" (query rewritten by provider; cannot establish exact-string rarity)",
+        "hard": false,
+        "group": "https://linkedin.com/in/akshay-damle-74a7a027",
+        "fetched_at": "2026-11-14T07:49:45.084510+00:00",
+        "content_hash": "697305476938bfd5ef429f96cc2de872d9589a9d8b546daafb4e56381b3eb729",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "f79a6bf21a09560b8bf8",
+        "parent": "subject:self-akshay-damle",
+        "target": "https://jaslokhospital.net/doctor/akshay-damle",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+        "quote": "Jaslok\n",
+        "source_hash": "954222b640496b6857b2065bfc5beb0b27eab61932664ce744c0c458547a3cc5",
+        "hop": 0,
+        "detail": "Search proposal for '\"Akshay Damle\" \"Thane\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+        "hard": false,
+        "group": "https://www.jaslokhospital.net/doctor/akshay-damle",
+        "fetched_at": "2026-11-14T07:49:35.061509+00:00",
+        "content_hash": "80cb1466ccfde3a31ba82981454c8f5b9523b17c7b7ca4ae0c2ac4bc0949be3e",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "1728b0b896c35ce7844f",
+        "parent": "subject:self-akshay-damle",
+        "target": "https://hospitalsurf.com/doctor/dr-akshay-damle",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+        "quote": "Dr. Akshay Damle - Hospital Surf\n",
+        "source_hash": "954222b640496b6857b2065bfc5beb0b27eab61932664ce744c0c458547a3cc5",
+        "hop": 0,
+        "detail": "Search proposal for '\"Akshay Damle\" \"Thane\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+        "hard": false,
+        "group": "https://www.hospitalsurf.com/doctor/dr-akshay-damle",
+        "fetched_at": "2026-11-14T07:49:35.061509+00:00",
+        "content_hash": "80cb1466ccfde3a31ba82981454c8f5b9523b17c7b7ca4ae0c2ac4bc0949be3e",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "77a11a4a353e0f4346ee",
+        "parent": "subject:self-akshay-damle",
+        "target": "https://maphospitals.com/doctor/dr-akshay-damle-free-heart-surgery-hospital-in-mumbai-angioplasty-bypass-surgery-in-thane-mumbai",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+        "quote": "Dr. Akshay Damle, Free Heart Surgery Hospital in Mumbai\n",
+        "source_hash": "954222b640496b6857b2065bfc5beb0b27eab61932664ce744c0c458547a3cc5",
+        "hop": 0,
+        "detail": "Search proposal for '\"Akshay Damle\" \"Thane\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+        "hard": false,
+        "group": "https://maphospitals.com/doctor/dr-akshay-damle-free-heart-surgery-hospital-in-mumbai-angioplasty-bypass-surgery-in-thane-mumbai",
+        "fetched_at": "2026-11-14T07:49:35.061509+00:00",
+        "content_hash": "80cb1466ccfde3a31ba82981454c8f5b9523b17c7b7ca4ae0c2ac4bc0949be3e",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "c0286285d5cf021b7bc2",
+        "parent": "subject:self-akshay-damle",
+        "target": "https://aeroleads.com/in/akshay-damle-858263252",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=3c39fb546ad5cc79ff20ea5126aaf5bb570e3a13edfe370ef1955a154549e3a8",
+        "quote": "Akshay Damle Email & Phone Number @ IETE MPSTME\n",
+        "source_hash": "c80a4399b0fc1d8011650e0f15a7915e227235dc9c4d0c1ed2c29a7f4990d253",
+        "hop": 0,
+        "detail": "Search proposal for '\"Akshay Damle\" \"NMIMS\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" \"NMIMS\" \"MBA\" (query rewritten by provider; cannot establish exact-string rarity)",
+        "hard": false,
+        "group": "https://aeroleads.com/in/akshay-damle-858263252",
+        "fetched_at": "2026-11-14T07:49:45.084510+00:00",
+        "content_hash": "697305476938bfd5ef429f96cc2de872d9589a9d8b546daafb4e56381b3eb729",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      },
+      {
+        "id": "469851fe6057f03d5b16",
+        "parent": "subject:self-akshay-damle",
+        "target": "https://theorg.com/people-directory/a-273",
+        "mechanism": "seed",
+        "source_url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=bc63f8510613b45e69e9de13b9518a623874fa9fcc8b48de56655bc34c46d7d9",
+        "quote": "People by \"A\"\n",
+        "source_hash": "8ad68ee975747d23d5a85fcadc35010a7a85470c4fd0fd552cf40349d689c069",
+        "hop": 0,
+        "detail": "Search proposal for '\"Akshay Damle\" \"Anix AI\"'; destination must be checked. Groq browser search executed query: \"Akshay Damle\" \"Anix AI\" \"author\" (query rewritten by provider; cannot establish exact-string rarity)",
+        "hard": false,
+        "group": "https://theorg.com/people-directory/a-273",
+        "fetched_at": "2026-11-14T07:50:07.007599+00:00",
+        "content_hash": "871c7603e2c021e0fefa11599ab5a6715dbb8c7617fb7698a1af14e81c99c3a3",
+        "confidence": 0.2891,
+        "explanation": "log_odds = -2.0000 + [1.1000] = -0.9000; sigmoid(log_odds) = 0.2891; 1 distinct sources, 0 hard sources. Contribution = fixed log-LR weight \u00d7 0.93^(hop-1) \u00d7 parent support. Soft-only cap 0.64; one hard-source cap 0.84; inaccessible cap 0.64. Final support = 0.2891. This is a heuristic log-odds support index, not a calibrated probability."
+      }
+    ]
+  },
+  "events": [
+    {
+      "url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=37ace8364686796b8bd2f969713fa180bed8e48383dc4c0b92aed3d384a78268",
+      "status": 200,
+      "state": "ok",
+      "note": "Groq browser search executed query: \"Akshay Damle\" Thane (query rewritten by provider; cannot establish exact-string rarity)",
+      "cached": false,
+      "body_hash": "954222b640496b6857b2065bfc5beb0b27eab61932664ce744c0c458547a3cc5",
+      "fetched_at": "2026-11-14T07:49:35.061509+00:00"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=3c39fb546ad5cc79ff20ea5126aaf5bb570e3a13edfe370ef1955a154549e3a8",
+      "status": 200,
+      "state": "ok",
+      "note": "Groq browser search executed query: \"Akshay Damle\" \"NMIMS\" \"MBA\" (query rewritten by provider; cannot establish exact-string rarity)",
+      "cached": false,
+      "body_hash": "c80a4399b0fc1d8011650e0f15a7915e227235dc9c4d0c1ed2c29a7f4990d253",
+      "fetched_at": "2026-11-14T07:49:45.084510+00:00"
+    },
+    {
+      "url": "https://api.groq.com/openai/v1/chat/completions#request-sha256=bc63f8510613b45e69e9de13b9518a623874fa9fcc8b48de56655bc34c46d7d9",
+      "status": 200,
+      "state": "ok",
+      "note": "Groq browser search executed query: \"Akshay Damle\" \"Anix AI\" \"author\" (query rewritten by provider; cannot establish exact-string rarity)",
+      "cached": false,
+      "body_hash": "8ad68ee975747d23d5a85fcadc35010a7a85470c4fd0fd552cf40349d689c069",
+      "fetched_at": "2026-11-14T07:50:07.007599+00:00"
+    },
+    {
+      "url": "https://linkedin.com/robots.txt",
+      "status": 200,
+      "state": "blocked",
+      "note": "",
+      "cached": false,
+      "body_hash": "5ac74ea53910d54704bbeecf2642c585e8302191ac5298cfe8a7e616fb475c24",
+      "fetched_at": "2026-11-14T07:50:07.293901+00:00"
+    },
+    {
+      "url": "https://linkedin.com/in/akshay-damle-858263252",
+      "status": 0,
+      "state": "unknown",
+      "note": "robots.txt inaccessible; page not fetched",
+      "cached": false,
+      "body_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "fetched_at": "2026-11-14T07:50:07.300812+00:00"
+    },
+    {
+      "url": "https://linkedin.com/robots.txt",
+      "status": 200,
+      "state": "blocked",
+      "note": "",
+      "cached": false,
+      "body_hash": "8e78c07c81e49f3e3f45e97db1bf97afc7b62db9bca1006c8e5830456bb28cd2",
+      "fetched_at": "2026-11-14T07:50:08.373724+00:00"
+    },
+    {
+      "url": "https://linkedin.com/in/akshay-damle-74a7a027",
+      "status": 0,
+      "state": "unknown",
+      "note": "robots.txt inaccessible; page not fetched",
+      "cached": false,
+      "body_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "fetched_at": "2026-11-14T07:50:08.381969+00:00"
+    },
+    {
+      "url": "https://jaslokhospital.net/robots.txt",
+      "status": 200,
+      "state": "blocked",
+      "note": "",
+      "cached": false,
+      "body_hash": "455b4a67e65409d425f921af0d1455b762425f02d2f748f2181ce6cb7d1e76f9",
+      "fetched_at": "2026-11-14T07:50:08.540855+00:00"
+    },
+    {
+      "url": "https://jaslokhospital.net/doctor/akshay-damle",
+      "status": 0,
+      "state": "unknown",
+      "note": "robots.txt inaccessible; page not fetched",
+      "cached": false,
+      "body_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "fetched_at": "2026-11-14T07:50:08.549685+00:00"
+    },
+    {
+      "url": "https://www.hospitalsurf.com/robots.txt",
+      "status": 200,
+      "state": "ok",
+      "note": "",
+      "cached": false,
+      "body_hash": "61b94d05f74e94d467e91370ade7ef28a803c927f6b3adbc46073acf3e706394",
+      "fetched_at": "2026-11-14T07:50:16.655038+00:00"
+    },
+    {
+      "url": "https://hospitalsurf.com/robots.txt",
+      "status": 200,
+      "state": "ok",
+      "note": "Redirected to https://www.hospitalsurf.com/robots.txt; ",
+      "cached": false,
+      "body_hash": "61b94d05f74e94d467e91370ade7ef28a803c927f6b3adbc46073acf3e706394",
+      "fetched_at": "2026-11-14T07:50:16.655038+00:00"
+    },
+    {
+      "url": "https://www.hospitalsurf.com/robots.txt",
+      "status": 200,
+      "state": "ok",
+      "note": "",
+      "cached": true,
+      "body_hash": "61b94d05f74e94d467e91370ade7ef28a803c927f6b3adbc46073acf3e706394",
+      "fetched_at": "2026-11-14T07:50:16.655038+00:00"
+    },
+    {
+      "url": "https://www.hospitalsurf.com/doctor/dr-akshay-damle",
+      "status": 200,
+      "state": "blocked",
+      "note": "",
+      "cached": false,
+      "body_hash": "1f83f73838607c750179af468b044ac96e1cebf68a6c5690d5990fda1d574975",
+      "fetched_at": "2026-11-14T07:50:19.368440+00:00"
+    },
+    {
+      "url": "https://hospitalsurf.com/doctor/dr-akshay-damle",
+      "status": 200,
+      "state": "blocked",
+      "note": "Redirected to https://www.hospitalsurf.com/doctor/dr-akshay-damle; ",
+      "cached": false,
+      "body_hash": "1f83f73838607c750179af468b044ac96e1cebf68a6c5690d5990fda1d574975",
+      "fetched_at": "2026-11-14T07:50:19.368440+00:00"
+    },
+    {
+      "url": "https://maphospitals.com/robots.txt",
+      "status": 200,
+      "state": "ok",
+      "note": "",
+      "cached": false,
+      "body_hash": "dc331a5b1bd85e6fef128c2b360078e26992c464a3b0e66cd73f07bc8928f292",
+      "fetched_at": "2026-11-14T07:50:19.677109+00:00"
+    },
+    {
+      "url": "https://maphospitals.com/doctor/dr-akshay-damle-free-heart-surgery-hospital-in-mumbai-angioplasty-bypass-surgery-in-thane-mumbai",
+      "status": 200,
+      "state": "blocked",
+      "note": "",
+      "cached": false,
+      "body_hash": "c52afc4fae1c25986702cb460380920c8e443f37dc7b7fd691f80597787018d1",
+      "fetched_at": "2026-11-14T07:50:20.839542+00:00"
+    },
+    {
+      "url": "https://aeroleads.com/robots.txt",
+      "status": 200,
+      "state": "ok",
+      "note": "",
+      "cached": false,
+      "body_hash": "4fc2bf90d18aa0bf4d829731cfec0566240d43254e662207bd7cb1c3c9c8e703",
+      "fetched_at": "2026-11-14T07:50:21.724460+00:00"
+    },
+    {
+      "url": "https://aeroleads.com/in/akshay-damle-858263252",
+      "status": 403,
+      "state": "blocked",
+      "note": "",
+      "cached": false,
+      "body_hash": "a65882ccda6bdbc497e72b0a3b0044e8192385dff206c08544226d6cdc13237e",
+      "fetched_at": "2026-11-14T07:50:22.056469+00:00"
+    },
+    {
+      "url": "https://theorg.com/robots.txt",
+      "status": 200,
+      "state": "ok",
+      "note": "",
+      "cached": false,
+      "body_hash": "2b724155354c8543d713ca22b91f8dc97f031361a8d6c9cf5565648465256242",
+      "fetched_at": "2026-11-14T07:50:22.468010+00:00"
+    },
+    {
+      "url": "https://theorg.com/people-directory/a-273",
+      "status": 200,
+      "state": "blocked",
+      "note": "",
+      "cached": false,
+      "body_hash": "b859a78707a1369e90134674d6846da8db9b821234f692c1a35a7743d8249389",
+      "fetched_at": "2026-11-14T07:50:23.773946+00:00"
+    }
+  ],
+  "notes": [],
+  "proof_failures": [],
+  "requests": 17,
+  "queries": [
+    "\"Akshay Damle\" \"Anix AI\"",
+    "\"Akshay Damle\" \"NMIMS\"",
+    "\"Akshay Damle\" \"Thane\""
+  ],
+  "limits": {
+    "requests": 100,
+    "nodes": 45,
+    "hops": 4,
+    "searches": 14
+  },
+  "warning": "Insufficient evidence to identify accounts confidently"
+}

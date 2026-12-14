@@ -1,0 +1,12 @@
+{
+  "url": "https://hospitalsurf.com/doctor/dr-akshay-damle",
+  "status": 200,
+  "headers": {
+    "content-type": "text/html; charset=UTF-8"
+  },
+  "fetched_at": "2026-11-14T08:08:18.059187+00:00",
+  "state": "blocked",
+  "note": "Redirected to https://www.hospitalsurf.com/doctor/dr-akshay-damle; ",
+  "body_hash": "cf1a0cd75b6da747fb46dc5e908ca4fee87e96527ac9e7b6fc508c91c3e10fb0",
+  "request_body": ""
+}

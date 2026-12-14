@@ -1,0 +1,16 @@
+{
+  "url": "https://miralab.example.org",
+  "status": 200,
+  "headers": {
+    "content-type": "text/html"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "08bfb2e271aae37b0c46065d28070978e1dbd6e16b625953aa78475ccfd16fae",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

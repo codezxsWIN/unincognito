@@ -1,0 +1,14 @@
+{
+  "url": "https://api.github.com/users/akamoha/social_accounts",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "x-ratelimit-remaining": "39",
+    "x-ratelimit-reset": "1794646366"
+  },
+  "fetched_at": "2026-11-14T08:08:56.674245+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "request_body": ""
+}

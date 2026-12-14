@@ -1,0 +1,14 @@
+# Explicit local development only. Never use this override on a public host:
+# one-use authentication links are printed to the local container log.
+services:
+  app:
+    environment:
+      APP_ENV: development
+      APP_ORIGIN: https://localhost:${LOCAL_HTTPS_PORT:-9443}
+    command: [python, -m, unincognito, --data, /data, saas-serve, --host, 0.0.0.0, --port, '8080', --dev-auth-links]
+  proxy:
+    environment:
+      APP_DOMAIN: localhost
+    ports: !override
+      - '127.0.0.1:${LOCAL_HTTP_PORT:-9080}:80'
+      - '127.0.0.1:${LOCAL_HTTPS_PORT:-9443}:443'

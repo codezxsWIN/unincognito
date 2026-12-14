@@ -1,0 +1,13 @@
+const fs=require('node:fs');
+const vm=require('node:vm');
+const assert=require('node:assert/strict');
+const source=fs.readFileSync('unincognito/static/app.js','utf8');
+const context=vm.createContext({});
+vm.runInContext(source.slice(source.indexOf('function discoveryRecords'),source.indexOf('function inspect()')),context);
+const seed={url:'https://example.org/me',evidence:[{quote:'original link'},{quote:'new lookup'}],facts:[{field:'new fact'}]};
+const snapshot={expansion:{seed_url:seed.url},expansion_ledger:{seed_discovery_evidence:[seed.evidence[0]],seed_discovery_facts:[]}};
+const original=context.discoveryRecords(seed,snapshot);
+assert.equal(original.evidence.length,1);assert.equal(original.evidence[0].quote,'original link');assert.equal(original.facts.length,0);
+assert.equal(context.discoveryRecords(seed,{expansion:{seed_url:'https://example.org/other'}}).evidence.length,2);
+assert.equal(context.discoveryRecords(seed,{expansion:{seed_url:seed.url},expansion_ledger:null}).facts.length,1);
+console.log('5 deep-dive UI assertions passed: discovery records stay separate from new expansion findings.');

@@ -1,0 +1,12 @@
+{
+  "url": "https://jaslokhospital.net/robots.txt",
+  "status": 200,
+  "headers": {
+    "content-type": "text/html; charset=UTF-8"
+  },
+  "fetched_at": "2026-11-14T08:04:23.994877+00:00",
+  "state": "blocked",
+  "note": "",
+  "body_hash": "bc1186a992c8aff135299f6dea91d2e99cf29c50f5dfed1355640ddfacacdbac",
+  "request_body": ""
+}

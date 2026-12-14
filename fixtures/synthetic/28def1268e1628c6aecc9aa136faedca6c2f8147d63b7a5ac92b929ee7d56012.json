@@ -1,0 +1,16 @@
+{
+  "url": "https://x.com/aria_chen",
+  "status": 403,
+  "headers": {
+    "content-type": "text/plain"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "blocked",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "3eee258ef3e2ccde56b8eb203099cd7196ea20818edb90018236ca9ae0cd7963",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

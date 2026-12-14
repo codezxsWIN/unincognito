@@ -1,0 +1,14 @@
+{
+  "url": "https://api.github.com/repos/akshaydamle/akshaydamle/readme",
+  "status": 404,
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "x-ratelimit-remaining": "53",
+    "x-ratelimit-reset": "1794646366"
+  },
+  "fetched_at": "2026-11-14T07:59:09.806160+00:00",
+  "state": "absent",
+  "note": "",
+  "body_hash": "cd06f5cb22929a0bc5fb340149daaab49796a37572df0b2fcb8ac3dfafbae4c9",
+  "request_body": ""
+}

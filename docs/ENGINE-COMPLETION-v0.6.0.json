@@ -1,0 +1,42 @@
+{
+  "deliverable_scope": "Runnable consent-gated engine, real self-consent execution proof, operator README and shipped evaluator; cohort execution is downstream",
+  "engine_version": "0.6.0",
+  "engine_source_sha256": "45fd871d9f0bc5f079b29d3421e2292905829d13fd5b6937cc026a28a17b8aff",
+  "audit": "docs/ENGINE-AUDIT.md",
+  "occurrence_inventory": "docs/AUDIT-OCCURRENCES.md",
+  "tests": {
+    "passed": 115,
+    "failed": 0,
+    "ui_regression_assertions_passed": 6,
+    "fresh_installed_package_tests_passed": true
+  },
+  "live_proof": {
+    "graph": "docs/self-consent-proof/graph-live.json",
+    "all_hops_quotes_and_arithmetic": "docs/self-consent-proof/PROOF.md",
+    "actual_http_attempts": 69,
+    "candidate_nodes": 34,
+    "evidence_edges": 46,
+    "uncached_successful_github_observations": 11,
+    "result_state": "insufficient-evidence",
+    "identity_claim": "No confirmed-identity claim; inaccessible profiles remain unknown",
+    "historical_engine_version": "0.2.0",
+    "historical_record": "docs/ENGINE-COMPLETION-v0.2.json"
+  },
+  "clean_install": "docs/CLEAN-INSTALL.json",
+  "operator_readme": "README.md",
+  "evaluator": "unincognito/evaluation.py",
+  "current_ui_verification": {
+    "name_search": "completed authorized live run",
+    "profile_url_search": "completed through browser using own GitHub seed",
+    "profile_url_actual_http_attempts": 40,
+    "provided_seed_label_verified": true,
+    "probe_record_separation_verified": true,
+    "unrelated_name_hits_excluded": true,
+    "connections_tab_real_github_record_verified": true,
+    "published_connection_status_label_verified": true,
+    "sourced_id_and_creation_date_inspector_verified": true,
+    "unrelated_query_expansion_replay_corrected": true
+  },
+  "release_changes": "docs/RELEASE-0.6.0.md",
+  "discord_live_retrieval": "Not verified: no owner-issued Discord OAuth token configured"
+}

@@ -1,0 +1,12 @@
+{
+  "url": "https://theorg.com/robots.txt",
+  "status": 200,
+  "headers": {
+    "content-type": "text/plain; charset=UTF-8"
+  },
+  "fetched_at": "2026-11-14T07:50:22.468010+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "2b724155354c8543d713ca22b91f8dc97f031361a8d6c9cf5565648465256242",
+  "request_body": ""
+}

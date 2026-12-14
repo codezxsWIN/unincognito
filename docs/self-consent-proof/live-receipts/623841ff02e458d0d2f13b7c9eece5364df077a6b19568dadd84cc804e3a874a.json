@@ -1,0 +1,14 @@
+{
+  "url": "https://api.github.com/users/akamoha",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json; charset=utf-8",
+    "x-ratelimit-remaining": "43",
+    "x-ratelimit-reset": "1794646366"
+  },
+  "fetched_at": "2026-11-14T08:08:33.294268+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "f6a74a1c64e39b72ec4b0bf9dc97b474ebf8e6a86a625ba01d068dfc1f483fd2",
+  "request_body": ""
+}

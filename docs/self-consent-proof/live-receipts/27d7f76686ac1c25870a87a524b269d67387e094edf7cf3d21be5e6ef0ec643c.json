@@ -1,0 +1,12 @@
+{
+  "url": "https://linkedin.com/robots.txt",
+  "status": 200,
+  "headers": {
+    "content-type": "text/html; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T08:08:32.971402+00:00",
+  "state": "blocked",
+  "note": "",
+  "body_hash": "fb5c273c84d37a4cba3a4fbe9a7e9a7857c538da0b4b8445039971a90b91a824",
+  "request_body": ""
+}

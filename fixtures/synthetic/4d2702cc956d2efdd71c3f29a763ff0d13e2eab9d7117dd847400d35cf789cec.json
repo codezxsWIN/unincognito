@@ -1,0 +1,16 @@
+{
+  "url": "https://api.github.com/users/junpark",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "3a12041c04b17d5d6d3408c5f08c32993f40d2fa9efae592111d606df891a985",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}

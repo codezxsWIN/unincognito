@@ -1,0 +1,12 @@
+{
+  "url": "https://marketplace.visualstudio.com/items",
+  "status": 404,
+  "headers": {
+    "content-type": "text/html"
+  },
+  "fetched_at": "2026-11-14T07:53:48.780910+00:00",
+  "state": "absent",
+  "note": "",
+  "body_hash": "76c25cdffd9c01726e20fb5fd525e8b66a8277299de1397f4d7dffea48c9929a",
+  "request_body": ""
+}

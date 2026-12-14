@@ -1,0 +1,12 @@
+{
+  "url": "https://stackoverflow.com/robots.txt",
+  "status": 403,
+  "headers": {
+    "content-type": "text/html; charset=UTF-8"
+  },
+  "fetched_at": "2026-11-14T08:08:33.428615+00:00",
+  "state": "blocked",
+  "note": "",
+  "body_hash": "6fb1635b8b6b0bfb1ff39cffdc047dbf0af5b04fe4624b8cc0f8158aaed08292",
+  "request_body": ""
+}

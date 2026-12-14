@@ -1,0 +1,12 @@
+{
+  "url": "https://me.sh/about",
+  "status": 200,
+  "headers": {
+    "content-type": "text/html; charset=utf-8"
+  },
+  "fetched_at": "2026-11-14T07:54:21.027316+00:00",
+  "state": "ok",
+  "note": "",
+  "body_hash": "ed41603875e5b8cc4c927db560624386aaf61f8bbfda151da886f013df8a26e3",
+  "request_body": ""
+}

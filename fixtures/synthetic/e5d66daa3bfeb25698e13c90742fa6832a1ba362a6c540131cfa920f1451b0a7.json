@@ -1,0 +1,16 @@
+{
+  "url": "https://api.github.com/users/quietfern",
+  "status": 200,
+  "headers": {
+    "content-type": "application/json"
+  },
+  "fetched_at": "2026-01-02T00:00:00+00:00",
+  "state": "ok",
+  "note": "SYNTHETIC test-world response",
+  "body_hash": "01a54da2079e00c00a3d68120a218dc0655eed60c202fb0b732b9765fd489d7f",
+  "request_body": "",
+  "search_metadata": [],
+  "resolved_url": "",
+  "redirects": [],
+  "projection_type": ""
+}
